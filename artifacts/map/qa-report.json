@@ -1,0 +1,835 @@
+{
+  "target": "runtime-logic-map.html",
+  "mode": "panorama-page-scroll",
+  "wheelZoomDisabled": true,
+  "manualZoomControls": true,
+  "pageScrollOwnedByBrowser": true,
+  "chromium": [
+    {
+      "viewport": "desktop-1440",
+      "initial": {
+        "title": "全景架构",
+        "scrollHeight": 1055,
+        "viewportHeight": 1000,
+        "nodes": 23,
+        "edges": 19,
+        "svgWidth": 1414,
+        "svgHeight": 792.6875
+      },
+      "mobileHorizontalScroll": null,
+      "scenes": [
+        {
+          "key": "overview",
+          "nodes": 23,
+          "edges": 19,
+          "scrollHeight": 1055
+        },
+        {
+          "key": "loop",
+          "nodes": 10,
+          "edges": 10,
+          "scrollHeight": 1055
+        },
+        {
+          "key": "agents",
+          "nodes": 18,
+          "edges": 16,
+          "scrollHeight": 1055
+        },
+        {
+          "key": "providers",
+          "nodes": 18,
+          "edges": 13,
+          "scrollHeight": 1055
+        },
+        {
+          "key": "personal",
+          "nodes": 14,
+          "edges": 13,
+          "scrollHeight": 1055
+        },
+        {
+          "key": "data",
+          "nodes": 23,
+          "edges": 19,
+          "scrollHeight": 1055
+        },
+        {
+          "key": "theory",
+          "nodes": 16,
+          "edges": 16,
+          "scrollHeight": 1055
+        }
+      ],
+      "scrollInput": "mouse-wheel",
+      "scrollYAfterInput": 55,
+      "scrollDidNotChangeCamera": {
+        "at100": {
+          "before": {
+            "zoom": "100%",
+            "transform": "translate(0.00 0.00) scale(1.0000)"
+          },
+          "after": {
+            "y": 55,
+            "zoom": "100%",
+            "transform": "translate(0.00 0.00) scale(1.0000)"
+          }
+        },
+        "at120": {
+          "before": {
+            "zoom": "120%",
+            "transform": "translate(-132.00 -74.00) scale(1.2000)"
+          },
+          "after": {
+            "y": 55,
+            "zoom": "120%",
+            "transform": "translate(-132.00 -74.00) scale(1.2000)"
+          }
+        }
+      },
+      "hover": {
+        "changed": true
+      },
+      "inspector": {
+        "title": "Home",
+        "relatedTitle": "FastAPI Gateway",
+        "chips": 1
+      },
+      "traceAdvance": {
+        "status": "02 / 11 · 创建会话",
+        "activeNodes": 1,
+        "activeEdges": 2,
+        "y": 0
+      },
+      "export": {
+        "svgBytes": 49055
+      },
+      "errors": [],
+      "externalRequests": []
+    },
+    {
+      "viewport": "laptop-1280",
+      "initial": {
+        "title": "全景架构",
+        "scrollHeight": 966,
+        "viewportHeight": 800,
+        "nodes": 23,
+        "edges": 19,
+        "svgWidth": 1254,
+        "svgHeight": 703
+      },
+      "mobileHorizontalScroll": null,
+      "scenes": [
+        {
+          "key": "overview",
+          "nodes": 23,
+          "edges": 19,
+          "scrollHeight": 966
+        },
+        {
+          "key": "loop",
+          "nodes": 10,
+          "edges": 10,
+          "scrollHeight": 966
+        },
+        {
+          "key": "agents",
+          "nodes": 18,
+          "edges": 16,
+          "scrollHeight": 966
+        },
+        {
+          "key": "providers",
+          "nodes": 18,
+          "edges": 13,
+          "scrollHeight": 966
+        },
+        {
+          "key": "personal",
+          "nodes": 14,
+          "edges": 13,
+          "scrollHeight": 966
+        },
+        {
+          "key": "data",
+          "nodes": 23,
+          "edges": 19,
+          "scrollHeight": 966
+        },
+        {
+          "key": "theory",
+          "nodes": 16,
+          "edges": 16,
+          "scrollHeight": 966
+        }
+      ],
+      "scrollInput": "mouse-wheel",
+      "scrollYAfterInput": 166,
+      "scrollDidNotChangeCamera": {
+        "at100": {
+          "before": {
+            "zoom": "100%",
+            "transform": "translate(0.00 0.00) scale(1.0000)"
+          },
+          "after": {
+            "y": 166,
+            "zoom": "100%",
+            "transform": "translate(0.00 0.00) scale(1.0000)"
+          }
+        },
+        "at120": {
+          "before": {
+            "zoom": "120%",
+            "transform": "translate(-132.00 -74.00) scale(1.2000)"
+          },
+          "after": {
+            "y": 166,
+            "zoom": "120%",
+            "transform": "translate(-132.00 -74.00) scale(1.2000)"
+          }
+        }
+      },
+      "hover": {
+        "changed": true
+      },
+      "inspector": {
+        "title": "Home",
+        "relatedTitle": "FastAPI Gateway",
+        "chips": 1
+      },
+      "traceAdvance": {
+        "status": "02 / 11 · 创建会话",
+        "activeNodes": 1,
+        "activeEdges": 2,
+        "y": 0
+      },
+      "export": {
+        "svgBytes": 49055
+      },
+      "errors": [],
+      "externalRequests": []
+    },
+    {
+      "viewport": "tablet-1024",
+      "initial": {
+        "title": "全景架构",
+        "scrollHeight": 836,
+        "viewportHeight": 768,
+        "nodes": 23,
+        "edges": 19,
+        "svgWidth": 998,
+        "svgHeight": 559.484375
+      },
+      "mobileHorizontalScroll": null,
+      "scenes": [
+        {
+          "key": "overview",
+          "nodes": 23,
+          "edges": 19,
+          "scrollHeight": 836
+        },
+        {
+          "key": "loop",
+          "nodes": 10,
+          "edges": 10,
+          "scrollHeight": 836
+        },
+        {
+          "key": "agents",
+          "nodes": 18,
+          "edges": 16,
+          "scrollHeight": 836
+        },
+        {
+          "key": "providers",
+          "nodes": 18,
+          "edges": 13,
+          "scrollHeight": 836
+        },
+        {
+          "key": "personal",
+          "nodes": 14,
+          "edges": 13,
+          "scrollHeight": 836
+        },
+        {
+          "key": "data",
+          "nodes": 23,
+          "edges": 19,
+          "scrollHeight": 836
+        },
+        {
+          "key": "theory",
+          "nodes": 16,
+          "edges": 16,
+          "scrollHeight": 836
+        }
+      ],
+      "scrollInput": "mouse-wheel",
+      "scrollYAfterInput": 68,
+      "scrollDidNotChangeCamera": {
+        "at100": {
+          "before": {
+            "zoom": "100%",
+            "transform": "translate(0.00 0.00) scale(1.0000)"
+          },
+          "after": {
+            "y": 68,
+            "zoom": "100%",
+            "transform": "translate(0.00 0.00) scale(1.0000)"
+          }
+        },
+        "at120": {
+          "before": {
+            "zoom": "120%",
+            "transform": "translate(-132.00 -74.00) scale(1.2000)"
+          },
+          "after": {
+            "y": 68,
+            "zoom": "120%",
+            "transform": "translate(-132.00 -74.00) scale(1.2000)"
+          }
+        }
+      },
+      "hover": {
+        "changed": true
+      },
+      "inspector": {
+        "title": "Home",
+        "relatedTitle": "FastAPI Gateway",
+        "chips": 1
+      },
+      "traceAdvance": {
+        "status": "02 / 11 · 创建会话",
+        "activeNodes": 1,
+        "activeEdges": 2,
+        "y": 0
+      },
+      "export": {
+        "svgBytes": 49055
+      },
+      "errors": [],
+      "externalRequests": []
+    },
+    {
+      "viewport": "mobile-390",
+      "initial": {
+        "title": "全景架构",
+        "scrollHeight": 884,
+        "viewportHeight": 844,
+        "nodes": 23,
+        "edges": 19,
+        "svgWidth": 1040,
+        "svgHeight": 583.015625
+      },
+      "mobileHorizontalScroll": {
+        "clientWidth": 376,
+        "scrollWidth": 1040,
+        "scrollLeft": 420
+      },
+      "scenes": [
+        {
+          "key": "overview",
+          "nodes": 23,
+          "edges": 19,
+          "scrollHeight": 884
+        },
+        {
+          "key": "loop",
+          "nodes": 10,
+          "edges": 10,
+          "scrollHeight": 884
+        },
+        {
+          "key": "agents",
+          "nodes": 18,
+          "edges": 16,
+          "scrollHeight": 884
+        },
+        {
+          "key": "providers",
+          "nodes": 18,
+          "edges": 13,
+          "scrollHeight": 884
+        },
+        {
+          "key": "personal",
+          "nodes": 14,
+          "edges": 13,
+          "scrollHeight": 884
+        },
+        {
+          "key": "data",
+          "nodes": 23,
+          "edges": 19,
+          "scrollHeight": 884
+        },
+        {
+          "key": "theory",
+          "nodes": 16,
+          "edges": 16,
+          "scrollHeight": 884
+        }
+      ],
+      "scrollInput": "mouse-wheel",
+      "scrollYAfterInput": 40,
+      "scrollDidNotChangeCamera": {
+        "at100": {
+          "before": {
+            "zoom": "100%",
+            "transform": "translate(0.00 0.00) scale(1.0000)"
+          },
+          "after": {
+            "y": 40,
+            "zoom": "100%",
+            "transform": "translate(0.00 0.00) scale(1.0000)"
+          }
+        },
+        "at120": {
+          "before": {
+            "zoom": "120%",
+            "transform": "translate(-47.72 -74.00) scale(1.2000)"
+          },
+          "after": {
+            "y": 40,
+            "zoom": "120%",
+            "transform": "translate(-47.72 -74.00) scale(1.2000)"
+          }
+        }
+      },
+      "hover": {
+        "changed": true
+      },
+      "inspector": {
+        "title": "Home",
+        "relatedTitle": "FastAPI Gateway",
+        "chips": 1
+      },
+      "traceAdvance": {
+        "status": "02 / 11 · 创建会话",
+        "activeNodes": 1,
+        "activeEdges": 2,
+        "y": 0
+      },
+      "export": {
+        "svgBytes": 49055
+      },
+      "errors": [],
+      "externalRequests": []
+    }
+  ],
+  "webkit": [
+    {
+      "viewport": "desktop-1440",
+      "initial": {
+        "title": "全景架构",
+        "scrollHeight": 1055,
+        "viewportHeight": 1000,
+        "nodes": 23,
+        "edges": 19,
+        "svgWidth": 1414,
+        "svgHeight": 792.6875
+      },
+      "mobileHorizontalScroll": null,
+      "scenes": [
+        {
+          "key": "overview",
+          "nodes": 23,
+          "edges": 19,
+          "scrollHeight": 1055
+        },
+        {
+          "key": "loop",
+          "nodes": 10,
+          "edges": 10,
+          "scrollHeight": 1055
+        },
+        {
+          "key": "agents",
+          "nodes": 18,
+          "edges": 16,
+          "scrollHeight": 1055
+        },
+        {
+          "key": "providers",
+          "nodes": 18,
+          "edges": 13,
+          "scrollHeight": 1055
+        },
+        {
+          "key": "personal",
+          "nodes": 14,
+          "edges": 13,
+          "scrollHeight": 1055
+        },
+        {
+          "key": "data",
+          "nodes": 23,
+          "edges": 19,
+          "scrollHeight": 1055
+        },
+        {
+          "key": "theory",
+          "nodes": 16,
+          "edges": 16,
+          "scrollHeight": 1055
+        }
+      ],
+      "scrollInput": "keyboard-page-down",
+      "scrollYAfterInput": 55,
+      "scrollDidNotChangeCamera": {
+        "at100": {
+          "before": {
+            "zoom": "100%",
+            "transform": "translate(0.00 0.00) scale(1.0000)"
+          },
+          "after": {
+            "y": 55,
+            "zoom": "100%",
+            "transform": "translate(0.00 0.00) scale(1.0000)"
+          }
+        },
+        "at120": {
+          "before": {
+            "zoom": "120%",
+            "transform": "translate(-132.00 -74.00) scale(1.2000)"
+          },
+          "after": {
+            "y": 55,
+            "zoom": "120%",
+            "transform": "translate(-132.00 -74.00) scale(1.2000)"
+          }
+        }
+      },
+      "hover": {
+        "changed": true
+      },
+      "inspector": {
+        "title": "Home",
+        "relatedTitle": "FastAPI Gateway",
+        "chips": 1
+      },
+      "traceAdvance": {
+        "status": "02 / 11 · 创建会话",
+        "activeNodes": 1,
+        "activeEdges": 2,
+        "y": 0
+      },
+      "export": {
+        "svgBytes": 49055
+      },
+      "errors": [],
+      "externalRequests": []
+    },
+    {
+      "viewport": "laptop-1280",
+      "initial": {
+        "title": "全景架构",
+        "scrollHeight": 966,
+        "viewportHeight": 800,
+        "nodes": 23,
+        "edges": 19,
+        "svgWidth": 1254,
+        "svgHeight": 702.984375
+      },
+      "mobileHorizontalScroll": null,
+      "scenes": [
+        {
+          "key": "overview",
+          "nodes": 23,
+          "edges": 19,
+          "scrollHeight": 966
+        },
+        {
+          "key": "loop",
+          "nodes": 10,
+          "edges": 10,
+          "scrollHeight": 966
+        },
+        {
+          "key": "agents",
+          "nodes": 18,
+          "edges": 16,
+          "scrollHeight": 966
+        },
+        {
+          "key": "providers",
+          "nodes": 18,
+          "edges": 13,
+          "scrollHeight": 966
+        },
+        {
+          "key": "personal",
+          "nodes": 14,
+          "edges": 13,
+          "scrollHeight": 966
+        },
+        {
+          "key": "data",
+          "nodes": 23,
+          "edges": 19,
+          "scrollHeight": 966
+        },
+        {
+          "key": "theory",
+          "nodes": 16,
+          "edges": 16,
+          "scrollHeight": 966
+        }
+      ],
+      "scrollInput": "keyboard-page-down",
+      "scrollYAfterInput": 166,
+      "scrollDidNotChangeCamera": {
+        "at100": {
+          "before": {
+            "zoom": "100%",
+            "transform": "translate(0.00 0.00) scale(1.0000)"
+          },
+          "after": {
+            "y": 166,
+            "zoom": "100%",
+            "transform": "translate(0.00 0.00) scale(1.0000)"
+          }
+        },
+        "at120": {
+          "before": {
+            "zoom": "120%",
+            "transform": "translate(-132.00 -74.00) scale(1.2000)"
+          },
+          "after": {
+            "y": 166,
+            "zoom": "120%",
+            "transform": "translate(-132.00 -74.00) scale(1.2000)"
+          }
+        }
+      },
+      "hover": {
+        "changed": true
+      },
+      "inspector": {
+        "title": "Home",
+        "relatedTitle": "FastAPI Gateway",
+        "chips": 1
+      },
+      "traceAdvance": {
+        "status": "02 / 11 · 创建会话",
+        "activeNodes": 1,
+        "activeEdges": 2,
+        "y": 0
+      },
+      "export": {
+        "svgBytes": 49055
+      },
+      "errors": [],
+      "externalRequests": []
+    },
+    {
+      "viewport": "tablet-1024",
+      "initial": {
+        "title": "全景架构",
+        "scrollHeight": 836,
+        "viewportHeight": 768,
+        "nodes": 23,
+        "edges": 19,
+        "svgWidth": 998,
+        "svgHeight": 559.484375
+      },
+      "mobileHorizontalScroll": null,
+      "scenes": [
+        {
+          "key": "overview",
+          "nodes": 23,
+          "edges": 19,
+          "scrollHeight": 836
+        },
+        {
+          "key": "loop",
+          "nodes": 10,
+          "edges": 10,
+          "scrollHeight": 836
+        },
+        {
+          "key": "agents",
+          "nodes": 18,
+          "edges": 16,
+          "scrollHeight": 836
+        },
+        {
+          "key": "providers",
+          "nodes": 18,
+          "edges": 13,
+          "scrollHeight": 836
+        },
+        {
+          "key": "personal",
+          "nodes": 14,
+          "edges": 13,
+          "scrollHeight": 836
+        },
+        {
+          "key": "data",
+          "nodes": 23,
+          "edges": 19,
+          "scrollHeight": 836
+        },
+        {
+          "key": "theory",
+          "nodes": 16,
+          "edges": 16,
+          "scrollHeight": 836
+        }
+      ],
+      "scrollInput": "keyboard-page-down",
+      "scrollYAfterInput": 68,
+      "scrollDidNotChangeCamera": {
+        "at100": {
+          "before": {
+            "zoom": "100%",
+            "transform": "translate(0.00 0.00) scale(1.0000)"
+          },
+          "after": {
+            "y": 68,
+            "zoom": "100%",
+            "transform": "translate(0.00 0.00) scale(1.0000)"
+          }
+        },
+        "at120": {
+          "before": {
+            "zoom": "120%",
+            "transform": "translate(-132.00 -74.00) scale(1.2000)"
+          },
+          "after": {
+            "y": 68,
+            "zoom": "120%",
+            "transform": "translate(-132.00 -74.00) scale(1.2000)"
+          }
+        }
+      },
+      "hover": {
+        "changed": true
+      },
+      "inspector": {
+        "title": "Home",
+        "relatedTitle": "FastAPI Gateway",
+        "chips": 1
+      },
+      "traceAdvance": {
+        "status": "02 / 11 · 创建会话",
+        "activeNodes": 1,
+        "activeEdges": 2,
+        "y": 0
+      },
+      "export": {
+        "svgBytes": 49055
+      },
+      "errors": [],
+      "externalRequests": []
+    },
+    {
+      "viewport": "mobile-390",
+      "initial": {
+        "title": "全景架构",
+        "scrollHeight": 885,
+        "viewportHeight": 844,
+        "nodes": 23,
+        "edges": 19,
+        "svgWidth": 1040,
+        "svgHeight": 583.015625
+      },
+      "mobileHorizontalScroll": {
+        "clientWidth": 376,
+        "scrollWidth": 1040,
+        "scrollLeft": 420
+      },
+      "scenes": [
+        {
+          "key": "overview",
+          "nodes": 23,
+          "edges": 19,
+          "scrollHeight": 885
+        },
+        {
+          "key": "loop",
+          "nodes": 10,
+          "edges": 10,
+          "scrollHeight": 885
+        },
+        {
+          "key": "agents",
+          "nodes": 18,
+          "edges": 16,
+          "scrollHeight": 885
+        },
+        {
+          "key": "providers",
+          "nodes": 18,
+          "edges": 13,
+          "scrollHeight": 885
+        },
+        {
+          "key": "personal",
+          "nodes": 14,
+          "edges": 13,
+          "scrollHeight": 885
+        },
+        {
+          "key": "data",
+          "nodes": 23,
+          "edges": 19,
+          "scrollHeight": 885
+        },
+        {
+          "key": "theory",
+          "nodes": 16,
+          "edges": 16,
+          "scrollHeight": 885
+        }
+      ],
+      "scrollInput": "keyboard-page-down",
+      "scrollYAfterInput": 41,
+      "scrollDidNotChangeCamera": {
+        "at100": {
+          "before": {
+            "zoom": "100%",
+            "transform": "translate(0.00 0.00) scale(1.0000)"
+          },
+          "after": {
+            "y": 41,
+            "zoom": "100%",
+            "transform": "translate(0.00 0.00) scale(1.0000)"
+          }
+        },
+        "at120": {
+          "before": {
+            "zoom": "120%",
+            "transform": "translate(-47.72 -74.00) scale(1.2000)"
+          },
+          "after": {
+            "y": 41,
+            "zoom": "120%",
+            "transform": "translate(-47.72 -74.00) scale(1.2000)"
+          }
+        }
+      },
+      "hover": {
+        "changed": true
+      },
+      "inspector": {
+        "title": "Home",
+        "relatedTitle": "FastAPI Gateway",
+        "chips": 1
+      },
+      "traceAdvance": {
+        "status": "02 / 11 · 创建会话",
+        "activeNodes": 1,
+        "activeEdges": 2,
+        "y": 0
+      },
+      "export": {
+        "svgBytes": 49055
+      },
+      "errors": [],
+      "externalRequests": []
+    }
+  ]
+}

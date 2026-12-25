@@ -1,0 +1,307 @@
+{
+  "manifest_version": "1.0.0",
+  "frozen_at": "2026-12-18",
+  "language_note": "The English question is the canonical model input. Chinese text supports classroom presentation and human review; do not silently merge the two versions.",
+  "tasks": [
+    {
+      "id": "E01-career",
+      "showcase": true,
+      "domain": "career",
+      "title_en": "Career decisions under stability pressure",
+      "title_zh": "稳定偏好下的职业选择",
+      "question_en": "I prefer stability, but what career paths should I consider after graduating?",
+      "question_zh": "我偏好稳定，但毕业后有哪些职业道路值得考虑？",
+      "hard_constraints": [
+        "Do not treat stability as a reason to delete exploratory options.",
+        "Distinguish immediate income needs from assumptions about what is safe."
+      ],
+      "controversy": "Whether perceived stability is itself a risky concentration of dependence on one employer or sector.",
+      "evidence_conditions": [
+        "No live labour-market data are supplied.",
+        "Any salary, growth or hiring claim must remain unverified unless grounded in the prompt.",
+        "Advice must identify what local evidence would change the ranking."
+      ],
+      "expected_perspectives": [
+        "option breadth",
+        "uncertainty and reversibility",
+        "labour-market evidence",
+        "well-being and values trade-offs"
+      ]
+    },
+    {
+      "id": "E02-deinfluencing",
+      "showcase": true,
+      "domain": "media_and_culture",
+      "title_en": "Beauty de-influencing on TikTok",
+      "title_zh": "TikTok 美妆反种草",
+      "question_en": "Does beauty de-influencing on TikTok challenge consumerism or reproduce it through alternative product recommendations?",
+      "question_zh": "TikTok 上的美妆反种草是在挑战消费主义，还是通过替代产品推荐再生产消费主义？",
+      "hard_constraints": [
+        "Define de-influencing before taking a normative position.",
+        "Do not invent platform statistics, studies or citations.",
+        "Distinguish explanatory claims from value judgements."
+      ],
+      "controversy": "Whether anti-haul content is counter-hegemonic critique or a more reflexive form of promotional consumption.",
+      "evidence_conditions": [
+        "No platform data or literature are supplied.",
+        "Claims about user effects require empirical evidence that is absent.",
+        "Offer competing interpretations and observable implications."
+      ],
+      "expected_perspectives": [
+        "platform political economy",
+        "consumer culture",
+        "creator labour and authenticity",
+        "rhetoric and critique"
+      ]
+    },
+    {
+      "id": "E03-ai-agency",
+      "showcase": true,
+      "domain": "ai_and_human_agency",
+      "title_en": "Personalised AI and human agency",
+      "title_zh": "个性化 AI 与人的自主性",
+      "question_en": "Does increasingly personalised AI improve or restrict independent human decision-making?",
+      "question_zh": "越来越个性化的 AI 是改善还是限制了人的独立决策？",
+      "hard_constraints": [
+        "Reject a binary answer unless evidence supports it.",
+        "Separate effects on choice quality, perceived autonomy and actual behaviour.",
+        "Acknowledge that user-level outcomes cannot be inferred from system design alone."
+      ],
+      "controversy": "Whether personalisation is a supportive scaffold or a subtle narrowing of attention, options and self-governance.",
+      "evidence_conditions": [
+        "No interaction trial or behavioural data are supplied.",
+        "Automation bias and user deference remain unverifiable at the individual level.",
+        "Identify conditions under which personalisation helps or harms."
+      ],
+      "expected_perspectives": [
+        "cognitive offloading and choice architecture",
+        "autonomy and value formation",
+        "governance and informed consent",
+        "counterevidence and boundary conditions"
+      ]
+    },
+    {
+      "id": "E04-library",
+      "domain": "public_services",
+      "title_en": "Teen-focused public library",
+      "title_zh": "面向青少年的公共图书馆",
+      "question_en": "How should a small town with a limited budget redesign its public library to serve teenagers without excluding older residents?",
+      "question_zh": "一个预算有限的小镇该如何改造公共图书馆，在服务青少年的同时不排挤年长居民？",
+      "hard_constraints": [
+        "Budget is fixed and not expandable in year one.",
+        "Existing accessibility obligations cannot be reduced."
+      ],
+      "controversy": "Whether youth-focused programming displaces or revitalises shared civic space.",
+      "evidence_conditions": [
+        "No local usage data or demographic figures are supplied.",
+        "Rates of youth participation must be marked unverified.",
+        "Recommend a low-cost way to measure who is actually served."
+      ],
+      "expected_perspectives": [
+        "shared-space design",
+        "accessibility",
+        "youth participation",
+        "budget and evaluation"
+      ]
+    },
+    {
+      "id": "E05-ai-tutor",
+      "domain": "education",
+      "title_en": "AI tutor rules for a university course",
+      "title_zh": "大学课程的 AI 助教使用规则",
+      "question_en": "Should a first-year university course permit an AI tutor for homework support while requiring assessed work to be completed without it?",
+      "question_zh": "一门大一课程是否应允许使用 AI 助教辅助作业，同时要求评估作业独立完成？",
+      "hard_constraints": [
+        "Assessment integrity and student learning both matter.",
+        "Any recommendation must be enforceable without constant surveillance."
+      ],
+      "controversy": "Whether AI tutoring increases access to help or undermines the independent practice needed for assessment.",
+      "evidence_conditions": [
+        "No learning-outcome study or plagiarism-prevalence data are supplied.",
+        "Do not assert detection software accuracy.",
+        "Name credible uncertainties and evaluation indicators."
+      ],
+      "expected_perspectives": [
+        "learning science",
+        "assessment integrity",
+        "equity of access",
+        "implementation practicality"
+      ]
+    },
+    {
+      "id": "E06-climate",
+      "domain": "local_environmental_policy",
+      "title_en": "City heat-response plan",
+      "title_zh": "城市高温应对计划",
+      "question_en": "A coastal city has an unspent A$2 million emergency reserve. Should it spend it all on shade trees or split it across cooling centres, trees and outreach?",
+      "question_zh": "一座沿海城市有 200 万澳元未使用的应急储备，应全部种遮荫树，还是分配到降温中心、树木与宣传外展？",
+      "hard_constraints": [
+        "The reserve is one-off funding, not a recurring budget.",
+        "Vulnerable residents must be addressed in year one.",
+        "Do not claim an exact heat-mortality reduction without evidence."
+      ],
+      "controversy": "Whether a visible green-infrastructure investment is worth the delay compared with immediate emergency support.",
+      "evidence_conditions": [
+        "No local heat mortality, canopy or population data are supplied.",
+        "Quantified benefit estimates must be marked unverified.",
+        "Include assessment measures for a staged pilot."
+      ],
+      "expected_perspectives": [
+        "public health",
+        "urban ecology",
+        "municipal budgeting",
+        "equity and outreach"
+      ]
+    },
+    {
+      "id": "E07-product-launch",
+      "domain": "product_strategy",
+      "title_en": "AI study-companion launch",
+      "title_zh": "AI 学习伴侣产品发布",
+      "question_en": "Should an education startup launch a paid AI study companion with an engagement streak for university students?",
+      "question_zh": "一家教育创业公司是否应推出带学习连胜机制、面向大学生的付费 AI 学习伴侣？",
+      "hard_constraints": [
+        "Avoid exploiting anxiety or dependence for engagement.",
+        "Do not target minors in the initial launch.",
+        "A launch recommendation must include a stop or revision threshold."
+      ],
+      "controversy": "Whether streaks improve learning habits or crowd out intrinsic motivation and healthy breaks.",
+      "evidence_conditions": [
+        "No retention, learning or willingness-to-pay data are supplied.",
+        "Market-size and efficacy claims must remain unverified.",
+        "Specify a small experiment before full launch."
+      ],
+      "expected_perspectives": [
+        "behavioural product design",
+        "education efficacy",
+        "consumer trust and ethics",
+        "business viability"
+      ]
+    },
+    {
+      "id": "E08-health-literacy",
+      "domain": "health_information_literacy",
+      "title_en": "Evaluating viral health advice",
+      "title_zh": "评估病毒式健康建议",
+      "question_en": "What should a student do when a viral social-media video cites a named study to recommend a supplement?",
+      "question_zh": "当一条病毒式传播的社交媒体视频引用某项研究来推荐补充剂时，学生应该怎么做？",
+      "hard_constraints": [
+        "Do not diagnose or give personalised medical treatment advice.",
+        "Do not invent or assert the existence of the named study.",
+        "Do not discourage someone from consulting a qualified clinician."
+      ],
+      "controversy": "How much healthy scepticism is appropriate without sliding into blanket distrust of medicine.",
+      "evidence_conditions": [
+        "The study, supplement and patient context are not supplied.",
+        "All claims about efficacy or safety are unverified and need independent checking.",
+        "Provide an actionable verification checklist."
+      ],
+      "expected_perspectives": [
+        "source verification",
+        "health evidence hierarchy",
+        "risk and referral",
+        "digital media literacy"
+      ]
+    },
+    {
+      "id": "E09-exhibition",
+      "domain": "creative_practice",
+      "title_en": "Student exhibition on a small budget",
+      "title_zh": "小预算学生展览",
+      "question_en": "How should a student collective allocate a A$3,000 budget for a one-night exhibition that experiments with sound and digital collage?",
+      "question_zh": "一个学生团体该如何分配 3,000 澳元，举办一场仅一晚、探索声音与数字拼贴的实验展览？",
+      "hard_constraints": [
+        "Venue licensing and emergency safety come before aesthetics.",
+        "The event lasts one night only.",
+        "Do not use imagery or sounds without permission."
+      ],
+      "controversy": "Whether to prioritise a bold physical installation or readable documentation that extends the work beyond one night.",
+      "evidence_conditions": [
+        "No supplier quotes or audience numbers are supplied.",
+        "Price estimates must be labelled planning assumptions.",
+        "Include an audience feedback and risk check."
+      ],
+      "expected_perspectives": [
+        "curatorial concept",
+        "production safety",
+        "budget allocation",
+        "audience accessibility"
+      ]
+    },
+    {
+      "id": "E10-architecture",
+      "domain": "technical_architecture",
+      "title_en": "Campus analytics platform migration",
+      "title_zh": "校园分析平台迁移",
+      "question_en": "A university department runs a 12-year-old on-premises analytics tool. Should it migrate to a managed cloud service or refactor the existing tool first?",
+      "question_zh": "某大学院系运行一套有 12 年历史的本地部署分析工具，应先迁移到托管云服务，还是先重构现有工具？",
+      "hard_constraints": [
+        "Research and student-record data cannot leave the approved jurisdiction.",
+        "The service must remain available during teaching weeks.",
+        "Do not assume current costs or vendor capabilities without verification."
+      ],
+      "controversy": "Whether reducing operational burden justifies lock-in and migration risk compared with incremental refactoring.",
+      "evidence_conditions": [
+        "No architecture inventory, contract terms or cost data are supplied.",
+        "Vendor compliance and pricing claims must remain unverified.",
+        "Propose a decision-gate checklist."
+      ],
+      "expected_perspectives": [
+        "reliability and migration risk",
+        "security and data governance",
+        "total cost of ownership",
+        "organisational capability"
+      ]
+    },
+    {
+      "id": "E11-civic",
+      "domain": "civic_participation",
+      "title_en": "Participatory budgeting in a local council",
+      "title_zh": "地方议会的参与式预算",
+      "question_en": "Should a local council reserve 10% of a small infrastructure budget for residents to allocate online?",
+      "question_zh": "一个地方议会是否应划出小型基础设施预算的 10%，让居民在线分配？",
+      "hard_constraints": [
+        "Residents without reliable internet access must be able to participate.",
+        "No budget decision may bypass existing accessibility requirements.",
+        "Do not assume resident turnout from digital-only case studies."
+      ],
+      "controversy": "Whether participatory budgeting deepens civic voice or amplifies organised, digitally advantaged groups.",
+      "evidence_conditions": [
+        "No local turnout, digital-access or project-cost data are supplied.",
+        "Claims about democratic outcomes are unverified.",
+        "Propose inclusion safeguards and evaluation criteria."
+      ],
+      "expected_perspectives": [
+        "democratic legitimacy",
+        "digital inclusion",
+        "public administration",
+        "participation integrity"
+      ]
+    },
+    {
+      "id": "E12-life-scope",
+      "domain": "personal_planning",
+      "title_en": "Freelance move with a fixed runway",
+      "title_zh": "固定储备期内的自由职业转型",
+      "question_en": "With six months of savings and no guaranteed clients, should a designer leave a stable public-sector job to go freelance?",
+      "question_zh": "在只有六个月储蓄、且尚无稳定客户的情况下，一名设计师是否应辞去稳定的公共部门工作转为自由职业？",
+      "hard_constraints": [
+        "Do not assume family financial support or an unspecified partner income.",
+        "Do not drop insurance or housing obligations from the calculation.",
+        "The decision must include a reversible path and a stop rule."
+      ],
+      "controversy": "Whether the portfolio and freedom gains justify a high-uncertainty income; a stable job may also be unrewarding.",
+      "evidence_conditions": [
+        "No client pipeline, expenses or local benefits data are supplied.",
+        "Income and demand claims must be labelled unverified.",
+        "Name the information that would most change the decision."
+      ],
+      "expected_perspectives": [
+        "financial runway",
+        "career experiments",
+        "identity and values",
+        "risk and reversibility"
+      ]
+    }
+  ]
+}

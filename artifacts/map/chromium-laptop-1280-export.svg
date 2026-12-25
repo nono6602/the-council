@@ -1,0 +1,327 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="diagramSvg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 740" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="svgMapTitle" width="1320" height="740" class="ct-svg"><title id="svgMapTitle">THE COUNCIL · 全景架构</title><style>
+      .ct-svg{font-family:"Avenir Next","Avenir","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;background:#f7f3eb}
+      .ct-svg text{user-select:none}
+      .ct-svg .ct-mono{font-family:"SFMono-Regular",Menlo,Consolas,monospace;font-size:8.5px;letter-spacing:.12em;fill:#6c6c63;font-weight:600}
+      .ct-svg .ct-small{font-size:10.5px}
+      .ct-svg .ct-zone-label{font-family:"SFMono-Regular",Menlo,Consolas,monospace;font-size:8.5px;font-weight:700;letter-spacing:.11em}
+      .ct-svg .ct-zone-sub{font-size:9.5px;fill:#6c6c63}
+      .ct-svg .ct-node{cursor:pointer;outline:none}
+      .ct-svg .ct-node *{pointer-events:all}
+      .ct-svg .ct-node .ct-surface{transition:stroke .16s,stroke-width .16s,filter .16s}
+      .ct-svg .ct-node:hover .ct-surface{stroke:#6c2632;stroke-width:1.6}
+      .ct-svg .ct-node:focus .ct-focus,.ct-svg .ct-node:focus-visible .ct-focus{opacity:1}
+      .ct-svg .ct-focus{opacity:0;transition:opacity .14s}
+      .ct-svg .ct-trace-ring{opacity:0;stroke:#2e473a;stroke-width:2.2;stroke-dasharray:5 4;transition:opacity .2s}
+      .ct-svg .ct-node.is-selected .ct-select-ring{opacity:1}
+      .ct-svg .ct-select-ring{opacity:0;stroke:#6c2632;stroke-width:2;transition:opacity .18s}
+      .ct-svg .ct-node.is-trace{opacity:1!important}
+      .ct-svg .ct-node.is-trace .ct-trace-ring{opacity:1;animation:ct-dash 2.2s linear infinite}
+      .ct-svg .ct-svg.is-tracing .ct-node{opacity:.42}
+      .ct-svg.is-tracing .ct-node{opacity:.42}
+      .ct-svg.is-tracing .ct-zone{opacity:.72}
+      .ct-svg.is-tracing .ct-edge,.ct-svg.is-tracing .ct-edge-label{opacity:.2}
+      .ct-svg.is-tracing .ct-edge.is-trace{opacity:1;stroke-width:2.5;stroke:#2e473a!important;stroke-dasharray:7 4;animation:ct-dash 1.3s linear infinite}
+      .ct-svg.is-tracing .ct-edge-label.is-trace{opacity:1}
+      .ct-svg.is-tracing .ct-node.is-trace{opacity:1}
+      .ct-svg .ct-edge{fill:none;stroke:#6c6c63;stroke-width:1.35;stroke-linecap:round;stroke-linejoin:round}
+      .ct-svg .ct-edge.tone--burgundy{stroke:#6c2632}
+      .ct-svg .ct-edge.tone--moss{stroke:#2e473a}
+      .ct-svg .ct-edge.tone--ochre{stroke:#996427}
+      .ct-svg .ct-edge.tone--slate{stroke:#495c64}
+      .ct-svg .ct-edge-label text{font-size:9px;font-weight:700;fill:#3c3f38;letter-spacing:.01em}
+      .ct-svg .ct-edge-label rect{fill:#f7f3eb;stroke:#d4cdc0;stroke-width:.8}
+      @keyframes ct-dash{to{stroke-dashoffset:-22}}
+      @media (prefers-reduced-motion:reduce){.ct-svg .ct-trace-ring,.ct-svg .ct-edge.is-trace{animation:none!important}}
+    </style><g id="ctCamera" class="ct-camera"><rect x="0" y="0" width="1320" height="740" fill="#f7f3eb"/><rect x="0" y="0" width="1320" height="740" fill="url(#ctPaperGrid)" opacity=".42"/><defs><pattern id="ctPaperGrid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#ded7ca" stroke-width=".55"/></pattern>
+        <marker id="ctArrow-neutral" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#b9b1a3"/></marker><marker id="ctArrow-burgundy" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#6c2632"/></marker><marker id="ctArrow-moss" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#2e473a"/></marker><marker id="ctArrow-ochre" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#996427"/></marker><marker id="ctArrow-slate" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#495c64"/></marker><marker id="ctArrow-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#1b1d19"/></marker>
+        <marker id="ctArrow-trace" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#2e473a"/></marker></defs><g class="ct-zone"><rect x="24" y="82" width="252" height="638" rx="9" fill="#edf2ec" fill-opacity=".76" stroke="#afc1b2" stroke-width="1"/>
+          <path d="M24 100V82H42M258 82H276V100M276 702V720H258" fill="none" stroke="#2e473a" stroke-width="1.25" opacity=".55"/>
+          <text x="40" y="106" class="ct-zone-label" fill="#2e473a">A / EXPERIMENT CONSOLE</text>
+          <text x="40" y="121" class="ct-zone-sub">React 19 · TypeScript · Vite</text></g><g class="ct-zone"><rect x="296" y="82" width="652" height="638" rx="9" fill="#f4f0e8" fill-opacity=".76" stroke="#d4cdc0" stroke-width="1"/>
+          <path d="M296 100V82H314M930 82H948V100M948 702V720H930" fill="none" stroke="#1b1d19" stroke-width="1.25" opacity=".55"/>
+          <text x="312" y="106" class="ct-zone-label" fill="#1b1d19">B / API &amp; ORCHESTRATION</text>
+          <text x="312" y="121" class="ct-zone-sub">FastAPI · Pydantic · asyncio</text></g><g class="ct-zone"><rect x="968" y="82" width="328" height="404" rx="9" fill="#f6f0e5" fill-opacity=".76" stroke="#d6c19f" stroke-width="1"/>
+          <path d="M968 100V82H986M1278 82H1296V100M1296 468V486H1278" fill="none" stroke="#996427" stroke-width="1.25" opacity=".55"/>
+          <text x="984" y="106" class="ct-zone-label" fill="#996427">C / MODEL &amp; CONNECTIVITY</text>
+          <text x="984" y="121" class="ct-zone-sub">ProviderRegistry · explicit test · httpx</text></g><g class="ct-zone"><rect x="968" y="504" width="328" height="216" rx="9" fill="#eef2f4" fill-opacity=".76" stroke="#bac7cb" stroke-width="1"/>
+          <path d="M968 522V504H986M1278 504H1296V522M1296 702V720H1278" fill="none" stroke="#495c64" stroke-width="1.25" opacity=".55"/>
+          <text x="984" y="528" class="ct-zone-label" fill="#495c64">D / MEMORY-FIRST STORE</text>
+          <text x="984" y="543" class="ct-zone-sub">running draft → explicit SQLite save</text></g><text x="32" y="56" font-family="Iowan Old Style,Baskerville,Songti SC,Georgia,serif" font-size="24" font-weight="600" fill="#1b1d19">全景架构 / FULL SYSTEM ARCHITECTURE</text>
+        <text x="1288" y="49" text-anchor="end" class="ct-mono">LOCAL-FIRST · 8-SEAT COUNCIL · NO MAJORITY VOTE</text>
+        <path d="M32 69H1288" stroke="#b9b1a3"/><circle cx="1288" cy="30" r="4" fill="#2e473a"/>
+        <text x="314" y="716" class="ct-small" fill="#6c6c63">唯一网络入口：src/lib/api.ts　·　Vite proxy /api → 127.0.0.1:8791　·　运行中仅内存 / 显式 save 入历史</text><g data-edge="ov-home-api" data-from="ov-home" data-to="ov-api" class=""><path class="ct-edge tone--neutral" data-edge="ov-home-api" data-marker="ctArrow-neutral" d="M256 186 L318 184" marker-end="url(#ctArrow-neutral)"/><g class="ct-edge-label" data-edge="ov-home-api"><rect x="269.74" y="161" width="32.519999999999996" height="18" rx="9"/><text x="286" y="173.2" text-anchor="middle">POST</text></g></g><g data-edge="ov-pages-poll" data-from="ov-work" data-to="ov-poll"><path class="ct-edge tone--neutral" data-edge="ov-pages-poll" data-marker="ctArrow-neutral" d="M256 430 C283.9 430 290.1 310 318 310" marker-end="url(#ctArrow-neutral)"/></g><g data-edge="ov-poll-api" data-from="ov-poll" data-to="ov-api" class=""><path class="ct-edge tone--neutral" data-edge="ov-poll-api" data-marker="ctArrow-neutral" d="M410 262 L410 238" marker-end="url(#ctArrow-neutral)"/><g class="ct-edge-label" data-edge="ov-poll-api"><rect x="396.305" y="236" width="27.39" height="18" rx="9"/><text x="410" y="248.2" text-anchor="middle">GET</text></g></g><g data-edge="ov-api-service" data-from="ov-api" data-to="ov-service"><path class="ct-edge tone--neutral" data-edge="ov-api-service" data-marker="ctArrow-neutral" d="M502 184 L524 200" marker-end="url(#ctArrow-neutral)"/></g><g data-edge="ov-service-context" data-from="ov-service" data-to="ov-context"><path class="ct-edge tone--neutral" data-edge="ov-service-context" data-marker="ctArrow-neutral" d="M636.5600000000001 270 L620 298" marker-end="url(#ctArrow-neutral)"/></g><g data-edge="ov-context-stages" data-from="ov-context" data-to="ov-stages"><path class="ct-edge tone--neutral" data-edge="ov-context-stages" data-marker="ctArrow-neutral" d="M620 404 L620 430" marker-end="url(#ctArrow-neutral)"/></g><g data-edge="ov-service-normalizers" data-from="ov-service" data-to="ov-normalizers"><path class="ct-edge tone--neutral" data-edge="ov-service-normalizers" data-marker="ctArrow-neutral" d="M813.44 270 L830 298" marker-end="url(#ctArrow-neutral)"/></g><g data-edge="ov-normalizers-relations" data-from="ov-normalizers" data-to="ov-relations"><path class="ct-edge tone--neutral" data-edge="ov-normalizers-relations" data-marker="ctArrow-neutral" d="M830 404 L830 430" marker-end="url(#ctArrow-neutral)"/></g><g data-edge="ov-stages-report" data-from="ov-stages" data-to="ov-report-engine"><path class="ct-edge tone--neutral" data-edge="ov-stages-report" data-marker="ctArrow-neutral" d="M581.6 542 L725 568" marker-end="url(#ctArrow-neutral)"/></g><g data-edge="ov-relations-report" data-from="ov-relations" data-to="ov-report-engine"><path class="ct-edge tone--neutral" data-edge="ov-relations-report" data-marker="ctArrow-neutral" d="M858.8 542 L725 568" marker-end="url(#ctArrow-neutral)"/></g><g data-edge="ov-service-registry" data-from="ov-service" data-to="ov-registry"><path class="ct-edge tone--neutral" data-edge="ov-service-registry" data-marker="ctArrow-neutral" d="M926 200 L988 178" marker-end="url(#ctArrow-neutral)"/><g class="ct-edge-label" data-edge="ov-service-registry"><rect x="940.74" y="172" width="32.519999999999996" height="18" rx="9"/><text x="957" y="184.2" text-anchor="middle">JSON</text></g></g><g data-edge="ov-service-store" data-from="ov-service" data-to="ov-sqlite"><path class="ct-edge tone--neutral" data-edge="ov-service-store" data-marker="ctArrow-neutral" d="M926 236.4 L955 236 L955 596 L988 596" marker-end="url(#ctArrow-neutral)"/><g class="ct-edge-label" data-edge="ov-service-store"><rect x="915.655" y="467" width="78.69000000000001" height="18" rx="9"/><text x="955" y="479.2" text-anchor="middle">explicit save</text></g></g><g data-edge="ov-registry-demo" data-from="ov-registry" data-to="ov-demo"><path class="ct-edge tone--neutral" data-edge="ov-registry-demo" data-marker="ctArrow-neutral" d="M1057.12 226 L1057 252" marker-end="url(#ctArrow-neutral)"/></g><g data-edge="ov-registry-real" data-from="ov-registry" data-to="ov-real"><path class="ct-edge tone--neutral" data-edge="ov-registry-real" data-marker="ctArrow-neutral" d="M1206.88 226 L1207 252" marker-end="url(#ctArrow-neutral)"/></g><g data-edge="ov-real-fail" data-from="ov-real" data-to="ov-fail"><path class="ct-edge tone--neutral" data-edge="ov-real-fail" data-marker="ctArrow-neutral" d="M1207 360 L1207 386" marker-end="url(#ctArrow-neutral)"/></g><g data-edge="ov-report-store" data-from="ov-report-engine" data-to="ov-sqlite"><path class="ct-edge tone--moss" data-edge="ov-report-store" data-marker="ctArrow-moss" d="M926 614 L988 596" marker-end="url(#ctArrow-moss)"/><g class="ct-edge-label" data-edge="ov-report-store"><rect x="917.655" y="605" width="78.69000000000001" height="18" rx="9"/><text x="957" y="617.2" text-anchor="middle">explicit save</text></g></g><g data-edge="ov-report-trust" data-from="ov-report-engine" data-to="ov-trust"><path class="ct-edge tone--moss" data-edge="ov-report-trust" data-marker="ctArrow-moss" d="M821.48 660 L725 672" marker-end="url(#ctArrow-moss)"/></g><g data-edge="ov-api-actions" data-from="ov-api" data-to="ov-actions"><path class="ct-edge tone--slate" data-edge="ov-api-actions" data-marker="ctArrow-slate" d="M376.88 238 L410 388" marker-end="url(#ctArrow-slate)" stroke-dasharray="5 5"/></g><g data-edge="ov-actions-report" data-from="ov-actions" data-to="ov-report-engine"><path class="ct-edge tone--slate" data-edge="ov-actions-report" data-marker="ctArrow-slate" d="M465.20000000000005 496 C465.20000000000005 540.82 524 640.4200000000001 524 595.6" marker-end="url(#ctArrow-slate)" stroke-dasharray="5 5"/></g><g class="ct-node ct-node--hero tone--burgundy" data-node="ov-home" role="button" aria-label="Home，交互入口。按回车查看详情"><title>点击查看：Home</title>
+        <rect x="44" y="132" width="212" height="112" rx="4" fill="#3a3024" opacity=".065"/>
+            <rect class="ct-surface" x="44" y="130" width="212" height="112" rx="4" fill="#6c2632" stroke="#6c2632" stroke-width="1"/>
+            
+            
+            
+            <text x="58" y="176" font-size="18" font-weight="700" letter-spacing="-.01em" fill="#fffaf2">Home</text>
+            <text x="58" y="198" font-size="9.6" fill="#f1e4e0">问题 · Demo · 模式 · 0–2 轮</text><text x="58" y="213.7" font-size="9.6" fill="#f1e4e0">use_saved_context 默认 false</text>
+            <rect x="57" y="142" width="24" height="17" rx="2" fill="rgba(255,255,255,.17)"/>
+            <text x="63" y="154" font-family="SFMono-Regular,Menlo,monospace" font-size="8" font-weight="700" letter-spacing=".06em" fill="#fff4ef">01</text>
+            <text x="244" y="154" text-anchor="end" font-family="SFMono-Regular,Menlo,monospace" font-size="7.6" font-weight="700" letter-spacing=".09em" fill="#e2bfc4">ROUTE /</text>
+        <rect class="ct-select-ring" x="40" y="126" width="220" height="120" rx="7" fill="none"/>
+        <rect class="ct-trace-ring" x="37" y="123" width="226" height="126" rx="9" fill="none"/>
+        <rect class="ct-focus" x="41" y="127" width="218" height="118" rx="6" fill="none" stroke="#6c2632" stroke-width="2" pointer-events="none"/>
+      </g><g class="ct-node ct-node--card tone--neutral" data-node="ov-shell" role="button" aria-label="AppShell / Router，前端外壳。按回车查看详情"><title>点击查看：AppShell / Router</title>
+        <rect x="44" y="266" width="212" height="90" rx="4" fill="#3a3024" opacity=".065"/>
+            <rect class="ct-surface" x="44" y="264" width="212" height="90" rx="4" fill="#fffdf8" stroke="#d4cdc0" stroke-width="1"/>
+            <rect x="56" y="264" width="34" height="3" fill="#1b1d19"/>
+            
+            <rect x="57" y="276" width="24" height="17" rx="2" fill="#f0ece3"/><text x="63" y="288" font-family="SFMono-Regular,Menlo,monospace" font-size="8" font-weight="700" letter-spacing=".06em" fill="#1b1d19">02</text><text x="244" y="288" text-anchor="end" font-family="SFMono-Regular,Menlo,monospace" font-size="7.6" font-weight="700" letter-spacing=".09em" fill="#919084">SHELL</text>
+            <text x="58" y="307" font-size="13.6" font-weight="650" letter-spacing="0" fill="#1b1d19">AppShell / Router</text>
+            <text x="58" y="326" font-size="9.6" fill="#3c3f38">8 个研究界面 · zh / en</text><text x="58" y="341.7" font-size="9.6" fill="#3c3f38">主题偏好仅保存在本地</text>
+            
+        <rect class="ct-select-ring" x="40" y="260" width="220" height="98" rx="7" fill="none"/>
+        <rect class="ct-trace-ring" x="37" y="257" width="226" height="104" rx="9" fill="none"/>
+        <rect class="ct-focus" x="41" y="261" width="218" height="96" rx="6" fill="none" stroke="#6c2632" stroke-width="2" pointer-events="none"/>
+      </g><g class="ct-node ct-node--card tone--neutral" data-node="ov-work" role="button" aria-label="Chamber · Review · Report，研究界面。按回车查看详情"><title>点击查看：Chamber · Review · Report</title>
+        <rect x="44" y="380" width="212" height="104" rx="4" fill="#3a3024" opacity=".065"/>
+            <rect class="ct-surface" x="44" y="378" width="212" height="104" rx="4" fill="#fffdf8" stroke="#d4cdc0" stroke-width="1"/>
+            <rect x="56" y="378" width="34" height="3" fill="#1b1d19"/>
+            
+            <rect x="57" y="390" width="24" height="17" rx="2" fill="#f0ece3"/><text x="63" y="402" font-family="SFMono-Regular,Menlo,monospace" font-size="8" font-weight="700" letter-spacing=".06em" fill="#1b1d19">03</text><text x="244" y="402" text-anchor="end" font-family="SFMono-Regular,Menlo,monospace" font-size="7.6" font-weight="700" letter-spacing=".09em" fill="#919084">READ</text>
+            <text x="58" y="421" font-size="12" font-weight="650" letter-spacing="0" fill="#1b1d19">Chamber · Review · Report</text>
+            <text x="58" y="440" font-size="9.6" fill="#3c3f38">约 550–650ms 轮询 · 绘制真实关系线</text><text x="58" y="455.7" font-size="9.6" fill="#3c3f38">匿名评审 · 偏见 · 报告 · 前后排序</text>
+            
+        <rect class="ct-select-ring" x="40" y="374" width="220" height="112" rx="7" fill="none"/>
+        <rect class="ct-trace-ring" x="37" y="371" width="226" height="118" rx="9" fill="none"/>
+        <rect class="ct-focus" x="41" y="375" width="218" height="110" rx="6" fill="none" stroke="#6c2632" stroke-width="2" pointer-events="none"/>
+      </g><g class="ct-node ct-node--card tone--neutral" data-node="ov-prefs" role="button" aria-label="Preferences / Manual，用户控制。按回车查看详情"><title>点击查看：Preferences / Manual</title>
+        <rect x="44" y="508" width="212" height="94" rx="4" fill="#3a3024" opacity=".065"/>
+            <rect class="ct-surface" x="44" y="506" width="212" height="94" rx="4" fill="#fffdf8" stroke="#d4cdc0" stroke-width="1"/>
+            <rect x="56" y="506" width="34" height="3" fill="#1b1d19"/>
+            
+            <rect x="57" y="518" width="24" height="17" rx="2" fill="#f0ece3"/><text x="63" y="530" font-family="SFMono-Regular,Menlo,monospace" font-size="8" font-weight="700" letter-spacing=".06em" fill="#1b1d19">04</text><text x="244" y="530" text-anchor="end" font-family="SFMono-Regular,Menlo,monospace" font-size="7.6" font-weight="700" letter-spacing=".09em" fill="#919084">CONTROL</text>
+            <text x="58" y="549" font-size="13.6" font-weight="650" letter-spacing="0" fill="#1b1d19">Preferences / Manual</text>
+            <text x="58" y="568" font-size="9.6" fill="#3c3f38">档案授权 · 逐次附加 · Manifest</text><text x="58" y="583.7" font-size="9.6" fill="#3c3f38">Manual：固定回答 → 评审 / 评分</text>
+            
+        <rect class="ct-select-ring" x="40" y="502" width="220" height="102" rx="7" fill="none"/>
+        <rect class="ct-trace-ring" x="37" y="499" width="226" height="108" rx="9" fill="none"/>
+        <rect class="ct-focus" x="41" y="503" width="218" height="100" rx="6" fill="none" stroke="#6c2632" stroke-width="2" pointer-events="none"/>
+      </g><g class="ct-node ct-node--card tone--neutral" data-node="ov-history" role="button" aria-label="History · Settings · Test，历史与配置。按回车查看详情"><title>点击查看：History · Settings · Test</title>
+        <rect x="44" y="626" width="212" height="76" rx="4" fill="#3a3024" opacity=".065"/>
+            <rect class="ct-surface" x="44" y="624" width="212" height="76" rx="4" fill="#fffdf8" stroke="#d4cdc0" stroke-width="1"/>
+            <rect x="56" y="624" width="34" height="3" fill="#1b1d19"/>
+            
+            <rect x="57" y="636" width="24" height="17" rx="2" fill="#f0ece3"/><text x="63" y="648" font-family="SFMono-Regular,Menlo,monospace" font-size="8" font-weight="700" letter-spacing=".06em" fill="#1b1d19">05</text><text x="244" y="648" text-anchor="end" font-family="SFMono-Regular,Menlo,monospace" font-size="7.6" font-weight="700" letter-spacing=".09em" fill="#919084">LOCAL</text>
+            <text x="58" y="667" font-size="11.8" font-weight="650" letter-spacing="0" fill="#1b1d19">History · Settings · Test</text>
+            <text x="58" y="686" font-size="9.6" fill="#3c3f38">仅显式保存记录 · 主动测试连接</text>
+            
+        <rect class="ct-select-ring" x="40" y="620" width="220" height="84" rx="7" fill="none"/>
+        <rect class="ct-trace-ring" x="37" y="617" width="226" height="90" rx="9" fill="none"/>
+        <rect class="ct-focus" x="41" y="621" width="218" height="82" rx="6" fill="none" stroke="#6c2632" stroke-width="2" pointer-events="none"/>
+      </g><g class="ct-node ct-node--card tone--neutral" data-node="ov-api" role="button" aria-label="FastAPI Gateway，接口网关。按回车查看详情"><title>点击查看：FastAPI Gateway</title>
+        <rect x="318" y="132" width="184" height="108" rx="4" fill="#3a3024" opacity=".065"/>
+            <rect class="ct-surface" x="318" y="130" width="184" height="108" rx="4" fill="#fffdf8" stroke="#d4cdc0" stroke-width="1"/>
+            <rect x="330" y="130" width="34" height="3" fill="#1b1d19"/>
+            
+            <rect x="331" y="142" width="24" height="17" rx="2" fill="#f0ece3"/><text x="337" y="154" font-family="SFMono-Regular,Menlo,monospace" font-size="8" font-weight="700" letter-spacing=".06em" fill="#1b1d19">01</text><text x="490" y="154" text-anchor="end" font-family="SFMono-Regular,Menlo,monospace" font-size="7.6" font-weight="700" letter-spacing=".09em" fill="#919084">HTTP</text>
+            <text x="332" y="173" font-size="13.6" font-weight="650" letter-spacing="0" fill="#1b1d19">FastAPI Gateway</text>
+            <text x="332" y="192" font-size="9.6" fill="#3c3f38">sessions / save / actions</text><text x="332" y="207.7" font-size="9.6" fill="#3c3f38">compare-models / test</text>
+            
+        <rect class="ct-select-ring" x="314" y="126" width="192" height="116" rx="7" fill="none"/>
+        <rect class="ct-trace-ring" x="311" y="123" width="198" height="122" rx="9" fill="none"/>
+        <rect class="ct-focus" x="315" y="127" width="190" height="114" rx="6" fill="none" stroke="#6c2632" stroke-width="2" pointer-events="none"/>
+      </g><g class="ct-node ct-node--card tone--neutral" data-node="ov-poll" role="button" aria-label="Session Polling，状态同步。按回车查看详情"><title>点击查看：Session Polling</title>
+        <rect x="318" y="264" width="184" height="96" rx="4" fill="#3a3024" opacity=".065"/>
+            <rect class="ct-surface" x="318" y="262" width="184" height="96" rx="4" fill="#fffdf8" stroke="#d4cdc0" stroke-width="1"/>
+            <rect x="330" y="262" width="34" height="3" fill="#1b1d19"/>
+            
+            <rect x="331" y="274" width="24" height="17" rx="2" fill="#f0ece3"/><text x="337" y="286" font-family="SFMono-Regular,Menlo,monospace" font-size="8" font-weight="700" letter-spacing=".06em" fill="#1b1d19">02</text><text x="490" y="286" text-anchor="end" font-family="SFMono-Regular,Menlo,monospace" font-size="7.6" font-weight="700" letter-spacing=".09em" fill="#919084">POLL</text>
+            <text x="332" y="305" font-size="13.6" font-weight="650" letter-spacing="0" fill="#1b1d19">Session Polling</text>
+            <text x="332" y="324" font-size="9.6" fill="#3c3f38">GET /api/sessions/{id}</text><text x="332" y="339.7" font-size="9.6" fill="#3c3f38">queued → complete / partial</text>
+            
+        <rect class="ct-select-ring" x="314" y="258" width="192" height="104" rx="7" fill="none"/>
+        <rect class="ct-trace-ring" x="311" y="255" width="198" height="110" rx="9" fill="none"/>
+        <rect class="ct-focus" x="315" y="259" width="190" height="102" rx="6" fill="none" stroke="#6c2632" stroke-width="2" pointer-events="none"/>
+      </g><g class="ct-node ct-node--card tone--neutral" data-node="ov-actions" role="button" aria-label="Special Actions，追加审议。按回车查看详情"><title>点击查看：Special Actions</title>
+        <rect x="318" y="390" width="184" height="108" rx="4" fill="#3a3024" opacity=".065"/>
+            <rect class="ct-surface" x="318" y="388" width="184" height="108" rx="4" fill="#fffdf8" stroke="#d4cdc0" stroke-width="1"/>
+            <rect x="330" y="388" width="34" height="3" fill="#1b1d19"/>
+            
+            <rect x="331" y="400" width="24" height="17" rx="2" fill="#f0ece3"/><text x="337" y="412" font-family="SFMono-Regular,Menlo,monospace" font-size="8" font-weight="700" letter-spacing=".06em" fill="#1b1d19">03</text><text x="490" y="412" text-anchor="end" font-family="SFMono-Regular,Menlo,monospace" font-size="7.6" font-weight="700" letter-spacing=".09em" fill="#919084">ACTIONS</text>
+            <text x="332" y="431" font-size="13.6" font-weight="650" letter-spacing="0" fill="#1b1d19">Special Actions</text>
+            <text x="332" y="450" font-size="9.6" fill="#3c3f38">追加 special_rounds 与重审</text><text x="332" y="465.7" font-size="9.6" fill="#3c3f38">不自动重写全部报告章节</text>
+            
+        <rect class="ct-select-ring" x="314" y="384" width="192" height="116" rx="7" fill="none"/>
+        <rect class="ct-trace-ring" x="311" y="381" width="198" height="122" rx="9" fill="none"/>
+        <rect class="ct-focus" x="315" y="385" width="190" height="114" rx="6" fill="none" stroke="#6c2632" stroke-width="2" pointer-events="none"/>
+      </g><g class="ct-node ct-node--card tone--neutral" data-node="ov-manual" role="button" aria-label="Manual &amp; Export，比较与导出。按回车查看详情"><title>点击查看：Manual &amp; Export</title>
+        <rect x="318" y="528" width="184" height="92" rx="4" fill="#3a3024" opacity=".065"/>
+            <rect class="ct-surface" x="318" y="526" width="184" height="92" rx="4" fill="#fffdf8" stroke="#d4cdc0" stroke-width="1"/>
+            <rect x="330" y="526" width="34" height="3" fill="#1b1d19"/>
+            
+            <rect x="331" y="538" width="24" height="17" rx="2" fill="#f0ece3"/><text x="337" y="550" font-family="SFMono-Regular,Menlo,monospace" font-size="8" font-weight="700" letter-spacing=".06em" fill="#1b1d19">04</text><text x="490" y="550" text-anchor="end" font-family="SFMono-Regular,Menlo,monospace" font-size="7.6" font-weight="700" letter-spacing=".09em" fill="#919084">IMPORT</text>
+            <text x="332" y="569" font-size="13.6" font-weight="650" letter-spacing="0" fill="#1b1d19">Manual &amp; Export</text>
+            <text x="332" y="588" font-size="9.6" fill="#3c3f38">/manual/compare 词法启发式</text><text x="332" y="603.7" font-size="9.6" fill="#3c3f38">Markdown · 浏览器打印 PDF</text>
+            
+        <rect class="ct-select-ring" x="314" y="522" width="192" height="100" rx="7" fill="none"/>
+        <rect class="ct-trace-ring" x="311" y="519" width="198" height="106" rx="9" fill="none"/>
+        <rect class="ct-focus" x="315" y="523" width="190" height="98" rx="6" fill="none" stroke="#6c2632" stroke-width="2" pointer-events="none"/>
+      </g><g class="ct-node ct-node--hero tone--burgundy" data-node="ov-service" role="button" aria-label="CouncilService，核心编排器。按回车查看详情"><title>点击查看：CouncilService</title>
+        <rect x="524" y="132" width="402" height="140" rx="4" fill="#3a3024" opacity=".065"/>
+            <rect class="ct-surface" x="524" y="130" width="402" height="140" rx="4" fill="#6c2632" stroke="#6c2632" stroke-width="1"/>
+            
+            
+            
+            <text x="538" y="176" font-size="18" font-weight="700" letter-spacing="-.01em" fill="#fffaf2">CouncilService</text>
+            <text x="538" y="198" font-size="9.6" fill="#f1e4e0">asyncio 后台任务 · 运行中仅内存 · 显式 save 才入历史</text><text x="538" y="213.7" font-size="9.6" fill="#f1e4e0">默认 7 位非主席盲评 · Chair 在 0–2 轮与预算内决策</text><text x="538" y="229.4" font-size="9.6" fill="#f1e4e0">model_calls · fallback_from · partial · stop_record</text>
+            <text x="538" y="260" font-family="SFMono-Regular,Menlo,monospace" font-size="7.1" fill="#ead0d2">server/app/orchestrator.py</text><rect x="537" y="142" width="24" height="17" rx="2" fill="rgba(255,255,255,.17)"/>
+            <text x="543" y="154" font-family="SFMono-Regular,Menlo,monospace" font-size="8" font-weight="700" letter-spacing=".06em" fill="#fff4ef">05</text>
+            <text x="914" y="154" text-anchor="end" font-family="SFMono-Regular,Menlo,monospace" font-size="7.6" font-weight="700" letter-spacing=".09em" fill="#e2bfc4">ORCHESTRATOR</text>
+        <rect class="ct-select-ring" x="520" y="126" width="410" height="148" rx="7" fill="none"/>
+        <rect class="ct-trace-ring" x="517" y="123" width="416" height="154" rx="9" fill="none"/>
+        <rect class="ct-focus" x="521" y="127" width="408" height="146" rx="6" fill="none" stroke="#6c2632" stroke-width="2" pointer-events="none"/>
+      </g><g class="ct-node ct-node--card tone--neutral" data-node="ov-context" role="button" aria-label="Context Firewall，上下文隔离。按回车查看详情"><title>点击查看：Context Firewall</title>
+        <rect x="524" y="300" width="192" height="106" rx="4" fill="#3a3024" opacity=".065"/>
+            <rect class="ct-surface" x="524" y="298" width="192" height="106" rx="4" fill="#fffdf8" stroke="#d4cdc0" stroke-width="1"/>
+            <rect x="536" y="298" width="34" height="3" fill="#1b1d19"/>
+            
+            <rect x="537" y="310" width="24" height="17" rx="2" fill="#f0ece3"/><text x="543" y="322" font-family="SFMono-Regular,Menlo,monospace" font-size="8" font-weight="700" letter-spacing=".06em" fill="#1b1d19">06</text><text x="704" y="322" text-anchor="end" font-family="SFMono-Regular,Menlo,monospace" font-size="7.6" font-weight="700" letter-spacing=".09em" fill="#919084">CONTEXT</text>
+            <text x="538" y="341" font-size="13.6" font-weight="650" letter-spacing="0" fill="#1b1d19">Context Firewall</text>
+            <text x="538" y="360" font-size="9.6" fill="#3c3f38">consent + per-run opt-in</text><text x="538" y="375.7" font-size="9.6" fill="#3c3f38">ContextManifest 审计</text>
+            
+        <rect class="ct-select-ring" x="520" y="294" width="200" height="114" rx="7" fill="none"/>
+        <rect class="ct-trace-ring" x="517" y="291" width="206" height="120" rx="9" fill="none"/>
+        <rect class="ct-focus" x="521" y="295" width="198" height="112" rx="6" fill="none" stroke="#6c2632" stroke-width="2" pointer-events="none"/>
+      </g><g class="ct-node ct-node--card tone--neutral" data-node="ov-normalizers" role="button" aria-label="Schema + Integrity，结构校验。按回车查看详情"><title>点击查看：Schema + Integrity</title>
+        <rect x="734" y="300" width="192" height="106" rx="4" fill="#3a3024" opacity=".065"/>
+            <rect class="ct-surface" x="734" y="298" width="192" height="106" rx="4" fill="#fffdf8" stroke="#d4cdc0" stroke-width="1"/>
+            <rect x="746" y="298" width="34" height="3" fill="#1b1d19"/>
+            
+            <rect x="747" y="310" width="24" height="17" rx="2" fill="#f0ece3"/><text x="753" y="322" font-family="SFMono-Regular,Menlo,monospace" font-size="8" font-weight="700" letter-spacing=".06em" fill="#1b1d19">07</text><text x="914" y="322" text-anchor="end" font-family="SFMono-Regular,Menlo,monospace" font-size="7.6" font-weight="700" letter-spacing=".09em" fill="#919084">SCHEMA</text>
+            <text x="748" y="341" font-size="13.6" font-weight="650" letter-spacing="0" fill="#1b1d19">Schema + Integrity</text>
+            <text x="748" y="360" font-size="9.6" fill="#3c3f38">evidence anchor 校验与降级</text><text x="748" y="375.7" font-size="9.6" fill="#3c3f38">set_equal · hash · calls</text>
+            
+        <rect class="ct-select-ring" x="730" y="294" width="200" height="114" rx="7" fill="none"/>
+        <rect class="ct-trace-ring" x="727" y="291" width="206" height="120" rx="9" fill="none"/>
+        <rect class="ct-focus" x="731" y="295" width="198" height="112" rx="6" fill="none" stroke="#6c2632" stroke-width="2" pointer-events="none"/>
+      </g><g class="ct-node ct-node--card tone--neutral" data-node="ov-stages" role="button" aria-label="Seven-Stage Workflow，阶段状态机。按回车查看详情"><title>点击查看：Seven-Stage Workflow</title>
+        <rect x="524" y="432" width="192" height="112" rx="4" fill="#3a3024" opacity=".065"/>
+            <rect class="ct-surface" x="524" y="430" width="192" height="112" rx="4" fill="#fffdf8" stroke="#d4cdc0" stroke-width="1"/>
+            <rect x="536" y="430" width="34" height="3" fill="#1b1d19"/>
+            
+            <rect x="537" y="442" width="24" height="17" rx="2" fill="#f0ece3"/><text x="543" y="454" font-family="SFMono-Regular,Menlo,monospace" font-size="8" font-weight="700" letter-spacing=".06em" fill="#1b1d19">08</text><text x="704" y="454" text-anchor="end" font-family="SFMono-Regular,Menlo,monospace" font-size="7.6" font-weight="700" letter-spacing=".09em" fill="#919084">FLOW</text>
+            <text x="538" y="473" font-size="13.6" font-weight="650" letter-spacing="0" fill="#1b1d19">Seven-Stage Workflow</text>
+            <text x="538" y="492" font-size="9.6" fill="#3c3f38">Objective freeze → 重排 → hash</text><text x="538" y="507.7" font-size="9.6" fill="#3c3f38">0–2 轮 · budget · stop_record</text><text x="538" y="523.4" font-size="9.6" fill="#3c3f38">Manual：固定回答 → 交叉 → 综合</text>
+            
+        <rect class="ct-select-ring" x="520" y="426" width="200" height="120" rx="7" fill="none"/>
+        <rect class="ct-trace-ring" x="517" y="423" width="206" height="126" rx="9" fill="none"/>
+        <rect class="ct-focus" x="521" y="427" width="198" height="118" rx="6" fill="none" stroke="#6c2632" stroke-width="2" pointer-events="none"/>
+      </g><g class="ct-node ct-node--card tone--neutral" data-node="ov-relations" role="button" aria-label="Public / Private Review，匿名与解盲。按回车查看详情"><title>点击查看：Public / Private Review</title>
+        <rect x="734" y="432" width="192" height="112" rx="4" fill="#3a3024" opacity=".065"/>
+            <rect class="ct-surface" x="734" y="430" width="192" height="112" rx="4" fill="#fffdf8" stroke="#d4cdc0" stroke-width="1"/>
+            <rect x="746" y="430" width="34" height="3" fill="#1b1d19"/>
+            
+            <rect x="747" y="442" width="24" height="17" rx="2" fill="#f0ece3"/><text x="753" y="454" font-family="SFMono-Regular,Menlo,monospace" font-size="8" font-weight="700" letter-spacing=".06em" fill="#1b1d19">09</text><text x="914" y="454" text-anchor="end" font-family="SFMono-Regular,Menlo,monospace" font-size="7.6" font-weight="700" letter-spacing=".09em" fill="#919084">ANONYMITY</text>
+            <text x="748" y="473" font-size="11.8" font-weight="650" letter-spacing="0" fill="#1b1d19">Public / Private Review</text>
+            <text x="748" y="492" font-size="9.6" fill="#3c3f38">artifact · order · response</text><text x="748" y="507.7" font-size="9.6" fill="#3c3f38">_private_identity_map 仅服务端</text>
+            <text x="748" y="532" font-family="SFMono-Regular,Menlo,monospace" font-size="7.1" fill="#919084">orchestrator.py · invariants.py</text>
+        <rect class="ct-select-ring" x="730" y="426" width="200" height="120" rx="7" fill="none"/>
+        <rect class="ct-trace-ring" x="727" y="423" width="206" height="126" rx="9" fill="none"/>
+        <rect class="ct-focus" x="731" y="427" width="198" height="118" rx="6" fill="none" stroke="#6c2632" stroke-width="2" pointer-events="none"/>
+      </g><g class="ct-node ct-node--flat tone--moss" data-node="ov-report-engine" role="button" aria-label="Report &amp; Reopen Engine，综合输出。按回车查看详情"><title>点击查看：Report &amp; Reopen Engine</title>
+        
+            <rect class="ct-surface" x="524" y="568" width="402" height="92" rx="4" fill="#dce4db" stroke="#acc0b0" stroke-width="1"/>
+            
+            <rect x="524" y="568" width="3" height="92" fill="#2e473a"/>
+            <rect x="537" y="580" width="24" height="17" rx="2" fill="#dce4db"/><text x="543" y="592" font-family="SFMono-Regular,Menlo,monospace" font-size="8" font-weight="700" letter-spacing=".06em" fill="#2e473a">10</text><text x="914" y="592" text-anchor="end" font-family="SFMono-Regular,Menlo,monospace" font-size="7.6" font-weight="700" letter-spacing=".09em" fill="#919084">OUTPUT</text>
+            <text x="538" y="611" font-size="13.6" font-weight="650" letter-spacing="0" fill="#1b1d19">Report &amp; Reopen Engine</text>
+            <text x="538" y="630" font-size="9.6" fill="#3c3f38">证据分层 · 少数派硬规则 · 反证条件 · identity_reveal</text><text x="538" y="645.7" font-size="9.6" fill="#3c3f38">Objective 前后集中核对；特殊动作追加记录而非全篇改写</text>
+            
+        <rect class="ct-select-ring" x="520" y="564" width="410" height="100" rx="7" fill="none"/>
+        <rect class="ct-trace-ring" x="517" y="561" width="416" height="106" rx="9" fill="none"/>
+        <rect class="ct-focus" x="521" y="565" width="408" height="98" rx="6" fill="none" stroke="#6c2632" stroke-width="2" pointer-events="none"/>
+      </g><g class="ct-node ct-node--hero tone--ink" data-node="ov-registry" role="button" aria-label="ProviderRegistry，Provider 抽象。按回车查看详情"><title>点击查看：ProviderRegistry</title>
+        <rect x="988" y="132" width="288" height="96" rx="4" fill="#3a3024" opacity=".065"/>
+            <rect class="ct-surface" x="988" y="130" width="288" height="96" rx="4" fill="#1b1d19" stroke="#11120f" stroke-width="1"/>
+            
+            
+            
+            <text x="1002" y="176" font-size="18" font-weight="700" letter-spacing="-.01em" fill="#fffaf2">ProviderRegistry</text>
+            <text x="1002" y="198" font-size="9.6" fill="#ded9cc">统一 LLMProvider.generate_json()</text><text x="1002" y="213.7" font-size="9.6" fill="#ded9cc">GET /settings 不探测 · POST /test 主动测试</text>
+            <rect x="1001" y="142" width="24" height="17" rx="2" fill="rgba(255,255,255,.13)"/>
+            <text x="1007" y="154" font-family="SFMono-Regular,Menlo,monospace" font-size="8" font-weight="700" letter-spacing=".06em" fill="#d9d3c7">11</text>
+            <text x="1264" y="154" text-anchor="end" font-family="SFMono-Regular,Menlo,monospace" font-size="7.6" font-weight="700" letter-spacing=".09em" fill="#a9a497">REGISTRY</text>
+        <rect class="ct-select-ring" x="984" y="126" width="296" height="104" rx="7" fill="none"/>
+        <rect class="ct-trace-ring" x="981" y="123" width="302" height="110" rx="9" fill="none"/>
+        <rect class="ct-focus" x="985" y="127" width="294" height="102" rx="6" fill="none" stroke="#6c2632" stroke-width="2" pointer-events="none"/>
+      </g><g class="ct-node ct-node--card tone--moss" data-node="ov-demo" role="button" aria-label="Demo Engine，本地模拟引擎。按回车查看详情"><title>点击查看：Demo Engine</title>
+        <rect x="988" y="254" width="138" height="108" rx="4" fill="#3a3024" opacity=".065"/>
+            <rect class="ct-surface" x="988" y="252" width="138" height="108" rx="4" fill="#fffdf8" stroke="#acc0b0" stroke-width="1"/>
+            <rect x="1000" y="252" width="34" height="3" fill="#2e473a"/>
+            
+            <rect x="1001" y="264" width="24" height="17" rx="2" fill="#dce4db"/><text x="1007" y="276" font-family="SFMono-Regular,Menlo,monospace" font-size="8" font-weight="700" letter-spacing=".06em" fill="#2e473a">12</text><text x="1114" y="276" text-anchor="end" font-family="SFMono-Regular,Menlo,monospace" font-size="7.6" font-weight="700" letter-spacing=".09em" fill="#919084">DEMO</text>
+            <text x="1002" y="295" font-size="13.6" font-weight="650" letter-spacing="0" fill="#1b1d19">Demo Engine</text>
+            <text x="1002" y="314" font-size="9.6" fill="#3c3f38">三条预置案例</text><text x="1002" y="329.7" font-size="9.6" fill="#3c3f38">任意问题通用模拟</text><text x="1002" y="345.4" font-size="9.6" fill="#3c3f38">零费用 · 明示 DEMO</text>
+            
+        <rect class="ct-select-ring" x="984" y="248" width="146" height="116" rx="7" fill="none"/>
+        <rect class="ct-trace-ring" x="981" y="245" width="152" height="122" rx="9" fill="none"/>
+        <rect class="ct-focus" x="985" y="249" width="144" height="114" rx="6" fill="none" stroke="#6c2632" stroke-width="2" pointer-events="none"/>
+      </g><g class="ct-node ct-node--card tone--ochre" data-node="ov-real" role="button" aria-label="OpenAI / DeepSeek，真实 Provider。按回车查看详情"><title>点击查看：OpenAI / DeepSeek</title>
+        <rect x="1138" y="254" width="138" height="108" rx="4" fill="#3a3024" opacity=".065"/>
+            <rect class="ct-surface" x="1138" y="252" width="138" height="108" rx="4" fill="#fffdf8" stroke="#d4bd98" stroke-width="1"/>
+            <rect x="1150" y="252" width="34" height="3" fill="#996427"/>
+            
+            <rect x="1151" y="264" width="24" height="17" rx="2" fill="#eee1ca"/><text x="1157" y="276" font-family="SFMono-Regular,Menlo,monospace" font-size="8" font-weight="700" letter-spacing=".06em" fill="#996427">13</text><text x="1264" y="276" text-anchor="end" font-family="SFMono-Regular,Menlo,monospace" font-size="7.6" font-weight="700" letter-spacing=".09em" fill="#919084">HTTPX</text>
+            <text x="1152" y="295" font-size="10.8" font-weight="650" letter-spacing="0" fill="#1b1d19">OpenAI / DeepSeek</text>
+            <text x="1152" y="314" font-size="9.6" fill="#3c3f38">兼容协议 · JSON mode</text><text x="1152" y="329.7" font-size="9.6" fill="#3c3f38">有限重试 · 修复</text><text x="1152" y="345.4" font-size="9.6" fill="#3c3f38">需后端密钥 · 未实测</text>
+            
+        <rect class="ct-select-ring" x="1134" y="248" width="146" height="116" rx="7" fill="none"/>
+        <rect class="ct-trace-ring" x="1131" y="245" width="152" height="122" rx="9" fill="none"/>
+        <rect class="ct-focus" x="1135" y="249" width="144" height="114" rx="6" fill="none" stroke="#6c2632" stroke-width="2" pointer-events="none"/>
+      </g><g class="ct-node ct-node--card tone--neutral" data-node="ov-manual-import" role="button" aria-label="Manual Import，人工输入。按回车查看详情"><title>点击查看：Manual Import</title>
+        <rect x="988" y="388" width="138" height="80" rx="4" fill="#3a3024" opacity=".065"/>
+            <rect class="ct-surface" x="988" y="386" width="138" height="80" rx="4" fill="#fffdf8" stroke="#d4cdc0" stroke-width="1"/>
+            <rect x="1000" y="386" width="34" height="3" fill="#1b1d19"/>
+            
+            <rect x="1001" y="398" width="24" height="17" rx="2" fill="#f0ece3"/><text x="1007" y="410" font-family="SFMono-Regular,Menlo,monospace" font-size="8" font-weight="700" letter-spacing=".06em" fill="#1b1d19">14</text><text x="1114" y="410" text-anchor="end" font-family="SFMono-Regular,Menlo,monospace" font-size="7.6" font-weight="700" letter-spacing=".09em" fill="#919084">MANUAL</text>
+            <text x="1002" y="429" font-size="13.6" font-weight="650" letter-spacing="0" fill="#1b1d19">Manual Import</text>
+            <text x="1002" y="448" font-size="9.6" fill="#3c3f38">粘贴回答 · 人工评分</text>
+            
+        <rect class="ct-select-ring" x="984" y="382" width="146" height="88" rx="7" fill="none"/>
+        <rect class="ct-trace-ring" x="981" y="379" width="152" height="94" rx="9" fill="none"/>
+        <rect class="ct-focus" x="985" y="383" width="144" height="86" rx="6" fill="none" stroke="#6c2632" stroke-width="2" pointer-events="none"/>
+      </g><g class="ct-node ct-node--card tone--burgundy" data-node="ov-fail" role="button" aria-label="Safe Failure，失败处理。按回车查看详情"><title>点击查看：Safe Failure</title>
+        <rect x="1138" y="388" width="138" height="80" rx="4" fill="#3a3024" opacity=".065"/>
+            <rect class="ct-surface" x="1138" y="386" width="138" height="80" rx="4" fill="#fffdf8" stroke="#c8aeb2" stroke-width="1"/>
+            <rect x="1150" y="386" width="34" height="3" fill="#6c2632"/>
+            
+            <rect x="1151" y="398" width="24" height="17" rx="2" fill="#eadadd"/><text x="1157" y="410" font-family="SFMono-Regular,Menlo,monospace" font-size="8" font-weight="700" letter-spacing=".06em" fill="#6c2632">15</text><text x="1264" y="410" text-anchor="end" font-family="SFMono-Regular,Menlo,monospace" font-size="7.6" font-weight="700" letter-spacing=".09em" fill="#919084">SAFE</text>
+            <text x="1152" y="429" font-size="13.6" font-weight="650" letter-spacing="0" fill="#1b1d19">Safe Failure</text>
+            <text x="1152" y="448" font-size="9.6" fill="#3c3f38">错误脱敏 · 失败可见</text>
+            
+        <rect class="ct-select-ring" x="1134" y="382" width="146" height="88" rx="7" fill="none"/>
+        <rect class="ct-trace-ring" x="1131" y="379" width="152" height="94" rx="9" fill="none"/>
+        <rect class="ct-focus" x="1135" y="383" width="144" height="86" rx="6" fill="none" stroke="#6c2632" stroke-width="2" pointer-events="none"/>
+      </g><g class="ct-node ct-node--card tone--slate" data-node="ov-sqlite" role="button" aria-label="SQLite WAL · Explicit Save，本地存储。按回车查看详情"><title>点击查看：SQLite WAL · Explicit Save</title>
+        <rect x="988" y="550" width="288" height="96" rx="4" fill="#3a3024" opacity=".065"/>
+            <rect class="ct-surface" x="988" y="548" width="288" height="96" rx="4" fill="#fffdf8" stroke="#b7c5ca" stroke-width="1"/>
+            <rect x="1000" y="548" width="34" height="3" fill="#495c64"/>
+            
+            <rect x="1001" y="560" width="24" height="17" rx="2" fill="#dfe5e7"/><text x="1007" y="572" font-family="SFMono-Regular,Menlo,monospace" font-size="8" font-weight="700" letter-spacing=".06em" fill="#495c64">16</text><text x="1264" y="572" text-anchor="end" font-family="SFMono-Regular,Menlo,monospace" font-size="7.6" font-weight="700" letter-spacing=".09em" fill="#919084">STORE</text>
+            <text x="1002" y="591" font-size="12.5" font-weight="650" letter-spacing="0" fill="#1b1d19">SQLite WAL · Explicit Save</text>
+            <text x="1002" y="610" font-size="9.6" fill="#3c3f38">运行中仅内存 · POST /save 才入历史</text><text x="1002" y="625.7" font-size="9.6" fill="#3c3f38">sessions / preferences JSON · GET 只列已保存</text>
+            
+        <rect class="ct-select-ring" x="984" y="544" width="296" height="104" rx="7" fill="none"/>
+        <rect class="ct-trace-ring" x="981" y="541" width="302" height="110" rx="9" fill="none"/>
+        <rect class="ct-focus" x="985" y="545" width="294" height="102" rx="6" fill="none" stroke="#6c2632" stroke-width="2" pointer-events="none"/>
+      </g><g class="ct-node ct-node--strip tone--moss" data-node="ov-trust" role="button" aria-label="TRUST CONTRACT · 证据分层 / 少数派保留 / 显式解盲，可信度契约。按回车查看详情"><title>点击查看：TRUST CONTRACT · 证据分层 / 少数派保留 / 显式解盲</title>
+        <rect x="524" y="673" width="402" height="34" rx="3" fill="#dce4db" stroke="#acc0b0" stroke-width=".9"/>
+          <rect x="524" y="673" width="3" height="34" fill="#2e473a"/>
+          <text x="536" y="693.08" font-size="10.5" font-weight="700" fill="#2e473a">TRUST CONTRACT · 证据分层 / 少数派保留 / 显式解盲</text>
+          <text x="916" y="693.08" text-anchor="end" font-family="SFMono-Regular,Menlo,monospace" font-size="7.4" font-weight="700" fill="#2e473a" opacity=".8">ANCHOR · MINORITY · REVEAL</text>
+        <rect class="ct-select-ring" x="520" y="668" width="410" height="42" rx="7" fill="none"/>
+        <rect class="ct-trace-ring" x="517" y="665" width="416" height="48" rx="9" fill="none"/>
+        <rect class="ct-focus" x="521" y="669" width="408" height="40" rx="6" fill="none" stroke="#6c2632" stroke-width="2" pointer-events="none"/>
+      </g><g class="ct-node ct-node--strip tone--burgundy" data-node="ov-secrets" role="button" aria-label="SECRETS · 仅后端 .env 读取，安全边界。按回车查看详情"><title>点击查看：SECRETS · 仅后端 .env 读取</title>
+        <rect x="988" y="665" width="288" height="38" rx="3" fill="#eadadd" stroke="#c8aeb2" stroke-width=".9"/>
+          <rect x="988" y="665" width="3" height="38" fill="#6c2632"/>
+          <text x="1000" y="687.56" font-size="10.5" font-weight="700" fill="#6c2632">SECRETS · 仅后端 .env 读取</text>
+          <text x="1266" y="687.56" text-anchor="end" font-family="SFMono-Regular,Menlo,monospace" font-size="7.4" font-weight="700" fill="#6c2632" opacity=".8">NO BROWSER · DB · LOGS</text>
+        <rect class="ct-select-ring" x="984" y="660" width="296" height="46" rx="7" fill="none"/>
+        <rect class="ct-trace-ring" x="981" y="657" width="302" height="52" rx="9" fill="none"/>
+        <rect class="ct-focus" x="985" y="661" width="294" height="44" rx="6" fill="none" stroke="#6c2632" stroke-width="2" pointer-events="none"/>
+      </g></g></svg>

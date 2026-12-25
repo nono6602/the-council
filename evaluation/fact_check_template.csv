@@ -1,0 +1,2 @@
+run_id,claim_id,claim,verdict,evidence_anchor_json,checked_by,checked_at,notes
+E01-career-M2-0001,C1,"Replace with an atomic checkable claim",supported,"{\"source_type\":\"user_prompt\",\"source_id\":\"E01-career\",\"locator\":\"question_en\"}",R1,2026-12-18T00:00:00Z,"Only supported or contradicted claims count toward verified accuracy; unverifiable is reported separately"

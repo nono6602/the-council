@@ -1,0 +1,16 @@
+import { chromium } from 'playwright';
+import path from 'node:path';
+import { fileURLToPath, pathToFileURL } from 'node:url';
+const project = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
+const browser = await chromium.launch({headless:true});
+const page = await browser.newPage({viewport:{width:1440,height:1000}, acceptDownloads:true});
+const errors=[];
+page.on('console',m=>{if(m.type()==='error') errors.push('console: '+m.text())});
+page.on('pageerror',e=>errors.push('pageerror: '+e.message));
+await page.goto(pathToFileURL(path.join(project, 'runtime-logic-map.html')).href);
+await page.waitForTimeout(800);
+console.log('title', await page.title());
+console.log('tabs', await page.locator('.tab').count(), 'nodes', await page.locator('.ct-node').count(), 'errors', errors);
+console.log('overflow', await page.evaluate(()=>({sw:document.documentElement.scrollWidth,cw:document.documentElement.clientWidth,sh:document.documentElement.scrollHeight,ch:document.documentElement.clientHeight})));
+await page.screenshot({path:path.join(project, 'artifacts/map/smoke-overview.png'),fullPage:false});
+await browser.close();

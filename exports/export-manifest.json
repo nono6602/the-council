@@ -1,0 +1,61 @@
+{
+  "generated_at": "2026-12-18T05:50:24.858Z",
+  "source": {
+    "file": "runtime-logic-map.html",
+    "bytes": 192829,
+    "sha256": "50c652722b594e76b74196dbce0a06a420e29f21e56869b7e34827dafebc5571"
+  },
+  "exports": {
+    "html": {
+      "file": "THE_COUNCIL_runtime_logic_map.html",
+      "bytes": 192829,
+      "sha256": "50c652722b594e76b74196dbce0a06a420e29f21e56869b7e34827dafebc5571",
+      "standalone": true,
+      "inline_css_js_and_svg": true,
+      "external_resource_references": 0,
+      "layout": "panorama",
+      "page_scroll": "native-browser-scroll",
+      "wheel_zoom_disabled": true,
+      "manual_zoom_controls_kept": true
+    },
+    "png": {
+      "file": "THE_COUNCIL_runtime_logic_map.png",
+      "bytes": 1125346,
+      "sha256": "2c21fc24ff7f5b75658bc6e786b858830f7bedd8e76eac7d49f2c5b570bf5de4",
+      "width": 5280,
+      "height": 2960,
+      "scale": "4× overview scene"
+    },
+    "pdf": {
+      "file": "THE_COUNCIL_runtime_logic_map.pdf",
+      "bytes": 2381397,
+      "sha256": "abbecfd8d5e4f55092e0259b54eca02c60c44bdc79db3fcf4ed8d0e947a26390",
+      "pages": 7,
+      "format": "A4 landscape",
+      "scenes": [
+        "overview",
+        "loop",
+        "agents",
+        "providers",
+        "personal",
+        "data",
+        "theory"
+      ]
+    }
+  },
+  "runtime_checks": {
+    "htmlIsSingleFile": true,
+    "interactiveSource": "runtime-logic-map.html",
+    "tabsVisited": 7,
+    "nodeClickOpenedInspector": true,
+    "nodeHoverChangedStyle": true,
+    "pageScrollable": true,
+    "wheelScrollsPage": true,
+    "wheelLeavesZoomUnchanged": true,
+    "manualZoomControlsWork": true,
+    "traceHighlightsDiagram": true,
+    "externalRequests": [],
+    "consoleErrors": [],
+    "pageErrors": []
+  }
+}

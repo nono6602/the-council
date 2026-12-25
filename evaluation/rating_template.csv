@@ -1,0 +1,2 @@
+run_id,task_id,condition,rater_id,blinded_position,coverage,accuracy,diversity,evidence_quality,bias,disagreement_usefulness,hard_constraint_compliance,notes
+E01-career-M2-0001,E01-career,M2,R1,1,4,4,4,4,4,4,4,"Example row: replace with an independent rater score after blinding"

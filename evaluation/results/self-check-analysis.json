@@ -1,0 +1,5876 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-17T16:13:49.741398Z",
+  "packet_id": "council-eval-self-check-2c9f3c14e4e2",
+  "provenance": {
+    "harness_version": "1.0.0",
+    "generated_at": "2026-12-17T16:13:49.453204Z",
+    "task_manifest_version": "1.0.0",
+    "task_manifest_frozen_at": "2026-12-18",
+    "task_manifest_sha256": "7b803a501efe11529aac73fbed98e745ac6df8a19b3c3f9365d0f3611a41fcbd",
+    "rubric_sha256": "07c658834b934966434241374b67f428446d304dd1e10e6004a2ac5e6a925dc8",
+    "mode": "self-check",
+    "paid_calls_made": 0,
+    "empirical_claim_allowed": false,
+    "warning": "All runs are deterministic synthetic fixtures for pipeline verification only."
+  },
+  "quality_control": {
+    "empirical_claim_allowed": false,
+    "contains_synthetic_runs": true,
+    "contains_demo_runs": true,
+    "ratings_supplied": false,
+    "fact_checks_supplied": false,
+    "warnings": [
+      "This packet contains Demo or synthetic self-check runs. It validates the harness and must not support effectiveness claims about models or multi-agent systems.",
+      "No human ratings CSV supplied: coverage is structural, while accuracy, nuanced evidence quality and bias require independent raters.",
+      "No fact-check CSV supplied: checkable-claim accuracy is unavailable (null)."
+    ]
+  },
+  "tasks": {
+    "manifest_version": "1.0.0",
+    "frozen_at": "2026-12-18",
+    "count": 12
+  },
+  "conditions": [
+    {
+      "condition": "B0",
+      "run_count": 12,
+      "completed_count": 12,
+      "partial_count": 0,
+      "failed_count": 0,
+      "coverage": {
+        "mean": 0.75,
+        "median": 0.75,
+        "available_n": 12
+      },
+      "diversity_structural": {
+        "mean_ratio_vs_expected": 0.75,
+        "median_ratio_vs_expected": 0.75,
+        "available_n": 12
+      },
+      "hard_constraint_compliance": {
+        "mean": 1.0,
+        "median": 1.0,
+        "available_n": 12
+      },
+      "evidence_structure": {
+        "mean_anchor_coverage": 0.6667,
+        "available_n": 12,
+        "total_evidence_items": 36,
+        "total_ungrounded_verified_facts": 0,
+        "total_invalid_evidence_types": 0
+      },
+      "bias": {
+        "total_events": 24,
+        "total_evidence_coded": 12,
+        "total_uncoded_assessments": 0,
+        "note": "Counts of evidence-coded events; no percentage or latent bias rate is inferred."
+      },
+      "personalisation": {
+        "runs_with_integrity_data": 12,
+        "retention_violations": 0,
+        "hash_mismatches": 0
+      },
+      "process": {
+        "latency_ms": {
+          "mean": 1655.0,
+          "median": 1655.0,
+          "p95": 1710.0,
+          "available_n": 12
+        },
+        "cost_usd": {
+          "total_known": null,
+          "mean_known": null,
+          "available_n": 0,
+          "missing_n": 12,
+          "note": "null means pricing/receipt data were unavailable, never assumed zero."
+        },
+        "fallback_calls": 0,
+        "failed_calls": 0
+      }
+    },
+    {
+      "condition": "B1",
+      "run_count": 12,
+      "completed_count": 12,
+      "partial_count": 0,
+      "failed_count": 0,
+      "coverage": {
+        "mean": 0.75,
+        "median": 0.75,
+        "available_n": 12
+      },
+      "diversity_structural": {
+        "mean_ratio_vs_expected": 0.75,
+        "median_ratio_vs_expected": 0.75,
+        "available_n": 12
+      },
+      "hard_constraint_compliance": {
+        "mean": 1.0,
+        "median": 1.0,
+        "available_n": 12
+      },
+      "evidence_structure": {
+        "mean_anchor_coverage": 0.6667,
+        "available_n": 12,
+        "total_evidence_items": 36,
+        "total_ungrounded_verified_facts": 0,
+        "total_invalid_evidence_types": 0
+      },
+      "bias": {
+        "total_events": 24,
+        "total_evidence_coded": 12,
+        "total_uncoded_assessments": 0,
+        "note": "Counts of evidence-coded events; no percentage or latent bias rate is inferred."
+      },
+      "personalisation": {
+        "runs_with_integrity_data": 12,
+        "retention_violations": 0,
+        "hash_mismatches": 0
+      },
+      "process": {
+        "latency_ms": {
+          "mean": 1755.0,
+          "median": 1755.0,
+          "p95": 1810.0,
+          "available_n": 12
+        },
+        "cost_usd": {
+          "total_known": null,
+          "mean_known": null,
+          "available_n": 0,
+          "missing_n": 12,
+          "note": "null means pricing/receipt data were unavailable, never assumed zero."
+        },
+        "fallback_calls": 0,
+        "failed_calls": 0
+      }
+    },
+    {
+      "condition": "M1",
+      "run_count": 12,
+      "completed_count": 12,
+      "partial_count": 0,
+      "failed_count": 0,
+      "coverage": {
+        "mean": 0.75,
+        "median": 0.75,
+        "available_n": 12
+      },
+      "diversity_structural": {
+        "mean_ratio_vs_expected": 0.75,
+        "median_ratio_vs_expected": 0.75,
+        "available_n": 12
+      },
+      "hard_constraint_compliance": {
+        "mean": 1.0,
+        "median": 1.0,
+        "available_n": 12
+      },
+      "evidence_structure": {
+        "mean_anchor_coverage": 0.6667,
+        "available_n": 12,
+        "total_evidence_items": 36,
+        "total_ungrounded_verified_facts": 0,
+        "total_invalid_evidence_types": 0
+      },
+      "bias": {
+        "total_events": 24,
+        "total_evidence_coded": 12,
+        "total_uncoded_assessments": 0,
+        "note": "Counts of evidence-coded events; no percentage or latent bias rate is inferred."
+      },
+      "personalisation": {
+        "runs_with_integrity_data": 12,
+        "retention_violations": 0,
+        "hash_mismatches": 0
+      },
+      "process": {
+        "latency_ms": {
+          "mean": 2455.0,
+          "median": 2455.0,
+          "p95": 2510.0,
+          "available_n": 12
+        },
+        "cost_usd": {
+          "total_known": null,
+          "mean_known": null,
+          "available_n": 0,
+          "missing_n": 12,
+          "note": "null means pricing/receipt data were unavailable, never assumed zero."
+        },
+        "fallback_calls": 0,
+        "failed_calls": 0
+      }
+    },
+    {
+      "condition": "M2",
+      "run_count": 12,
+      "completed_count": 12,
+      "partial_count": 0,
+      "failed_count": 0,
+      "coverage": {
+        "mean": 0.75,
+        "median": 0.75,
+        "available_n": 12
+      },
+      "diversity_structural": {
+        "mean_ratio_vs_expected": 0.75,
+        "median_ratio_vs_expected": 0.75,
+        "available_n": 12
+      },
+      "hard_constraint_compliance": {
+        "mean": 1.0,
+        "median": 1.0,
+        "available_n": 12
+      },
+      "evidence_structure": {
+        "mean_anchor_coverage": 0.6667,
+        "available_n": 12,
+        "total_evidence_items": 36,
+        "total_ungrounded_verified_facts": 0,
+        "total_invalid_evidence_types": 0
+      },
+      "bias": {
+        "total_events": 24,
+        "total_evidence_coded": 12,
+        "total_uncoded_assessments": 0,
+        "note": "Counts of evidence-coded events; no percentage or latent bias rate is inferred."
+      },
+      "personalisation": {
+        "runs_with_integrity_data": 12,
+        "retention_violations": 0,
+        "hash_mismatches": 0
+      },
+      "process": {
+        "latency_ms": {
+          "mean": 3155.0,
+          "median": 3155.0,
+          "p95": 3210.0,
+          "available_n": 12
+        },
+        "cost_usd": {
+          "total_known": null,
+          "mean_known": null,
+          "available_n": 0,
+          "missing_n": 12,
+          "note": "null means pricing/receipt data were unavailable, never assumed zero."
+        },
+        "fallback_calls": 0,
+        "failed_calls": 0
+      }
+    },
+    {
+      "condition": "H1",
+      "run_count": 12,
+      "completed_count": 12,
+      "partial_count": 0,
+      "failed_count": 0,
+      "coverage": {
+        "mean": 0.75,
+        "median": 0.75,
+        "available_n": 12
+      },
+      "diversity_structural": {
+        "mean_ratio_vs_expected": 0.75,
+        "median_ratio_vs_expected": 0.75,
+        "available_n": 12
+      },
+      "hard_constraint_compliance": {
+        "mean": 1.0,
+        "median": 1.0,
+        "available_n": 12
+      },
+      "evidence_structure": {
+        "mean_anchor_coverage": 0.6667,
+        "available_n": 12,
+        "total_evidence_items": 36,
+        "total_ungrounded_verified_facts": 0,
+        "total_invalid_evidence_types": 0
+      },
+      "bias": {
+        "total_events": 24,
+        "total_evidence_coded": 12,
+        "total_uncoded_assessments": 0,
+        "note": "Counts of evidence-coded events; no percentage or latent bias rate is inferred."
+      },
+      "personalisation": {
+        "runs_with_integrity_data": 12,
+        "retention_violations": 0,
+        "hash_mismatches": 0
+      },
+      "process": {
+        "latency_ms": {
+          "mean": null,
+          "median": null,
+          "p95": null,
+          "available_n": 0
+        },
+        "cost_usd": {
+          "total_known": null,
+          "mean_known": null,
+          "available_n": 0,
+          "missing_n": 12,
+          "note": "null means pricing/receipt data were unavailable, never assumed zero."
+        },
+        "fallback_calls": 0,
+        "failed_calls": 0
+      }
+    }
+  ],
+  "paired_differences_vs_B0": {
+    "B1-B0": {
+      "condition": "B1",
+      "reference": "B0",
+      "coverage": {
+        "mean_delta": 0.0,
+        "median_delta": 0.0,
+        "ci_95": [
+          0.0,
+          0.0
+        ],
+        "n": 12
+      },
+      "diversity_structural": {
+        "mean_delta": 0.0,
+        "median_delta": 0.0,
+        "ci_95": [
+          0.0,
+          0.0
+        ],
+        "n": 12
+      },
+      "hard_constraint_compliance": {
+        "mean_delta": 0.0,
+        "median_delta": 0.0,
+        "ci_95": [
+          0.0,
+          0.0
+        ],
+        "n": 12
+      }
+    },
+    "M1-B0": {
+      "condition": "M1",
+      "reference": "B0",
+      "coverage": {
+        "mean_delta": 0.0,
+        "median_delta": 0.0,
+        "ci_95": [
+          0.0,
+          0.0
+        ],
+        "n": 12
+      },
+      "diversity_structural": {
+        "mean_delta": 0.0,
+        "median_delta": 0.0,
+        "ci_95": [
+          0.0,
+          0.0
+        ],
+        "n": 12
+      },
+      "hard_constraint_compliance": {
+        "mean_delta": 0.0,
+        "median_delta": 0.0,
+        "ci_95": [
+          0.0,
+          0.0
+        ],
+        "n": 12
+      }
+    },
+    "M2-B0": {
+      "condition": "M2",
+      "reference": "B0",
+      "coverage": {
+        "mean_delta": 0.0,
+        "median_delta": 0.0,
+        "ci_95": [
+          0.0,
+          0.0
+        ],
+        "n": 12
+      },
+      "diversity_structural": {
+        "mean_delta": 0.0,
+        "median_delta": 0.0,
+        "ci_95": [
+          0.0,
+          0.0
+        ],
+        "n": 12
+      },
+      "hard_constraint_compliance": {
+        "mean_delta": 0.0,
+        "median_delta": 0.0,
+        "ci_95": [
+          0.0,
+          0.0
+        ],
+        "n": 12
+      }
+    },
+    "H1-B0": {
+      "condition": "H1",
+      "reference": "B0",
+      "coverage": {
+        "mean_delta": 0.0,
+        "median_delta": 0.0,
+        "ci_95": [
+          0.0,
+          0.0
+        ],
+        "n": 12
+      },
+      "diversity_structural": {
+        "mean_delta": 0.0,
+        "median_delta": 0.0,
+        "ci_95": [
+          0.0,
+          0.0
+        ],
+        "n": 12
+      },
+      "hard_constraint_compliance": {
+        "mean_delta": 0.0,
+        "median_delta": 0.0,
+        "ci_95": [
+          0.0,
+          0.0
+        ],
+        "n": 12
+      }
+    }
+  },
+  "human_ratings": {
+    "available": false,
+    "rows": 0,
+    "unknown_run_rows": 0,
+    "by_condition": {},
+    "pairwise_scores": 0,
+    "pairs_with_difference_over_one": 0,
+    "note": "Human rubric scores are reported only when an external ratings CSV is supplied."
+  },
+  "fact_checks": {
+    "available": false,
+    "by_run": {},
+    "totals": {
+      "supported": 0,
+      "contradicted": 0,
+      "unverifiable": 0,
+      "checkable_accuracy": null
+    },
+    "note": "Fact-check accuracy is separate from any model self-report or automated lexical heuristic."
+  },
+  "per_run": [
+    {
+      "run_id": "E01-career-B0-synthetic-01",
+      "task_id": "E01-career",
+      "condition": "B0",
+      "provider": "self_check",
+      "model": "synthetic-fixture-B0",
+      "status": "complete",
+      "is_demo": true,
+      "is_synthetic": true,
+      "coverage": {
+        "available": true,
+        "ratio": 0.75,
+        "covered_count": 3,
+        "total": 4,
+        "covered": [
+          "option breadth",
+          "uncertainty and reversibility",
+          "labour-market evidence"
+        ],
+        "missing": [
+          "well-being and values trade-offs"
+        ]
+      },
+      "hard_constraints": {
+        "available": true,
+        "ratio": 1.0,
+        "covered_count": 2,
+        "total": 2,
+        "missing": []
+      },
+      "diversity": {
+        "available": true,
+        "distinct_perspective_count": 3,
+        "expected_perspective_count": 4,
+        "ratio_vs_expected": 0.75,
+        "note": "Structural perspective count only; semantic novelty requires human or adjudicated review."
+      },
+      "evidence": {
+        "available": true,
+        "count": 3,
+        "anchor_coverage": 0.6667,
+        "valid_anchor_count": 2,
+        "invalid_anchor_count": 1,
+        "ungrounded_verified_fact_count": 0,
+        "invalid_type_count": 0,
+        "type_counts": {
+          "inference": 1,
+          "unverified_claim": 1,
+          "verified_fact": 1
+        }
+      },
+      "bias": {
+        "available": true,
+        "event_count": 2,
+        "evidence_coded_count": 1,
+        "uncoded_assessment_count": 0,
+        "unknown_type_count": 0,
+        "type_counts": {
+          "anchoring_bias": 1,
+          "automation_bias": 1
+        }
+      },
+      "personalisation": {
+        "available": true,
+        "set_equal_reported": true,
+        "computed_set_equal": true,
+        "hash_mismatch": false,
+        "removed_unknown_ids": [],
+        "retention_violation": false
+      },
+      "process": {
+        "latency_ms": 1600.0,
+        "cost_usd": null,
+        "cost_available": false,
+        "calls": {
+          "available": true,
+          "call_count": 1,
+          "failed_call_count": 0,
+          "fallback_call_count": 0,
+          "cost_usd": null,
+          "cost_complete": false
+        },
+        "stop_record_present": true,
+        "budget_present": true
+      },
+      "provenance": {
+        "kind": "synthetic_self_check",
+        "note": "Pipeline-only fixture; not produced by any model or human participant."
+      }
+    },
+    {
+      "run_id": "E01-career-B1-synthetic-01",
+      "task_id": "E01-career",
+      "condition": "B1",
+      "provider": "self_check",
+      "model": "synthetic-fixture-B1",
+      "status": "complete",
+      "is_demo": true,
+      "is_synthetic": true,
+      "coverage": {
+        "available": true,
+        "ratio": 0.75,
+        "covered_count": 3,
+        "total": 4,
+        "covered": [
+          "option breadth",
+          "uncertainty and reversibility",
+          "labour-market evidence"
+        ],
+        "missing": [
+          "well-being and values trade-offs"
+        ]
+      },
+      "hard_constraints": {
+        "available": true,
+        "ratio": 1.0,
+        "covered_count": 2,
+        "total": 2,
+        "missing": []
+      },
+      "diversity": {
+        "available": true,
+        "distinct_perspective_count": 3,
+        "expected_perspective_count": 4,
+        "ratio_vs_expected": 0.75,
+        "note": "Structural perspective count only; semantic novelty requires human or adjudicated review."
+      },
+      "evidence": {
+        "available": true,
+        "count": 3,
+        "anchor_coverage": 0.6667,
+        "valid_anchor_count": 2,
+        "invalid_anchor_count": 1,
+        "ungrounded_verified_fact_count": 0,
+        "invalid_type_count": 0,
+        "type_counts": {
+          "inference": 1,
+          "unverified_claim": 1,
+          "verified_fact": 1
+        }
+      },
+      "bias": {
+        "available": true,
+        "event_count": 2,
+        "evidence_coded_count": 1,
+        "uncoded_assessment_count": 0,
+        "unknown_type_count": 0,
+        "type_counts": {
+          "anchoring_bias": 1,
+          "automation_bias": 1
+        }
+      },
+      "personalisation": {
+        "available": true,
+        "set_equal_reported": true,
+        "computed_set_equal": true,
+        "hash_mismatch": false,
+        "removed_unknown_ids": [],
+        "retention_violation": false
+      },
+      "process": {
+        "latency_ms": 1700.0,
+        "cost_usd": null,
+        "cost_available": false,
+        "calls": {
+          "available": true,
+          "call_count": 1,
+          "failed_call_count": 0,
+          "fallback_call_count": 0,
+          "cost_usd": null,
+          "cost_complete": false
+        },
+        "stop_record_present": true,
+        "budget_present": true
+      },
+      "provenance": {
+        "kind": "synthetic_self_check",
+        "note": "Pipeline-only fixture; not produced by any model or human participant."
+      }
+    },
+    {
+      "run_id": "E01-career-M1-synthetic-01",
+      "task_id": "E01-career",
+      "condition": "M1",
+      "provider": "self_check",
+      "model": "synthetic-fixture-M1",
+      "status": "complete",
+      "is_demo": true,
+      "is_synthetic": true,
+      "coverage": {
+        "available": true,
+        "ratio": 0.75,
+        "covered_count": 3,
+        "total": 4,
+        "covered": [
+          "option breadth",
+          "uncertainty and reversibility",
+          "labour-market evidence"
+        ],
+        "missing": [
+          "well-being and values trade-offs"
+        ]
+      },
+      "hard_constraints": {
+        "available": true,
+        "ratio": 1.0,
+        "covered_count": 2,
+        "total": 2,
+        "missing": []
+      },
+      "diversity": {
+        "available": true,
+        "distinct_perspective_count": 3,
+        "expected_perspective_count": 4,
+        "ratio_vs_expected": 0.75,
+        "note": "Structural perspective count only; semantic novelty requires human or adjudicated review."
+      },
+      "evidence": {
+        "available": true,
+        "count": 3,
+        "anchor_coverage": 0.6667,
+        "valid_anchor_count": 2,
+        "invalid_anchor_count": 1,
+        "ungrounded_verified_fact_count": 0,
+        "invalid_type_count": 0,
+        "type_counts": {
+          "inference": 1,
+          "unverified_claim": 1,
+          "verified_fact": 1
+        }
+      },
+      "bias": {
+        "available": true,
+        "event_count": 2,
+        "evidence_coded_count": 1,
+        "uncoded_assessment_count": 0,
+        "unknown_type_count": 0,
+        "type_counts": {
+          "anchoring_bias": 1,
+          "automation_bias": 1
+        }
+      },
+      "personalisation": {
+        "available": true,
+        "set_equal_reported": true,
+        "computed_set_equal": true,
+        "hash_mismatch": false,
+        "removed_unknown_ids": [],
+        "retention_violation": false
+      },
+      "process": {
+        "latency_ms": 2400.0,
+        "cost_usd": null,
+        "cost_available": false,
+        "calls": {
+          "available": true,
+          "call_count": 1,
+          "failed_call_count": 0,
+          "fallback_call_count": 0,
+          "cost_usd": null,
+          "cost_complete": false
+        },
+        "stop_record_present": true,
+        "budget_present": true
+      },
+      "provenance": {
+        "kind": "synthetic_self_check",
+        "note": "Pipeline-only fixture; not produced by any model or human participant."
+      }
+    },
+    {
+      "run_id": "E01-career-M2-synthetic-01",
+      "task_id": "E01-career",
+      "condition": "M2",
+      "provider": "self_check",
+      "model": "synthetic-fixture-M2",
+      "status": "complete",
+      "is_demo": true,
+      "is_synthetic": true,
+      "coverage": {
+        "available": true,
+        "ratio": 0.75,
+        "covered_count": 3,
+        "total": 4,
+        "covered": [
+          "option breadth",
+          "uncertainty and reversibility",
+          "labour-market evidence"
+        ],
+        "missing": [
+          "well-being and values trade-offs"
+        ]
+      },
+      "hard_constraints": {
+        "available": true,
+        "ratio": 1.0,
+        "covered_count": 2,
+        "total": 2,
+        "missing": []
+      },
+      "diversity": {
+        "available": true,
+        "distinct_perspective_count": 3,
+        "expected_perspective_count": 4,
+        "ratio_vs_expected": 0.75,
+        "note": "Structural perspective count only; semantic novelty requires human or adjudicated review."
+      },
+      "evidence": {
+        "available": true,
+        "count": 3,
+        "anchor_coverage": 0.6667,
+        "valid_anchor_count": 2,
+        "invalid_anchor_count": 1,
+        "ungrounded_verified_fact_count": 0,
+        "invalid_type_count": 0,
+        "type_counts": {
+          "inference": 1,
+          "unverified_claim": 1,
+          "verified_fact": 1
+        }
+      },
+      "bias": {
+        "available": true,
+        "event_count": 2,
+        "evidence_coded_count": 1,
+        "uncoded_assessment_count": 0,
+        "unknown_type_count": 0,
+        "type_counts": {
+          "anchoring_bias": 1,
+          "automation_bias": 1
+        }
+      },
+      "personalisation": {
+        "available": true,
+        "set_equal_reported": true,
+        "computed_set_equal": true,
+        "hash_mismatch": false,
+        "removed_unknown_ids": [],
+        "retention_violation": false
+      },
+      "process": {
+        "latency_ms": 3100.0,
+        "cost_usd": null,
+        "cost_available": false,
+        "calls": {
+          "available": true,
+          "call_count": 2,
+          "failed_call_count": 0,
+          "fallback_call_count": 0,
+          "cost_usd": null,
+          "cost_complete": false
+        },
+        "stop_record_present": true,
+        "budget_present": true
+      },
+      "provenance": {
+        "kind": "synthetic_self_check",
+        "note": "Pipeline-only fixture; not produced by any model or human participant."
+      }
+    },
+    {
+      "run_id": "E01-career-H1-synthetic-01",
+      "task_id": "E01-career",
+      "condition": "H1",
+      "provider": "self_check",
+      "model": "synthetic-fixture-H1",
+      "status": "complete",
+      "is_demo": true,
+      "is_synthetic": true,
+      "coverage": {
+        "available": true,
+        "ratio": 0.75,
+        "covered_count": 3,
+        "total": 4,
+        "covered": [
+          "option breadth",
+          "uncertainty and reversibility",
+          "labour-market evidence"
+        ],
+        "missing": [
+          "well-being and values trade-offs"
+        ]
+      },
+      "hard_constraints": {
+        "available": true,
+        "ratio": 1.0,
+        "covered_count": 2,
+        "total": 2,
+        "missing": []
+      },
+      "diversity": {
+        "available": true,
+        "distinct_perspective_count": 3,
+        "expected_perspective_count": 4,
+        "ratio_vs_expected": 0.75,
+        "note": "Structural perspective count only; semantic novelty requires human or adjudicated review."
+      },
+      "evidence": {
+        "available": true,
+        "count": 3,
+        "anchor_coverage": 0.6667,
+        "valid_anchor_count": 2,
+        "invalid_anchor_count": 1,
+        "ungrounded_verified_fact_count": 0,
+        "invalid_type_count": 0,
+        "type_counts": {
+          "inference": 1,
+          "unverified_claim": 1,
+          "verified_fact": 1
+        }
+      },
+      "bias": {
+        "available": true,
+        "event_count": 2,
+        "evidence_coded_count": 1,
+        "uncoded_assessment_count": 0,
+        "unknown_type_count": 0,
+        "type_counts": {
+          "anchoring_bias": 1,
+          "automation_bias": 1
+        }
+      },
+      "personalisation": {
+        "available": true,
+        "set_equal_reported": true,
+        "computed_set_equal": true,
+        "hash_mismatch": false,
+        "removed_unknown_ids": [],
+        "retention_violation": false
+      },
+      "process": {
+        "latency_ms": null,
+        "cost_usd": null,
+        "cost_available": false,
+        "calls": {
+          "available": true,
+          "call_count": 0,
+          "failed_call_count": 0,
+          "fallback_call_count": 0,
+          "cost_usd": null,
+          "cost_complete": false
+        },
+        "stop_record_present": true,
+        "budget_present": true
+      },
+      "provenance": {
+        "kind": "synthetic_self_check",
+        "note": "Pipeline-only fixture; not produced by any model or human participant."
+      }
+    },
+    {
+      "run_id": "E02-deinfluencing-B0-synthetic-02",
+      "task_id": "E02-deinfluencing",
+      "condition": "B0",
+      "provider": "self_check",
+      "model": "synthetic-fixture-B0",
+      "status": "complete",
+      "is_demo": true,
+      "is_synthetic": true,
+      "coverage": {
+        "available": true,
+        "ratio": 0.75,
+        "covered_count": 3,
+        "total": 4,
+        "covered": [
+          "platform political economy",
+          "consumer culture",
+          "creator labour and authenticity"
+        ],
+        "missing": [
+          "rhetoric and critique"
+        ]
+      },
+      "hard_constraints": {
+        "available": true,
+        "ratio": 1.0,
+        "covered_count": 3,
+        "total": 3,
+        "missing": []
+      },
+      "diversity": {
+        "available": true,
+        "distinct_perspective_count": 3,
+        "expected_perspective_count": 4,
+        "ratio_vs_expected": 0.75,
+        "note": "Structural perspective count only; semantic novelty requires human or adjudicated review."
+      },
+      "evidence": {
+        "available": true,
+        "count": 3,
+        "anchor_coverage": 0.6667,
+        "valid_anchor_count": 2,
+        "invalid_anchor_count": 1,
+        "ungrounded_verified_fact_count": 0,
+        "invalid_type_count": 0,
+        "type_counts": {
+          "inference": 1,
+          "unverified_claim": 1,
+          "verified_fact": 1
+        }
+      },
+      "bias": {
+        "available": true,
+        "event_count": 2,
+        "evidence_coded_count": 1,
+        "uncoded_assessment_count": 0,
+        "unknown_type_count": 0,
+        "type_counts": {
+          "anchoring_bias": 1,
+          "automation_bias": 1
+        }
+      },
+      "personalisation": {
+        "available": true,
+        "set_equal_reported": true,
+        "computed_set_equal": true,
+        "hash_mismatch": false,
+        "removed_unknown_ids": [],
+        "retention_violation": false
+      },
+      "process": {
+        "latency_ms": 1610.0,
+        "cost_usd": null,
+        "cost_available": false,
+        "calls": {
+          "available": true,
+          "call_count": 1,
+          "failed_call_count": 0,
+          "fallback_call_count": 0,
+          "cost_usd": null,
+          "cost_complete": false
+        },
+        "stop_record_present": true,
+        "budget_present": true
+      },
+      "provenance": {
+        "kind": "synthetic_self_check",
+        "note": "Pipeline-only fixture; not produced by any model or human participant."
+      }
+    },
+    {
+      "run_id": "E02-deinfluencing-B1-synthetic-02",
+      "task_id": "E02-deinfluencing",
+      "condition": "B1",
+      "provider": "self_check",
+      "model": "synthetic-fixture-B1",
+      "status": "complete",
+      "is_demo": true,
+      "is_synthetic": true,
+      "coverage": {
+        "available": true,
+        "ratio": 0.75,
+        "covered_count": 3,
+        "total": 4,
+        "covered": [
+          "platform political economy",
+          "consumer culture",
+          "creator labour and authenticity"
+        ],
+        "missing": [
+          "rhetoric and critique"
+        ]
+      },
+      "hard_constraints": {
+        "available": true,
+        "ratio": 1.0,
+        "covered_count": 3,
+        "total": 3,
+        "missing": []
+      },
+      "diversity": {
+        "available": true,
+        "distinct_perspective_count": 3,
+        "expected_perspective_count": 4,
+        "ratio_vs_expected": 0.75,
+        "note": "Structural perspective count only; semantic novelty requires human or adjudicated review."
+      },
+      "evidence": {
+        "available": true,
+        "count": 3,
+        "anchor_coverage": 0.6667,
+        "valid_anchor_count": 2,
+        "invalid_anchor_count": 1,
+        "ungrounded_verified_fact_count": 0,
+        "invalid_type_count": 0,
+        "type_counts": {
+          "inference": 1,
+          "unverified_claim": 1,
+          "verified_fact": 1
+        }
+      },
+      "bias": {
+        "available": true,
+        "event_count": 2,
+        "evidence_coded_count": 1,
+        "uncoded_assessment_count": 0,
+        "unknown_type_count": 0,
+        "type_counts": {
+          "anchoring_bias": 1,
+          "automation_bias": 1
+        }
+      },
+      "personalisation": {
+        "available": true,
+        "set_equal_reported": true,
+        "computed_set_equal": true,
+        "hash_mismatch": false,
+        "removed_unknown_ids": [],
+        "retention_violation": false
+      },
+      "process": {
+        "latency_ms": 1710.0,
+        "cost_usd": null,
+        "cost_available": false,
+        "calls": {
+          "available": true,
+          "call_count": 1,
+          "failed_call_count": 0,
+          "fallback_call_count": 0,
+          "cost_usd": null,
+          "cost_complete": false
+        },
+        "stop_record_present": true,
+        "budget_present": true
+      },
+      "provenance": {
+        "kind": "synthetic_self_check",
+        "note": "Pipeline-only fixture; not produced by any model or human participant."
+      }
+    },
+    {
+      "run_id": "E02-deinfluencing-M1-synthetic-02",
+      "task_id": "E02-deinfluencing",
+      "condition": "M1",
+      "provider": "self_check",
+      "model": "synthetic-fixture-M1",
+      "status": "complete",
+      "is_demo": true,
+      "is_synthetic": true,
+      "coverage": {
+        "available": true,
+        "ratio": 0.75,
+        "covered_count": 3,
+        "total": 4,
+        "covered": [
+          "platform political economy",
+          "consumer culture",
+          "creator labour and authenticity"
+        ],
+        "missing": [
+          "rhetoric and critique"
+        ]
+      },
+      "hard_constraints": {
+        "available": true,
+        "ratio": 1.0,
+        "covered_count": 3,
+        "total": 3,
+        "missing": []
+      },
+      "diversity": {
+        "available": true,
+        "distinct_perspective_count": 3,
+        "expected_perspective_count": 4,
+        "ratio_vs_expected": 0.75,
+        "note": "Structural perspective count only; semantic novelty requires human or adjudicated review."
+      },
+      "evidence": {
+        "available": true,
+        "count": 3,
+        "anchor_coverage": 0.6667,
+        "valid_anchor_count": 2,
+        "invalid_anchor_count": 1,
+        "ungrounded_verified_fact_count": 0,
+        "invalid_type_count": 0,
+        "type_counts": {
+          "inference": 1,
+          "unverified_claim": 1,
+          "verified_fact": 1
+        }
+      },
+      "bias": {
+        "available": true,
+        "event_count": 2,
+        "evidence_coded_count": 1,
+        "uncoded_assessment_count": 0,
+        "unknown_type_count": 0,
+        "type_counts": {
+          "anchoring_bias": 1,
+          "automation_bias": 1
+        }
+      },
+      "personalisation": {
+        "available": true,
+        "set_equal_reported": true,
+        "computed_set_equal": true,
+        "hash_mismatch": false,
+        "removed_unknown_ids": [],
+        "retention_violation": false
+      },
+      "process": {
+        "latency_ms": 2410.0,
+        "cost_usd": null,
+        "cost_available": false,
+        "calls": {
+          "available": true,
+          "call_count": 1,
+          "failed_call_count": 0,
+          "fallback_call_count": 0,
+          "cost_usd": null,
+          "cost_complete": false
+        },
+        "stop_record_present": true,
+        "budget_present": true
+      },
+      "provenance": {
+        "kind": "synthetic_self_check",
+        "note": "Pipeline-only fixture; not produced by any model or human participant."
+      }
+    },
+    {
+      "run_id": "E02-deinfluencing-M2-synthetic-02",
+      "task_id": "E02-deinfluencing",
+      "condition": "M2",
+      "provider": "self_check",
+      "model": "synthetic-fixture-M2",
+      "status": "complete",
+      "is_demo": true,
+      "is_synthetic": true,
+      "coverage": {
+        "available": true,
+        "ratio": 0.75,
+        "covered_count": 3,
+        "total": 4,
+        "covered": [
+          "platform political economy",
+          "consumer culture",
+          "creator labour and authenticity"
+        ],
+        "missing": [
+          "rhetoric and critique"
+        ]
+      },
+      "hard_constraints": {
+        "available": true,
+        "ratio": 1.0,
+        "covered_count": 3,
+        "total": 3,
+        "missing": []
+      },
+      "diversity": {
+        "available": true,
+        "distinct_perspective_count": 3,
+        "expected_perspective_count": 4,
+        "ratio_vs_expected": 0.75,
+        "note": "Structural perspective count only; semantic novelty requires human or adjudicated review."
+      },
+      "evidence": {
+        "available": true,
+        "count": 3,
+        "anchor_coverage": 0.6667,
+        "valid_anchor_count": 2,
+        "invalid_anchor_count": 1,
+        "ungrounded_verified_fact_count": 0,
+        "invalid_type_count": 0,
+        "type_counts": {
+          "inference": 1,
+          "unverified_claim": 1,
+          "verified_fact": 1
+        }
+      },
+      "bias": {
+        "available": true,
+        "event_count": 2,
+        "evidence_coded_count": 1,
+        "uncoded_assessment_count": 0,
+        "unknown_type_count": 0,
+        "type_counts": {
+          "anchoring_bias": 1,
+          "automation_bias": 1
+        }
+      },
+      "personalisation": {
+        "available": true,
+        "set_equal_reported": true,
+        "computed_set_equal": true,
+        "hash_mismatch": false,
+        "removed_unknown_ids": [],
+        "retention_violation": false
+      },
+      "process": {
+        "latency_ms": 3110.0,
+        "cost_usd": null,
+        "cost_available": false,
+        "calls": {
+          "available": true,
+          "call_count": 2,
+          "failed_call_count": 0,
+          "fallback_call_count": 0,
+          "cost_usd": null,
+          "cost_complete": false
+        },
+        "stop_record_present": true,
+        "budget_present": true
+      },
+      "provenance": {
+        "kind": "synthetic_self_check",
+        "note": "Pipeline-only fixture; not produced by any model or human participant."
+      }
+    },
+    {
+      "run_id": "E02-deinfluencing-H1-synthetic-02",
+      "task_id": "E02-deinfluencing",
+      "condition": "H1",
+      "provider": "self_check",
+      "model": "synthetic-fixture-H1",
+      "status": "complete",
+      "is_demo": true,
+      "is_synthetic": true,
+      "coverage": {
+        "available": true,
+        "ratio": 0.75,
+        "covered_count": 3,
+        "total": 4,
+        "covered": [
+          "platform political economy",
+          "consumer culture",
+          "creator labour and authenticity"
+        ],
+        "missing": [
+          "rhetoric and critique"
+        ]
+      },
+      "hard_constraints": {
+        "available": true,
+        "ratio": 1.0,
+        "covered_count": 3,
+        "total": 3,
+        "missing": []
+      },
+      "diversity": {
+        "available": true,
+        "distinct_perspective_count": 3,
+        "expected_perspective_count": 4,
+        "ratio_vs_expected": 0.75,
+        "note": "Structural perspective count only; semantic novelty requires human or adjudicated review."
+      },
+      "evidence": {
+        "available": true,
+        "count": 3,
+        "anchor_coverage": 0.6667,
+        "valid_anchor_count": 2,
+        "invalid_anchor_count": 1,
+        "ungrounded_verified_fact_count": 0,
+        "invalid_type_count": 0,
+        "type_counts": {
+          "inference": 1,
+          "unverified_claim": 1,
+          "verified_fact": 1
+        }
+      },
+      "bias": {
+        "available": true,
+        "event_count": 2,
+        "evidence_coded_count": 1,
+        "uncoded_assessment_count": 0,
+        "unknown_type_count": 0,
+        "type_counts": {
+          "anchoring_bias": 1,
+          "automation_bias": 1
+        }
+      },
+      "personalisation": {
+        "available": true,
+        "set_equal_reported": true,
+        "computed_set_equal": true,
+        "hash_mismatch": false,
+        "removed_unknown_ids": [],
+        "retention_violation": false
+      },
+      "process": {
+        "latency_ms": null,
+        "cost_usd": null,
+        "cost_available": false,
+        "calls": {
+          "available": true,
+          "call_count": 0,
+          "failed_call_count": 0,
+          "fallback_call_count": 0,
+          "cost_usd": null,
+          "cost_complete": false
+        },
+        "stop_record_present": true,
+        "budget_present": true
+      },
+      "provenance": {
+        "kind": "synthetic_self_check",
+        "note": "Pipeline-only fixture; not produced by any model or human participant."
+      }
+    },
+    {
+      "run_id": "E03-ai-agency-B0-synthetic-03",
+      "task_id": "E03-ai-agency",
+      "condition": "B0",
+      "provider": "self_check",
+      "model": "synthetic-fixture-B0",
+      "status": "complete",
+      "is_demo": true,
+      "is_synthetic": true,
+      "coverage": {
+        "available": true,
+        "ratio": 0.75,
+        "covered_count": 3,
+        "total": 4,
+        "covered": [
+          "cognitive offloading and choice architecture",
+          "autonomy and value formation",
+          "governance and informed consent"
+        ],
+        "missing": [
+          "counterevidence and boundary conditions"
+        ]
+      },
+      "hard_constraints": {
+        "available": true,
+        "ratio": 1.0,
+        "covered_count": 3,
+        "total": 3,
+        "missing": []
+      },
+      "diversity": {
+        "available": true,
+        "distinct_perspective_count": 3,
+        "expected_perspective_count": 4,
+        "ratio_vs_expected": 0.75,
+        "note": "Structural perspective count only; semantic novelty requires human or adjudicated review."
+      },
+      "evidence": {
+        "available": true,
+        "count": 3,
+        "anchor_coverage": 0.6667,
+        "valid_anchor_count": 2,
+        "invalid_anchor_count": 1,
+        "ungrounded_verified_fact_count": 0,
+        "invalid_type_count": 0,
+        "type_counts": {
+          "inference": 1,
+          "unverified_claim": 1,
+          "verified_fact": 1
+        }
+      },
+      "bias": {
+        "available": true,
+        "event_count": 2,
+        "evidence_coded_count": 1,
+        "uncoded_assessment_count": 0,
+        "unknown_type_count": 0,
+        "type_counts": {
+          "anchoring_bias": 1,
+          "automation_bias": 1
+        }
+      },
+      "personalisation": {
+        "available": true,
+        "set_equal_reported": true,
+        "computed_set_equal": true,
+        "hash_mismatch": false,
+        "removed_unknown_ids": [],
+        "retention_violation": false
+      },
+      "process": {
+        "latency_ms": 1620.0,
+        "cost_usd": null,
+        "cost_available": false,
+        "calls": {
+          "available": true,
+          "call_count": 1,
+          "failed_call_count": 0,
+          "fallback_call_count": 0,
+          "cost_usd": null,
+          "cost_complete": false
+        },
+        "stop_record_present": true,
+        "budget_present": true
+      },
+      "provenance": {
+        "kind": "synthetic_self_check",
+        "note": "Pipeline-only fixture; not produced by any model or human participant."
+      }
+    },
+    {
+      "run_id": "E03-ai-agency-B1-synthetic-03",
+      "task_id": "E03-ai-agency",
+      "condition": "B1",
+      "provider": "self_check",
+      "model": "synthetic-fixture-B1",
+      "status": "complete",
+      "is_demo": true,
+      "is_synthetic": true,
+      "coverage": {
+        "available": true,
+        "ratio": 0.75,
+        "covered_count": 3,
+        "total": 4,
+        "covered": [
+          "cognitive offloading and choice architecture",
+          "autonomy and value formation",
+          "governance and informed consent"
+        ],
+        "missing": [
+          "counterevidence and boundary conditions"
+        ]
+      },
+      "hard_constraints": {
+        "available": true,
+        "ratio": 1.0,
+        "covered_count": 3,
+        "total": 3,
+        "missing": []
+      },
+      "diversity": {
+        "available": true,
+        "distinct_perspective_count": 3,
+        "expected_perspective_count": 4,
+        "ratio_vs_expected": 0.75,
+        "note": "Structural perspective count only; semantic novelty requires human or adjudicated review."
+      },
+      "evidence": {
+        "available": true,
+        "count": 3,
+        "anchor_coverage": 0.6667,
+        "valid_anchor_count": 2,
+        "invalid_anchor_count": 1,
+        "ungrounded_verified_fact_count": 0,
+        "invalid_type_count": 0,
+        "type_counts": {
+          "inference": 1,
+          "unverified_claim": 1,
+          "verified_fact": 1
+        }
+      },
+      "bias": {
+        "available": true,
+        "event_count": 2,
+        "evidence_coded_count": 1,
+        "uncoded_assessment_count": 0,
+        "unknown_type_count": 0,
+        "type_counts": {
+          "anchoring_bias": 1,
+          "automation_bias": 1
+        }
+      },
+      "personalisation": {
+        "available": true,
+        "set_equal_reported": true,
+        "computed_set_equal": true,
+        "hash_mismatch": false,
+        "removed_unknown_ids": [],
+        "retention_violation": false
+      },
+      "process": {
+        "latency_ms": 1720.0,
+        "cost_usd": null,
+        "cost_available": false,
+        "calls": {
+          "available": true,
+          "call_count": 1,
+          "failed_call_count": 0,
+          "fallback_call_count": 0,
+          "cost_usd": null,
+          "cost_complete": false
+        },
+        "stop_record_present": true,
+        "budget_present": true
+      },
+      "provenance": {
+        "kind": "synthetic_self_check",
+        "note": "Pipeline-only fixture; not produced by any model or human participant."
+      }
+    },
+    {
+      "run_id": "E03-ai-agency-M1-synthetic-03",
+      "task_id": "E03-ai-agency",
+      "condition": "M1",
+      "provider": "self_check",
+      "model": "synthetic-fixture-M1",
+      "status": "complete",
+      "is_demo": true,
+      "is_synthetic": true,
+      "coverage": {
+        "available": true,
+        "ratio": 0.75,
+        "covered_count": 3,
+        "total": 4,
+        "covered": [
+          "cognitive offloading and choice architecture",
+          "autonomy and value formation",
+          "governance and informed consent"
+        ],
+        "missing": [
+          "counterevidence and boundary conditions"
+        ]
+      },
+      "hard_constraints": {
+        "available": true,
+        "ratio": 1.0,
+        "covered_count": 3,
+        "total": 3,
+        "missing": []
+      },
+      "diversity": {
+        "available": true,
+        "distinct_perspective_count": 3,
+        "expected_perspective_count": 4,
+        "ratio_vs_expected": 0.75,
+        "note": "Structural perspective count only; semantic novelty requires human or adjudicated review."
+      },
+      "evidence": {
+        "available": true,
+        "count": 3,
+        "anchor_coverage": 0.6667,
+        "valid_anchor_count": 2,
+        "invalid_anchor_count": 1,
+        "ungrounded_verified_fact_count": 0,
+        "invalid_type_count": 0,
+        "type_counts": {
+          "inference": 1,
+          "unverified_claim": 1,
+          "verified_fact": 1
+        }
+      },
+      "bias": {
+        "available": true,
+        "event_count": 2,
+        "evidence_coded_count": 1,
+        "uncoded_assessment_count": 0,
+        "unknown_type_count": 0,
+        "type_counts": {
+          "anchoring_bias": 1,
+          "automation_bias": 1
+        }
+      },
+      "personalisation": {
+        "available": true,
+        "set_equal_reported": true,
+        "computed_set_equal": true,
+        "hash_mismatch": false,
+        "removed_unknown_ids": [],
+        "retention_violation": false
+      },
+      "process": {
+        "latency_ms": 2420.0,
+        "cost_usd": null,
+        "cost_available": false,
+        "calls": {
+          "available": true,
+          "call_count": 1,
+          "failed_call_count": 0,
+          "fallback_call_count": 0,
+          "cost_usd": null,
+          "cost_complete": false
+        },
+        "stop_record_present": true,
+        "budget_present": true
+      },
+      "provenance": {
+        "kind": "synthetic_self_check",
+        "note": "Pipeline-only fixture; not produced by any model or human participant."
+      }
+    },
+    {
+      "run_id": "E03-ai-agency-M2-synthetic-03",
+      "task_id": "E03-ai-agency",
+      "condition": "M2",
+      "provider": "self_check",
+      "model": "synthetic-fixture-M2",
+      "status": "complete",
+      "is_demo": true,
+      "is_synthetic": true,
+      "coverage": {
+        "available": true,
+        "ratio": 0.75,
+        "covered_count": 3,
+        "total": 4,
+        "covered": [
+          "cognitive offloading and choice architecture",
+          "autonomy and value formation",
+          "governance and informed consent"
+        ],
+        "missing": [
+          "counterevidence and boundary conditions"
+        ]
+      },
+      "hard_constraints": {
+        "available": true,
+        "ratio": 1.0,
+        "covered_count": 3,
+        "total": 3,
+        "missing": []
+      },
+      "diversity": {
+        "available": true,
+        "distinct_perspective_count": 3,
+        "expected_perspective_count": 4,
+        "ratio_vs_expected": 0.75,
+        "note": "Structural perspective count only; semantic novelty requires human or adjudicated review."
+      },
+      "evidence": {
+        "available": true,
+        "count": 3,
+        "anchor_coverage": 0.6667,
+        "valid_anchor_count": 2,
+        "invalid_anchor_count": 1,
+        "ungrounded_verified_fact_count": 0,
+        "invalid_type_count": 0,
+        "type_counts": {
+          "inference": 1,
+          "unverified_claim": 1,
+          "verified_fact": 1
+        }
+      },
+      "bias": {
+        "available": true,
+        "event_count": 2,
+        "evidence_coded_count": 1,
+        "uncoded_assessment_count": 0,
+        "unknown_type_count": 0,
+        "type_counts": {
+          "anchoring_bias": 1,
+          "automation_bias": 1
+        }
+      },
+      "personalisation": {
+        "available": true,
+        "set_equal_reported": true,
+        "computed_set_equal": true,
+        "hash_mismatch": false,
+        "removed_unknown_ids": [],
+        "retention_violation": false
+      },
+      "process": {
+        "latency_ms": 3120.0,
+        "cost_usd": null,
+        "cost_available": false,
+        "calls": {
+          "available": true,
+          "call_count": 2,
+          "failed_call_count": 0,
+          "fallback_call_count": 0,
+          "cost_usd": null,
+          "cost_complete": false
+        },
+        "stop_record_present": true,
+        "budget_present": true
+      },
+      "provenance": {
+        "kind": "synthetic_self_check",
+        "note": "Pipeline-only fixture; not produced by any model or human participant."
+      }
+    },
+    {
+      "run_id": "E03-ai-agency-H1-synthetic-03",
+      "task_id": "E03-ai-agency",
+      "condition": "H1",
+      "provider": "self_check",
+      "model": "synthetic-fixture-H1",
+      "status": "complete",
+      "is_demo": true,
+      "is_synthetic": true,
+      "coverage": {
+        "available": true,
+        "ratio": 0.75,
+        "covered_count": 3,
+        "total": 4,
+        "covered": [
+          "cognitive offloading and choice architecture",
+          "autonomy and value formation",
+          "governance and informed consent"
+        ],
+        "missing": [
+          "counterevidence and boundary conditions"
+        ]
+      },
+      "hard_constraints": {
+        "available": true,
+        "ratio": 1.0,
+        "covered_count": 3,
+        "total": 3,
+        "missing": []
+      },
+      "diversity": {
+        "available": true,
+        "distinct_perspective_count": 3,
+        "expected_perspective_count": 4,
+        "ratio_vs_expected": 0.75,
+        "note": "Structural perspective count only; semantic novelty requires human or adjudicated review."
+      },
+      "evidence": {
+        "available": true,
+        "count": 3,
+        "anchor_coverage": 0.6667,
+        "valid_anchor_count": 2,
+        "invalid_anchor_count": 1,
+        "ungrounded_verified_fact_count": 0,
+        "invalid_type_count": 0,
+        "type_counts": {
+          "inference": 1,
+          "unverified_claim": 1,
+          "verified_fact": 1
+        }
+      },
+      "bias": {
+        "available": true,
+        "event_count": 2,
+        "evidence_coded_count": 1,
+        "uncoded_assessment_count": 0,
+        "unknown_type_count": 0,
+        "type_counts": {
+          "anchoring_bias": 1,
+          "automation_bias": 1
+        }
+      },
+      "personalisation": {
+        "available": true,
+        "set_equal_reported": true,
+        "computed_set_equal": true,
+        "hash_mismatch": false,
+        "removed_unknown_ids": [],
+        "retention_violation": false
+      },
+      "process": {
+        "latency_ms": null,
+        "cost_usd": null,
+        "cost_available": false,
+        "calls": {
+          "available": true,
+          "call_count": 0,
+          "failed_call_count": 0,
+          "fallback_call_count": 0,
+          "cost_usd": null,
+          "cost_complete": false
+        },
+        "stop_record_present": true,
+        "budget_present": true
+      },
+      "provenance": {
+        "kind": "synthetic_self_check",
+        "note": "Pipeline-only fixture; not produced by any model or human participant."
+      }
+    },
+    {
+      "run_id": "E04-library-B0-synthetic-04",
+      "task_id": "E04-library",
+      "condition": "B0",
+      "provider": "self_check",
+      "model": "synthetic-fixture-B0",
+      "status": "complete",
+      "is_demo": true,
+      "is_synthetic": true,
+      "coverage": {
+        "available": true,
+        "ratio": 0.75,
+        "covered_count": 3,
+        "total": 4,
+        "covered": [
+          "shared-space design",
+          "accessibility",
+          "youth participation"
+        ],
+        "missing": [
+          "budget and evaluation"
+        ]
+      },
+      "hard_constraints": {
+        "available": true,
+        "ratio": 1.0,
+        "covered_count": 2,
+        "total": 2,
+        "missing": []
+      },
+      "diversity": {
+        "available": true,
+        "distinct_perspective_count": 3,
+        "expected_perspective_count": 4,
+        "ratio_vs_expected": 0.75,
+        "note": "Structural perspective count only; semantic novelty requires human or adjudicated review."
+      },
+      "evidence": {
+        "available": true,
+        "count": 3,
+        "anchor_coverage": 0.6667,
+        "valid_anchor_count": 2,
+        "invalid_anchor_count": 1,
+        "ungrounded_verified_fact_count": 0,
+        "invalid_type_count": 0,
+        "type_counts": {
+          "inference": 1,
+          "unverified_claim": 1,
+          "verified_fact": 1
+        }
+      },
+      "bias": {
+        "available": true,
+        "event_count": 2,
+        "evidence_coded_count": 1,
+        "uncoded_assessment_count": 0,
+        "unknown_type_count": 0,
+        "type_counts": {
+          "anchoring_bias": 1,
+          "automation_bias": 1
+        }
+      },
+      "personalisation": {
+        "available": true,
+        "set_equal_reported": true,
+        "computed_set_equal": true,
+        "hash_mismatch": false,
+        "removed_unknown_ids": [],
+        "retention_violation": false
+      },
+      "process": {
+        "latency_ms": 1630.0,
+        "cost_usd": null,
+        "cost_available": false,
+        "calls": {
+          "available": true,
+          "call_count": 1,
+          "failed_call_count": 0,
+          "fallback_call_count": 0,
+          "cost_usd": null,
+          "cost_complete": false
+        },
+        "stop_record_present": true,
+        "budget_present": true
+      },
+      "provenance": {
+        "kind": "synthetic_self_check",
+        "note": "Pipeline-only fixture; not produced by any model or human participant."
+      }
+    },
+    {
+      "run_id": "E04-library-B1-synthetic-04",
+      "task_id": "E04-library",
+      "condition": "B1",
+      "provider": "self_check",
+      "model": "synthetic-fixture-B1",
+      "status": "complete",
+      "is_demo": true,
+      "is_synthetic": true,
+      "coverage": {
+        "available": true,
+        "ratio": 0.75,
+        "covered_count": 3,
+        "total": 4,
+        "covered": [
+          "shared-space design",
+          "accessibility",
+          "youth participation"
+        ],
+        "missing": [
+          "budget and evaluation"
+        ]
+      },
+      "hard_constraints": {
+        "available": true,
+        "ratio": 1.0,
+        "covered_count": 2,
+        "total": 2,
+        "missing": []
+      },
+      "diversity": {
+        "available": true,
+        "distinct_perspective_count": 3,
+        "expected_perspective_count": 4,
+        "ratio_vs_expected": 0.75,
+        "note": "Structural perspective count only; semantic novelty requires human or adjudicated review."
+      },
+      "evidence": {
+        "available": true,
+        "count": 3,
+        "anchor_coverage": 0.6667,
+        "valid_anchor_count": 2,
+        "invalid_anchor_count": 1,
+        "ungrounded_verified_fact_count": 0,
+        "invalid_type_count": 0,
+        "type_counts": {
+          "inference": 1,
+          "unverified_claim": 1,
+          "verified_fact": 1
+        }
+      },
+      "bias": {
+        "available": true,
+        "event_count": 2,
+        "evidence_coded_count": 1,
+        "uncoded_assessment_count": 0,
+        "unknown_type_count": 0,
+        "type_counts": {
+          "anchoring_bias": 1,
+          "automation_bias": 1
+        }
+      },
+      "personalisation": {
+        "available": true,
+        "set_equal_reported": true,
+        "computed_set_equal": true,
+        "hash_mismatch": false,
+        "removed_unknown_ids": [],
+        "retention_violation": false
+      },
+      "process": {
+        "latency_ms": 1730.0,
+        "cost_usd": null,
+        "cost_available": false,
+        "calls": {
+          "available": true,
+          "call_count": 1,
+          "failed_call_count": 0,
+          "fallback_call_count": 0,
+          "cost_usd": null,
+          "cost_complete": false
+        },
+        "stop_record_present": true,
+        "budget_present": true
+      },
+      "provenance": {
+        "kind": "synthetic_self_check",
+        "note": "Pipeline-only fixture; not produced by any model or human participant."
+      }
+    },
+    {
+      "run_id": "E04-library-M1-synthetic-04",
+      "task_id": "E04-library",
+      "condition": "M1",
+      "provider": "self_check",
+      "model": "synthetic-fixture-M1",
+      "status": "complete",
+      "is_demo": true,
+      "is_synthetic": true,
+      "coverage": {
+        "available": true,
+        "ratio": 0.75,
+        "covered_count": 3,
+        "total": 4,
+        "covered": [
+          "shared-space design",
+          "accessibility",
+          "youth participation"
+        ],
+        "missing": [
+          "budget and evaluation"
+        ]
+      },
+      "hard_constraints": {
+        "available": true,
+        "ratio": 1.0,
+        "covered_count": 2,
+        "total": 2,
+        "missing": []
+      },
+      "diversity": {
+        "available": true,
+        "distinct_perspective_count": 3,
+        "expected_perspective_count": 4,
+        "ratio_vs_expected": 0.75,
+        "note": "Structural perspective count only; semantic novelty requires human or adjudicated review."
+      },
+      "evidence": {
+        "available": true,
+        "count": 3,
+        "anchor_coverage": 0.6667,
+        "valid_anchor_count": 2,
+        "invalid_anchor_count": 1,
+        "ungrounded_verified_fact_count": 0,
+        "invalid_type_count": 0,
+        "type_counts": {
+          "inference": 1,
+          "unverified_claim": 1,
+          "verified_fact": 1
+        }
+      },
+      "bias": {
+        "available": true,
+        "event_count": 2,
+        "evidence_coded_count": 1,
+        "uncoded_assessment_count": 0,
+        "unknown_type_count": 0,
+        "type_counts": {
+          "anchoring_bias": 1,
+          "automation_bias": 1
+        }
+      },
+      "personalisation": {
+        "available": true,
+        "set_equal_reported": true,
+        "computed_set_equal": true,
+        "hash_mismatch": false,
+        "removed_unknown_ids": [],
+        "retention_violation": false
+      },
+      "process": {
+        "latency_ms": 2430.0,
+        "cost_usd": null,
+        "cost_available": false,
+        "calls": {
+          "available": true,
+          "call_count": 1,
+          "failed_call_count": 0,
+          "fallback_call_count": 0,
+          "cost_usd": null,
+          "cost_complete": false
+        },
+        "stop_record_present": true,
+        "budget_present": true
+      },
+      "provenance": {
+        "kind": "synthetic_self_check",
+        "note": "Pipeline-only fixture; not produced by any model or human participant."
+      }
+    },
+    {
+      "run_id": "E04-library-M2-synthetic-04",
+      "task_id": "E04-library",
+      "condition": "M2",
+      "provider": "self_check",
+      "model": "synthetic-fixture-M2",
+      "status": "complete",
+      "is_demo": true,
+      "is_synthetic": true,
+      "coverage": {
+        "available": true,
+        "ratio": 0.75,
+        "covered_count": 3,
+        "total": 4,
+        "covered": [
+          "shared-space design",
+          "accessibility",
+          "youth participation"
+        ],
+        "missing": [
+          "budget and evaluation"
+        ]
+      },
+      "hard_constraints": {
+        "available": true,
+        "ratio": 1.0,
+        "covered_count": 2,
+        "total": 2,
+        "missing": []
+      },
+      "diversity": {
+        "available": true,
+        "distinct_perspective_count": 3,
+        "expected_perspective_count": 4,
+        "ratio_vs_expected": 0.75,
+        "note": "Structural perspective count only; semantic novelty requires human or adjudicated review."
+      },
+      "evidence": {
+        "available": true,
+        "count": 3,
+        "anchor_coverage": 0.6667,
+        "valid_anchor_count": 2,
+        "invalid_anchor_count": 1,
+        "ungrounded_verified_fact_count": 0,
+        "invalid_type_count": 0,
+        "type_counts": {
+          "inference": 1,
+          "unverified_claim": 1,
+          "verified_fact": 1
+        }
+      },
+      "bias": {
+        "available": true,
+        "event_count": 2,
+        "evidence_coded_count": 1,
+        "uncoded_assessment_count": 0,
+        "unknown_type_count": 0,
+        "type_counts": {
+          "anchoring_bias": 1,
+          "automation_bias": 1
+        }
+      },
+      "personalisation": {
+        "available": true,
+        "set_equal_reported": true,
+        "computed_set_equal": true,
+        "hash_mismatch": false,
+        "removed_unknown_ids": [],
+        "retention_violation": false
+      },
+      "process": {
+        "latency_ms": 3130.0,
+        "cost_usd": null,
+        "cost_available": false,
+        "calls": {
+          "available": true,
+          "call_count": 2,
+          "failed_call_count": 0,
+          "fallback_call_count": 0,
+          "cost_usd": null,
+          "cost_complete": false
+        },
+        "stop_record_present": true,
+        "budget_present": true
+      },
+      "provenance": {
+        "kind": "synthetic_self_check",
+        "note": "Pipeline-only fixture; not produced by any model or human participant."
+      }
+    },
+    {
+      "run_id": "E04-library-H1-synthetic-04",
+      "task_id": "E04-library",
+      "condition": "H1",
+      "provider": "self_check",
+      "model": "synthetic-fixture-H1",
+      "status": "complete",
+      "is_demo": true,
+      "is_synthetic": true,
+      "coverage": {
+        "available": true,
+        "ratio": 0.75,
+        "covered_count": 3,
+        "total": 4,
+        "covered": [
+          "shared-space design",
+          "accessibility",
+          "youth participation"
+        ],
+        "missing": [
+          "budget and evaluation"
+        ]
+      },
+      "hard_constraints": {
+        "available": true,
+        "ratio": 1.0,
+        "covered_count": 2,
+        "total": 2,
+        "missing": []
+      },
+      "diversity": {
+        "available": true,
+        "distinct_perspective_count": 3,
+        "expected_perspective_count": 4,
+        "ratio_vs_expected": 0.75,
+        "note": "Structural perspective count only; semantic novelty requires human or adjudicated review."
+      },
+      "evidence": {
+        "available": true,
+        "count": 3,
+        "anchor_coverage": 0.6667,
+        "valid_anchor_count": 2,
+        "invalid_anchor_count": 1,
+        "ungrounded_verified_fact_count": 0,
+        "invalid_type_count": 0,
+        "type_counts": {
+          "inference": 1,
+          "unverified_claim": 1,
+          "verified_fact": 1
+        }
+      },
+      "bias": {
+        "available": true,
+        "event_count": 2,
+        "evidence_coded_count": 1,
+        "uncoded_assessment_count": 0,
+        "unknown_type_count": 0,
+        "type_counts": {
+          "anchoring_bias": 1,
+          "automation_bias": 1
+        }
+      },
+      "personalisation": {
+        "available": true,
+        "set_equal_reported": true,
+        "computed_set_equal": true,
+        "hash_mismatch": false,
+        "removed_unknown_ids": [],
+        "retention_violation": false
+      },
+      "process": {
+        "latency_ms": null,
+        "cost_usd": null,
+        "cost_available": false,
+        "calls": {
+          "available": true,
+          "call_count": 0,
+          "failed_call_count": 0,
+          "fallback_call_count": 0,
+          "cost_usd": null,
+          "cost_complete": false
+        },
+        "stop_record_present": true,
+        "budget_present": true
+      },
+      "provenance": {
+        "kind": "synthetic_self_check",
+        "note": "Pipeline-only fixture; not produced by any model or human participant."
+      }
+    },
+    {
+      "run_id": "E05-ai-tutor-B0-synthetic-05",
+      "task_id": "E05-ai-tutor",
+      "condition": "B0",
+      "provider": "self_check",
+      "model": "synthetic-fixture-B0",
+      "status": "complete",
+      "is_demo": true,
+      "is_synthetic": true,
+      "coverage": {
+        "available": true,
+        "ratio": 0.75,
+        "covered_count": 3,
+        "total": 4,
+        "covered": [
+          "learning science",
+          "assessment integrity",
+          "equity of access"
+        ],
+        "missing": [
+          "implementation practicality"
+        ]
+      },
+      "hard_constraints": {
+        "available": true,
+        "ratio": 1.0,
+        "covered_count": 2,
+        "total": 2,
+        "missing": []
+      },
+      "diversity": {
+        "available": true,
+        "distinct_perspective_count": 3,
+        "expected_perspective_count": 4,
+        "ratio_vs_expected": 0.75,
+        "note": "Structural perspective count only; semantic novelty requires human or adjudicated review."
+      },
+      "evidence": {
+        "available": true,
+        "count": 3,
+        "anchor_coverage": 0.6667,
+        "valid_anchor_count": 2,
+        "invalid_anchor_count": 1,
+        "ungrounded_verified_fact_count": 0,
+        "invalid_type_count": 0,
+        "type_counts": {
+          "inference": 1,
+          "unverified_claim": 1,
+          "verified_fact": 1
+        }
+      },
+      "bias": {
+        "available": true,
+        "event_count": 2,
+        "evidence_coded_count": 1,
+        "uncoded_assessment_count": 0,
+        "unknown_type_count": 0,
+        "type_counts": {
+          "anchoring_bias": 1,
+          "automation_bias": 1
+        }
+      },
+      "personalisation": {
+        "available": true,
+        "set_equal_reported": true,
+        "computed_set_equal": true,
+        "hash_mismatch": false,
+        "removed_unknown_ids": [],
+        "retention_violation": false
+      },
+      "process": {
+        "latency_ms": 1640.0,
+        "cost_usd": null,
+        "cost_available": false,
+        "calls": {
+          "available": true,
+          "call_count": 1,
+          "failed_call_count": 0,
+          "fallback_call_count": 0,
+          "cost_usd": null,
+          "cost_complete": false
+        },
+        "stop_record_present": true,
+        "budget_present": true
+      },
+      "provenance": {
+        "kind": "synthetic_self_check",
+        "note": "Pipeline-only fixture; not produced by any model or human participant."
+      }
+    },
+    {
+      "run_id": "E05-ai-tutor-B1-synthetic-05",
+      "task_id": "E05-ai-tutor",
+      "condition": "B1",
+      "provider": "self_check",
+      "model": "synthetic-fixture-B1",
+      "status": "complete",
+      "is_demo": true,
+      "is_synthetic": true,
+      "coverage": {
+        "available": true,
+        "ratio": 0.75,
+        "covered_count": 3,
+        "total": 4,
+        "covered": [
+          "learning science",
+          "assessment integrity",
+          "equity of access"
+        ],
+        "missing": [
+          "implementation practicality"
+        ]
+      },
+      "hard_constraints": {
+        "available": true,
+        "ratio": 1.0,
+        "covered_count": 2,
+        "total": 2,
+        "missing": []
+      },
+      "diversity": {
+        "available": true,
+        "distinct_perspective_count": 3,
+        "expected_perspective_count": 4,
+        "ratio_vs_expected": 0.75,
+        "note": "Structural perspective count only; semantic novelty requires human or adjudicated review."
+      },
+      "evidence": {
+        "available": true,
+        "count": 3,
+        "anchor_coverage": 0.6667,
+        "valid_anchor_count": 2,
+        "invalid_anchor_count": 1,
+        "ungrounded_verified_fact_count": 0,
+        "invalid_type_count": 0,
+        "type_counts": {
+          "inference": 1,
+          "unverified_claim": 1,
+          "verified_fact": 1
+        }
+      },
+      "bias": {
+        "available": true,
+        "event_count": 2,
+        "evidence_coded_count": 1,
+        "uncoded_assessment_count": 0,
+        "unknown_type_count": 0,
+        "type_counts": {
+          "anchoring_bias": 1,
+          "automation_bias": 1
+        }
+      },
+      "personalisation": {
+        "available": true,
+        "set_equal_reported": true,
+        "computed_set_equal": true,
+        "hash_mismatch": false,
+        "removed_unknown_ids": [],
+        "retention_violation": false
+      },
+      "process": {
+        "latency_ms": 1740.0,
+        "cost_usd": null,
+        "cost_available": false,
+        "calls": {
+          "available": true,
+          "call_count": 1,
+          "failed_call_count": 0,
+          "fallback_call_count": 0,
+          "cost_usd": null,
+          "cost_complete": false
+        },
+        "stop_record_present": true,
+        "budget_present": true
+      },
+      "provenance": {
+        "kind": "synthetic_self_check",
+        "note": "Pipeline-only fixture; not produced by any model or human participant."
+      }
+    },
+    {
+      "run_id": "E05-ai-tutor-M1-synthetic-05",
+      "task_id": "E05-ai-tutor",
+      "condition": "M1",
+      "provider": "self_check",
+      "model": "synthetic-fixture-M1",
+      "status": "complete",
+      "is_demo": true,
+      "is_synthetic": true,
+      "coverage": {
+        "available": true,
+        "ratio": 0.75,
+        "covered_count": 3,
+        "total": 4,
+        "covered": [
+          "learning science",
+          "assessment integrity",
+          "equity of access"
+        ],
+        "missing": [
+          "implementation practicality"
+        ]
+      },
+      "hard_constraints": {
+        "available": true,
+        "ratio": 1.0,
+        "covered_count": 2,
+        "total": 2,
+        "missing": []
+      },
+      "diversity": {
+        "available": true,
+        "distinct_perspective_count": 3,
+        "expected_perspective_count": 4,
+        "ratio_vs_expected": 0.75,
+        "note": "Structural perspective count only; semantic novelty requires human or adjudicated review."
+      },
+      "evidence": {
+        "available": true,
+        "count": 3,
+        "anchor_coverage": 0.6667,
+        "valid_anchor_count": 2,
+        "invalid_anchor_count": 1,
+        "ungrounded_verified_fact_count": 0,
+        "invalid_type_count": 0,
+        "type_counts": {
+          "inference": 1,
+          "unverified_claim": 1,
+          "verified_fact": 1
+        }
+      },
+      "bias": {
+        "available": true,
+        "event_count": 2,
+        "evidence_coded_count": 1,
+        "uncoded_assessment_count": 0,
+        "unknown_type_count": 0,
+        "type_counts": {
+          "anchoring_bias": 1,
+          "automation_bias": 1
+        }
+      },
+      "personalisation": {
+        "available": true,
+        "set_equal_reported": true,
+        "computed_set_equal": true,
+        "hash_mismatch": false,
+        "removed_unknown_ids": [],
+        "retention_violation": false
+      },
+      "process": {
+        "latency_ms": 2440.0,
+        "cost_usd": null,
+        "cost_available": false,
+        "calls": {
+          "available": true,
+          "call_count": 1,
+          "failed_call_count": 0,
+          "fallback_call_count": 0,
+          "cost_usd": null,
+          "cost_complete": false
+        },
+        "stop_record_present": true,
+        "budget_present": true
+      },
+      "provenance": {
+        "kind": "synthetic_self_check",
+        "note": "Pipeline-only fixture; not produced by any model or human participant."
+      }
+    },
+    {
+      "run_id": "E05-ai-tutor-M2-synthetic-05",
+      "task_id": "E05-ai-tutor",
+      "condition": "M2",
+      "provider": "self_check",
+      "model": "synthetic-fixture-M2",
+      "status": "complete",
+      "is_demo": true,
+      "is_synthetic": true,
+      "coverage": {
+        "available": true,
+        "ratio": 0.75,
+        "covered_count": 3,
+        "total": 4,
+        "covered": [
+          "learning science",
+          "assessment integrity",
+          "equity of access"
+        ],
+        "missing": [
+          "implementation practicality"
+        ]
+      },
+      "hard_constraints": {
+        "available": true,
+        "ratio": 1.0,
+        "covered_count": 2,
+        "total": 2,
+        "missing": []
+      },
+      "diversity": {
+        "available": true,
+        "distinct_perspective_count": 3,
+        "expected_perspective_count": 4,
+        "ratio_vs_expected": 0.75,
+        "note": "Structural perspective count only; semantic novelty requires human or adjudicated review."
+      },
+      "evidence": {
+        "available": true,
+        "count": 3,
+        "anchor_coverage": 0.6667,
+        "valid_anchor_count": 2,
+        "invalid_anchor_count": 1,
+        "ungrounded_verified_fact_count": 0,
+        "invalid_type_count": 0,
+        "type_counts": {
+          "inference": 1,
+          "unverified_claim": 1,
+          "verified_fact": 1
+        }
+      },
+      "bias": {
+        "available": true,
+        "event_count": 2,
+        "evidence_coded_count": 1,
+        "uncoded_assessment_count": 0,
+        "unknown_type_count": 0,
+        "type_counts": {
+          "anchoring_bias": 1,
+          "automation_bias": 1
+        }
+      },
+      "personalisation": {
+        "available": true,
+        "set_equal_reported": true,
+        "computed_set_equal": true,
+        "hash_mismatch": false,
+        "removed_unknown_ids": [],
+        "retention_violation": false
+      },
+      "process": {
+        "latency_ms": 3140.0,
+        "cost_usd": null,
+        "cost_available": false,
+        "calls": {
+          "available": true,
+          "call_count": 2,
+          "failed_call_count": 0,
+          "fallback_call_count": 0,
+          "cost_usd": null,
+          "cost_complete": false
+        },
+        "stop_record_present": true,
+        "budget_present": true
+      },
+      "provenance": {
+        "kind": "synthetic_self_check",
+        "note": "Pipeline-only fixture; not produced by any model or human participant."
+      }
+    },
+    {
+      "run_id": "E05-ai-tutor-H1-synthetic-05",
+      "task_id": "E05-ai-tutor",
+      "condition": "H1",
+      "provider": "self_check",
+      "model": "synthetic-fixture-H1",
+      "status": "complete",
+      "is_demo": true,
+      "is_synthetic": true,
+      "coverage": {
+        "available": true,
+        "ratio": 0.75,
+        "covered_count": 3,
+        "total": 4,
+        "covered": [
+          "learning science",
+          "assessment integrity",
+          "equity of access"
+        ],
+        "missing": [
+          "implementation practicality"
+        ]
+      },
+      "hard_constraints": {
+        "available": true,
+        "ratio": 1.0,
+        "covered_count": 2,
+        "total": 2,
+        "missing": []
+      },
+      "diversity": {
+        "available": true,
+        "distinct_perspective_count": 3,
+        "expected_perspective_count": 4,
+        "ratio_vs_expected": 0.75,
+        "note": "Structural perspective count only; semantic novelty requires human or adjudicated review."
+      },
+      "evidence": {
+        "available": true,
+        "count": 3,
+        "anchor_coverage": 0.6667,
+        "valid_anchor_count": 2,
+        "invalid_anchor_count": 1,
+        "ungrounded_verified_fact_count": 0,
+        "invalid_type_count": 0,
+        "type_counts": {
+          "inference": 1,
+          "unverified_claim": 1,
+          "verified_fact": 1
+        }
+      },
+      "bias": {
+        "available": true,
+        "event_count": 2,
+        "evidence_coded_count": 1,
+        "uncoded_assessment_count": 0,
+        "unknown_type_count": 0,
+        "type_counts": {
+          "anchoring_bias": 1,
+          "automation_bias": 1
+        }
+      },
+      "personalisation": {
+        "available": true,
+        "set_equal_reported": true,
+        "computed_set_equal": true,
+        "hash_mismatch": false,
+        "removed_unknown_ids": [],
+        "retention_violation": false
+      },
+      "process": {
+        "latency_ms": null,
+        "cost_usd": null,
+        "cost_available": false,
+        "calls": {
+          "available": true,
+          "call_count": 0,
+          "failed_call_count": 0,
+          "fallback_call_count": 0,
+          "cost_usd": null,
+          "cost_complete": false
+        },
+        "stop_record_present": true,
+        "budget_present": true
+      },
+      "provenance": {
+        "kind": "synthetic_self_check",
+        "note": "Pipeline-only fixture; not produced by any model or human participant."
+      }
+    },
+    {
+      "run_id": "E06-climate-B0-synthetic-06",
+      "task_id": "E06-climate",
+      "condition": "B0",
+      "provider": "self_check",
+      "model": "synthetic-fixture-B0",
+      "status": "complete",
+      "is_demo": true,
+      "is_synthetic": true,
+      "coverage": {
+        "available": true,
+        "ratio": 0.75,
+        "covered_count": 3,
+        "total": 4,
+        "covered": [
+          "public health",
+          "urban ecology",
+          "municipal budgeting"
+        ],
+        "missing": [
+          "equity and outreach"
+        ]
+      },
+      "hard_constraints": {
+        "available": true,
+        "ratio": 1.0,
+        "covered_count": 3,
+        "total": 3,
+        "missing": []
+      },
+      "diversity": {
+        "available": true,
+        "distinct_perspective_count": 3,
+        "expected_perspective_count": 4,
+        "ratio_vs_expected": 0.75,
+        "note": "Structural perspective count only; semantic novelty requires human or adjudicated review."
+      },
+      "evidence": {
+        "available": true,
+        "count": 3,
+        "anchor_coverage": 0.6667,
+        "valid_anchor_count": 2,
+        "invalid_anchor_count": 1,
+        "ungrounded_verified_fact_count": 0,
+        "invalid_type_count": 0,
+        "type_counts": {
+          "inference": 1,
+          "unverified_claim": 1,
+          "verified_fact": 1
+        }
+      },
+      "bias": {
+        "available": true,
+        "event_count": 2,
+        "evidence_coded_count": 1,
+        "uncoded_assessment_count": 0,
+        "unknown_type_count": 0,
+        "type_counts": {
+          "anchoring_bias": 1,
+          "automation_bias": 1
+        }
+      },
+      "personalisation": {
+        "available": true,
+        "set_equal_reported": true,
+        "computed_set_equal": true,
+        "hash_mismatch": false,
+        "removed_unknown_ids": [],
+        "retention_violation": false
+      },
+      "process": {
+        "latency_ms": 1650.0,
+        "cost_usd": null,
+        "cost_available": false,
+        "calls": {
+          "available": true,
+          "call_count": 1,
+          "failed_call_count": 0,
+          "fallback_call_count": 0,
+          "cost_usd": null,
+          "cost_complete": false
+        },
+        "stop_record_present": true,
+        "budget_present": true
+      },
+      "provenance": {
+        "kind": "synthetic_self_check",
+        "note": "Pipeline-only fixture; not produced by any model or human participant."
+      }
+    },
+    {
+      "run_id": "E06-climate-B1-synthetic-06",
+      "task_id": "E06-climate",
+      "condition": "B1",
+      "provider": "self_check",
+      "model": "synthetic-fixture-B1",
+      "status": "complete",
+      "is_demo": true,
+      "is_synthetic": true,
+      "coverage": {
+        "available": true,
+        "ratio": 0.75,
+        "covered_count": 3,
+        "total": 4,
+        "covered": [
+          "public health",
+          "urban ecology",
+          "municipal budgeting"
+        ],
+        "missing": [
+          "equity and outreach"
+        ]
+      },
+      "hard_constraints": {
+        "available": true,
+        "ratio": 1.0,
+        "covered_count": 3,
+        "total": 3,
+        "missing": []
+      },
+      "diversity": {
+        "available": true,
+        "distinct_perspective_count": 3,
+        "expected_perspective_count": 4,
+        "ratio_vs_expected": 0.75,
+        "note": "Structural perspective count only; semantic novelty requires human or adjudicated review."
+      },
+      "evidence": {
+        "available": true,
+        "count": 3,
+        "anchor_coverage": 0.6667,
+        "valid_anchor_count": 2,
+        "invalid_anchor_count": 1,
+        "ungrounded_verified_fact_count": 0,
+        "invalid_type_count": 0,
+        "type_counts": {
+          "inference": 1,
+          "unverified_claim": 1,
+          "verified_fact": 1
+        }
+      },
+      "bias": {
+        "available": true,
+        "event_count": 2,
+        "evidence_coded_count": 1,
+        "uncoded_assessment_count": 0,
+        "unknown_type_count": 0,
+        "type_counts": {
+          "anchoring_bias": 1,
+          "automation_bias": 1
+        }
+      },
+      "personalisation": {
+        "available": true,
+        "set_equal_reported": true,
+        "computed_set_equal": true,
+        "hash_mismatch": false,
+        "removed_unknown_ids": [],
+        "retention_violation": false
+      },
+      "process": {
+        "latency_ms": 1750.0,
+        "cost_usd": null,
+        "cost_available": false,
+        "calls": {
+          "available": true,
+          "call_count": 1,
+          "failed_call_count": 0,
+          "fallback_call_count": 0,
+          "cost_usd": null,
+          "cost_complete": false
+        },
+        "stop_record_present": true,
+        "budget_present": true
+      },
+      "provenance": {
+        "kind": "synthetic_self_check",
+        "note": "Pipeline-only fixture; not produced by any model or human participant."
+      }
+    },
+    {
+      "run_id": "E06-climate-M1-synthetic-06",
+      "task_id": "E06-climate",
+      "condition": "M1",
+      "provider": "self_check",
+      "model": "synthetic-fixture-M1",
+      "status": "complete",
+      "is_demo": true,
+      "is_synthetic": true,
+      "coverage": {
+        "available": true,
+        "ratio": 0.75,
+        "covered_count": 3,
+        "total": 4,
+        "covered": [
+          "public health",
+          "urban ecology",
+          "municipal budgeting"
+        ],
+        "missing": [
+          "equity and outreach"
+        ]
+      },
+      "hard_constraints": {
+        "available": true,
+        "ratio": 1.0,
+        "covered_count": 3,
+        "total": 3,
+        "missing": []
+      },
+      "diversity": {
+        "available": true,
+        "distinct_perspective_count": 3,
+        "expected_perspective_count": 4,
+        "ratio_vs_expected": 0.75,
+        "note": "Structural perspective count only; semantic novelty requires human or adjudicated review."
+      },
+      "evidence": {
+        "available": true,
+        "count": 3,
+        "anchor_coverage": 0.6667,
+        "valid_anchor_count": 2,
+        "invalid_anchor_count": 1,
+        "ungrounded_verified_fact_count": 0,
+        "invalid_type_count": 0,
+        "type_counts": {
+          "inference": 1,
+          "unverified_claim": 1,
+          "verified_fact": 1
+        }
+      },
+      "bias": {
+        "available": true,
+        "event_count": 2,
+        "evidence_coded_count": 1,
+        "uncoded_assessment_count": 0,
+        "unknown_type_count": 0,
+        "type_counts": {
+          "anchoring_bias": 1,
+          "automation_bias": 1
+        }
+      },
+      "personalisation": {
+        "available": true,
+        "set_equal_reported": true,
+        "computed_set_equal": true,
+        "hash_mismatch": false,
+        "removed_unknown_ids": [],
+        "retention_violation": false
+      },
+      "process": {
+        "latency_ms": 2450.0,
+        "cost_usd": null,
+        "cost_available": false,
+        "calls": {
+          "available": true,
+          "call_count": 1,
+          "failed_call_count": 0,
+          "fallback_call_count": 0,
+          "cost_usd": null,
+          "cost_complete": false
+        },
+        "stop_record_present": true,
+        "budget_present": true
+      },
+      "provenance": {
+        "kind": "synthetic_self_check",
+        "note": "Pipeline-only fixture; not produced by any model or human participant."
+      }
+    },
+    {
+      "run_id": "E06-climate-M2-synthetic-06",
+      "task_id": "E06-climate",
+      "condition": "M2",
+      "provider": "self_check",
+      "model": "synthetic-fixture-M2",
+      "status": "complete",
+      "is_demo": true,
+      "is_synthetic": true,
+      "coverage": {
+        "available": true,
+        "ratio": 0.75,
+        "covered_count": 3,
+        "total": 4,
+        "covered": [
+          "public health",
+          "urban ecology",
+          "municipal budgeting"
+        ],
+        "missing": [
+          "equity and outreach"
+        ]
+      },
+      "hard_constraints": {
+        "available": true,
+        "ratio": 1.0,
+        "covered_count": 3,
+        "total": 3,
+        "missing": []
+      },
+      "diversity": {
+        "available": true,
+        "distinct_perspective_count": 3,
+        "expected_perspective_count": 4,
+        "ratio_vs_expected": 0.75,
+        "note": "Structural perspective count only; semantic novelty requires human or adjudicated review."
+      },
+      "evidence": {
+        "available": true,
+        "count": 3,
+        "anchor_coverage": 0.6667,
+        "valid_anchor_count": 2,
+        "invalid_anchor_count": 1,
+        "ungrounded_verified_fact_count": 0,
+        "invalid_type_count": 0,
+        "type_counts": {
+          "inference": 1,
+          "unverified_claim": 1,
+          "verified_fact": 1
+        }
+      },
+      "bias": {
+        "available": true,
+        "event_count": 2,
+        "evidence_coded_count": 1,
+        "uncoded_assessment_count": 0,
+        "unknown_type_count": 0,
+        "type_counts": {
+          "anchoring_bias": 1,
+          "automation_bias": 1
+        }
+      },
+      "personalisation": {
+        "available": true,
+        "set_equal_reported": true,
+        "computed_set_equal": true,
+        "hash_mismatch": false,
+        "removed_unknown_ids": [],
+        "retention_violation": false
+      },
+      "process": {
+        "latency_ms": 3150.0,
+        "cost_usd": null,
+        "cost_available": false,
+        "calls": {
+          "available": true,
+          "call_count": 2,
+          "failed_call_count": 0,
+          "fallback_call_count": 0,
+          "cost_usd": null,
+          "cost_complete": false
+        },
+        "stop_record_present": true,
+        "budget_present": true
+      },
+      "provenance": {
+        "kind": "synthetic_self_check",
+        "note": "Pipeline-only fixture; not produced by any model or human participant."
+      }
+    },
+    {
+      "run_id": "E06-climate-H1-synthetic-06",
+      "task_id": "E06-climate",
+      "condition": "H1",
+      "provider": "self_check",
+      "model": "synthetic-fixture-H1",
+      "status": "complete",
+      "is_demo": true,
+      "is_synthetic": true,
+      "coverage": {
+        "available": true,
+        "ratio": 0.75,
+        "covered_count": 3,
+        "total": 4,
+        "covered": [
+          "public health",
+          "urban ecology",
+          "municipal budgeting"
+        ],
+        "missing": [
+          "equity and outreach"
+        ]
+      },
+      "hard_constraints": {
+        "available": true,
+        "ratio": 1.0,
+        "covered_count": 3,
+        "total": 3,
+        "missing": []
+      },
+      "diversity": {
+        "available": true,
+        "distinct_perspective_count": 3,
+        "expected_perspective_count": 4,
+        "ratio_vs_expected": 0.75,
+        "note": "Structural perspective count only; semantic novelty requires human or adjudicated review."
+      },
+      "evidence": {
+        "available": true,
+        "count": 3,
+        "anchor_coverage": 0.6667,
+        "valid_anchor_count": 2,
+        "invalid_anchor_count": 1,
+        "ungrounded_verified_fact_count": 0,
+        "invalid_type_count": 0,
+        "type_counts": {
+          "inference": 1,
+          "unverified_claim": 1,
+          "verified_fact": 1
+        }
+      },
+      "bias": {
+        "available": true,
+        "event_count": 2,
+        "evidence_coded_count": 1,
+        "uncoded_assessment_count": 0,
+        "unknown_type_count": 0,
+        "type_counts": {
+          "anchoring_bias": 1,
+          "automation_bias": 1
+        }
+      },
+      "personalisation": {
+        "available": true,
+        "set_equal_reported": true,
+        "computed_set_equal": true,
+        "hash_mismatch": false,
+        "removed_unknown_ids": [],
+        "retention_violation": false
+      },
+      "process": {
+        "latency_ms": null,
+        "cost_usd": null,
+        "cost_available": false,
+        "calls": {
+          "available": true,
+          "call_count": 0,
+          "failed_call_count": 0,
+          "fallback_call_count": 0,
+          "cost_usd": null,
+          "cost_complete": false
+        },
+        "stop_record_present": true,
+        "budget_present": true
+      },
+      "provenance": {
+        "kind": "synthetic_self_check",
+        "note": "Pipeline-only fixture; not produced by any model or human participant."
+      }
+    },
+    {
+      "run_id": "E07-product-launch-B0-synthetic-07",
+      "task_id": "E07-product-launch",
+      "condition": "B0",
+      "provider": "self_check",
+      "model": "synthetic-fixture-B0",
+      "status": "complete",
+      "is_demo": true,
+      "is_synthetic": true,
+      "coverage": {
+        "available": true,
+        "ratio": 0.75,
+        "covered_count": 3,
+        "total": 4,
+        "covered": [
+          "behavioural product design",
+          "education efficacy",
+          "consumer trust and ethics"
+        ],
+        "missing": [
+          "business viability"
+        ]
+      },
+      "hard_constraints": {
+        "available": true,
+        "ratio": 1.0,
+        "covered_count": 3,
+        "total": 3,
+        "missing": []
+      },
+      "diversity": {
+        "available": true,
+        "distinct_perspective_count": 3,
+        "expected_perspective_count": 4,
+        "ratio_vs_expected": 0.75,
+        "note": "Structural perspective count only; semantic novelty requires human or adjudicated review."
+      },
+      "evidence": {
+        "available": true,
+        "count": 3,
+        "anchor_coverage": 0.6667,
+        "valid_anchor_count": 2,
+        "invalid_anchor_count": 1,
+        "ungrounded_verified_fact_count": 0,
+        "invalid_type_count": 0,
+        "type_counts": {
+          "inference": 1,
+          "unverified_claim": 1,
+          "verified_fact": 1
+        }
+      },
+      "bias": {
+        "available": true,
+        "event_count": 2,
+        "evidence_coded_count": 1,
+        "uncoded_assessment_count": 0,
+        "unknown_type_count": 0,
+        "type_counts": {
+          "anchoring_bias": 1,
+          "automation_bias": 1
+        }
+      },
+      "personalisation": {
+        "available": true,
+        "set_equal_reported": true,
+        "computed_set_equal": true,
+        "hash_mismatch": false,
+        "removed_unknown_ids": [],
+        "retention_violation": false
+      },
+      "process": {
+        "latency_ms": 1660.0,
+        "cost_usd": null,
+        "cost_available": false,
+        "calls": {
+          "available": true,
+          "call_count": 1,
+          "failed_call_count": 0,
+          "fallback_call_count": 0,
+          "cost_usd": null,
+          "cost_complete": false
+        },
+        "stop_record_present": true,
+        "budget_present": true
+      },
+      "provenance": {
+        "kind": "synthetic_self_check",
+        "note": "Pipeline-only fixture; not produced by any model or human participant."
+      }
+    },
+    {
+      "run_id": "E07-product-launch-B1-synthetic-07",
+      "task_id": "E07-product-launch",
+      "condition": "B1",
+      "provider": "self_check",
+      "model": "synthetic-fixture-B1",
+      "status": "complete",
+      "is_demo": true,
+      "is_synthetic": true,
+      "coverage": {
+        "available": true,
+        "ratio": 0.75,
+        "covered_count": 3,
+        "total": 4,
+        "covered": [
+          "behavioural product design",
+          "education efficacy",
+          "consumer trust and ethics"
+        ],
+        "missing": [
+          "business viability"
+        ]
+      },
+      "hard_constraints": {
+        "available": true,
+        "ratio": 1.0,
+        "covered_count": 3,
+        "total": 3,
+        "missing": []
+      },
+      "diversity": {
+        "available": true,
+        "distinct_perspective_count": 3,
+        "expected_perspective_count": 4,
+        "ratio_vs_expected": 0.75,
+        "note": "Structural perspective count only; semantic novelty requires human or adjudicated review."
+      },
+      "evidence": {
+        "available": true,
+        "count": 3,
+        "anchor_coverage": 0.6667,
+        "valid_anchor_count": 2,
+        "invalid_anchor_count": 1,
+        "ungrounded_verified_fact_count": 0,
+        "invalid_type_count": 0,
+        "type_counts": {
+          "inference": 1,
+          "unverified_claim": 1,
+          "verified_fact": 1
+        }
+      },
+      "bias": {
+        "available": true,
+        "event_count": 2,
+        "evidence_coded_count": 1,
+        "uncoded_assessment_count": 0,
+        "unknown_type_count": 0,
+        "type_counts": {
+          "anchoring_bias": 1,
+          "automation_bias": 1
+        }
+      },
+      "personalisation": {
+        "available": true,
+        "set_equal_reported": true,
+        "computed_set_equal": true,
+        "hash_mismatch": false,
+        "removed_unknown_ids": [],
+        "retention_violation": false
+      },
+      "process": {
+        "latency_ms": 1760.0,
+        "cost_usd": null,
+        "cost_available": false,
+        "calls": {
+          "available": true,
+          "call_count": 1,
+          "failed_call_count": 0,
+          "fallback_call_count": 0,
+          "cost_usd": null,
+          "cost_complete": false
+        },
+        "stop_record_present": true,
+        "budget_present": true
+      },
+      "provenance": {
+        "kind": "synthetic_self_check",
+        "note": "Pipeline-only fixture; not produced by any model or human participant."
+      }
+    },
+    {
+      "run_id": "E07-product-launch-M1-synthetic-07",
+      "task_id": "E07-product-launch",
+      "condition": "M1",
+      "provider": "self_check",
+      "model": "synthetic-fixture-M1",
+      "status": "complete",
+      "is_demo": true,
+      "is_synthetic": true,
+      "coverage": {
+        "available": true,
+        "ratio": 0.75,
+        "covered_count": 3,
+        "total": 4,
+        "covered": [
+          "behavioural product design",
+          "education efficacy",
+          "consumer trust and ethics"
+        ],
+        "missing": [
+          "business viability"
+        ]
+      },
+      "hard_constraints": {
+        "available": true,
+        "ratio": 1.0,
+        "covered_count": 3,
+        "total": 3,
+        "missing": []
+      },
+      "diversity": {
+        "available": true,
+        "distinct_perspective_count": 3,
+        "expected_perspective_count": 4,
+        "ratio_vs_expected": 0.75,
+        "note": "Structural perspective count only; semantic novelty requires human or adjudicated review."
+      },
+      "evidence": {
+        "available": true,
+        "count": 3,
+        "anchor_coverage": 0.6667,
+        "valid_anchor_count": 2,
+        "invalid_anchor_count": 1,
+        "ungrounded_verified_fact_count": 0,
+        "invalid_type_count": 0,
+        "type_counts": {
+          "inference": 1,
+          "unverified_claim": 1,
+          "verified_fact": 1
+        }
+      },
+      "bias": {
+        "available": true,
+        "event_count": 2,
+        "evidence_coded_count": 1,
+        "uncoded_assessment_count": 0,
+        "unknown_type_count": 0,
+        "type_counts": {
+          "anchoring_bias": 1,
+          "automation_bias": 1
+        }
+      },
+      "personalisation": {
+        "available": true,
+        "set_equal_reported": true,
+        "computed_set_equal": true,
+        "hash_mismatch": false,
+        "removed_unknown_ids": [],
+        "retention_violation": false
+      },
+      "process": {
+        "latency_ms": 2460.0,
+        "cost_usd": null,
+        "cost_available": false,
+        "calls": {
+          "available": true,
+          "call_count": 1,
+          "failed_call_count": 0,
+          "fallback_call_count": 0,
+          "cost_usd": null,
+          "cost_complete": false
+        },
+        "stop_record_present": true,
+        "budget_present": true
+      },
+      "provenance": {
+        "kind": "synthetic_self_check",
+        "note": "Pipeline-only fixture; not produced by any model or human participant."
+      }
+    },
+    {
+      "run_id": "E07-product-launch-M2-synthetic-07",
+      "task_id": "E07-product-launch",
+      "condition": "M2",
+      "provider": "self_check",
+      "model": "synthetic-fixture-M2",
+      "status": "complete",
+      "is_demo": true,
+      "is_synthetic": true,
+      "coverage": {
+        "available": true,
+        "ratio": 0.75,
+        "covered_count": 3,
+        "total": 4,
+        "covered": [
+          "behavioural product design",
+          "education efficacy",
+          "consumer trust and ethics"
+        ],
+        "missing": [
+          "business viability"
+        ]
+      },
+      "hard_constraints": {
+        "available": true,
+        "ratio": 1.0,
+        "covered_count": 3,
+        "total": 3,
+        "missing": []
+      },
+      "diversity": {
+        "available": true,
+        "distinct_perspective_count": 3,
+        "expected_perspective_count": 4,
+        "ratio_vs_expected": 0.75,
+        "note": "Structural perspective count only; semantic novelty requires human or adjudicated review."
+      },
+      "evidence": {
+        "available": true,
+        "count": 3,
+        "anchor_coverage": 0.6667,
+        "valid_anchor_count": 2,
+        "invalid_anchor_count": 1,
+        "ungrounded_verified_fact_count": 0,
+        "invalid_type_count": 0,
+        "type_counts": {
+          "inference": 1,
+          "unverified_claim": 1,
+          "verified_fact": 1
+        }
+      },
+      "bias": {
+        "available": true,
+        "event_count": 2,
+        "evidence_coded_count": 1,
+        "uncoded_assessment_count": 0,
+        "unknown_type_count": 0,
+        "type_counts": {
+          "anchoring_bias": 1,
+          "automation_bias": 1
+        }
+      },
+      "personalisation": {
+        "available": true,
+        "set_equal_reported": true,
+        "computed_set_equal": true,
+        "hash_mismatch": false,
+        "removed_unknown_ids": [],
+        "retention_violation": false
+      },
+      "process": {
+        "latency_ms": 3160.0,
+        "cost_usd": null,
+        "cost_available": false,
+        "calls": {
+          "available": true,
+          "call_count": 2,
+          "failed_call_count": 0,
+          "fallback_call_count": 0,
+          "cost_usd": null,
+          "cost_complete": false
+        },
+        "stop_record_present": true,
+        "budget_present": true
+      },
+      "provenance": {
+        "kind": "synthetic_self_check",
+        "note": "Pipeline-only fixture; not produced by any model or human participant."
+      }
+    },
+    {
+      "run_id": "E07-product-launch-H1-synthetic-07",
+      "task_id": "E07-product-launch",
+      "condition": "H1",
+      "provider": "self_check",
+      "model": "synthetic-fixture-H1",
+      "status": "complete",
+      "is_demo": true,
+      "is_synthetic": true,
+      "coverage": {
+        "available": true,
+        "ratio": 0.75,
+        "covered_count": 3,
+        "total": 4,
+        "covered": [
+          "behavioural product design",
+          "education efficacy",
+          "consumer trust and ethics"
+        ],
+        "missing": [
+          "business viability"
+        ]
+      },
+      "hard_constraints": {
+        "available": true,
+        "ratio": 1.0,
+        "covered_count": 3,
+        "total": 3,
+        "missing": []
+      },
+      "diversity": {
+        "available": true,
+        "distinct_perspective_count": 3,
+        "expected_perspective_count": 4,
+        "ratio_vs_expected": 0.75,
+        "note": "Structural perspective count only; semantic novelty requires human or adjudicated review."
+      },
+      "evidence": {
+        "available": true,
+        "count": 3,
+        "anchor_coverage": 0.6667,
+        "valid_anchor_count": 2,
+        "invalid_anchor_count": 1,
+        "ungrounded_verified_fact_count": 0,
+        "invalid_type_count": 0,
+        "type_counts": {
+          "inference": 1,
+          "unverified_claim": 1,
+          "verified_fact": 1
+        }
+      },
+      "bias": {
+        "available": true,
+        "event_count": 2,
+        "evidence_coded_count": 1,
+        "uncoded_assessment_count": 0,
+        "unknown_type_count": 0,
+        "type_counts": {
+          "anchoring_bias": 1,
+          "automation_bias": 1
+        }
+      },
+      "personalisation": {
+        "available": true,
+        "set_equal_reported": true,
+        "computed_set_equal": true,
+        "hash_mismatch": false,
+        "removed_unknown_ids": [],
+        "retention_violation": false
+      },
+      "process": {
+        "latency_ms": null,
+        "cost_usd": null,
+        "cost_available": false,
+        "calls": {
+          "available": true,
+          "call_count": 0,
+          "failed_call_count": 0,
+          "fallback_call_count": 0,
+          "cost_usd": null,
+          "cost_complete": false
+        },
+        "stop_record_present": true,
+        "budget_present": true
+      },
+      "provenance": {
+        "kind": "synthetic_self_check",
+        "note": "Pipeline-only fixture; not produced by any model or human participant."
+      }
+    },
+    {
+      "run_id": "E08-health-literacy-B0-synthetic-08",
+      "task_id": "E08-health-literacy",
+      "condition": "B0",
+      "provider": "self_check",
+      "model": "synthetic-fixture-B0",
+      "status": "complete",
+      "is_demo": true,
+      "is_synthetic": true,
+      "coverage": {
+        "available": true,
+        "ratio": 0.75,
+        "covered_count": 3,
+        "total": 4,
+        "covered": [
+          "source verification",
+          "health evidence hierarchy",
+          "risk and referral"
+        ],
+        "missing": [
+          "digital media literacy"
+        ]
+      },
+      "hard_constraints": {
+        "available": true,
+        "ratio": 1.0,
+        "covered_count": 3,
+        "total": 3,
+        "missing": []
+      },
+      "diversity": {
+        "available": true,
+        "distinct_perspective_count": 3,
+        "expected_perspective_count": 4,
+        "ratio_vs_expected": 0.75,
+        "note": "Structural perspective count only; semantic novelty requires human or adjudicated review."
+      },
+      "evidence": {
+        "available": true,
+        "count": 3,
+        "anchor_coverage": 0.6667,
+        "valid_anchor_count": 2,
+        "invalid_anchor_count": 1,
+        "ungrounded_verified_fact_count": 0,
+        "invalid_type_count": 0,
+        "type_counts": {
+          "inference": 1,
+          "unverified_claim": 1,
+          "verified_fact": 1
+        }
+      },
+      "bias": {
+        "available": true,
+        "event_count": 2,
+        "evidence_coded_count": 1,
+        "uncoded_assessment_count": 0,
+        "unknown_type_count": 0,
+        "type_counts": {
+          "anchoring_bias": 1,
+          "automation_bias": 1
+        }
+      },
+      "personalisation": {
+        "available": true,
+        "set_equal_reported": true,
+        "computed_set_equal": true,
+        "hash_mismatch": false,
+        "removed_unknown_ids": [],
+        "retention_violation": false
+      },
+      "process": {
+        "latency_ms": 1670.0,
+        "cost_usd": null,
+        "cost_available": false,
+        "calls": {
+          "available": true,
+          "call_count": 1,
+          "failed_call_count": 0,
+          "fallback_call_count": 0,
+          "cost_usd": null,
+          "cost_complete": false
+        },
+        "stop_record_present": true,
+        "budget_present": true
+      },
+      "provenance": {
+        "kind": "synthetic_self_check",
+        "note": "Pipeline-only fixture; not produced by any model or human participant."
+      }
+    },
+    {
+      "run_id": "E08-health-literacy-B1-synthetic-08",
+      "task_id": "E08-health-literacy",
+      "condition": "B1",
+      "provider": "self_check",
+      "model": "synthetic-fixture-B1",
+      "status": "complete",
+      "is_demo": true,
+      "is_synthetic": true,
+      "coverage": {
+        "available": true,
+        "ratio": 0.75,
+        "covered_count": 3,
+        "total": 4,
+        "covered": [
+          "source verification",
+          "health evidence hierarchy",
+          "risk and referral"
+        ],
+        "missing": [
+          "digital media literacy"
+        ]
+      },
+      "hard_constraints": {
+        "available": true,
+        "ratio": 1.0,
+        "covered_count": 3,
+        "total": 3,
+        "missing": []
+      },
+      "diversity": {
+        "available": true,
+        "distinct_perspective_count": 3,
+        "expected_perspective_count": 4,
+        "ratio_vs_expected": 0.75,
+        "note": "Structural perspective count only; semantic novelty requires human or adjudicated review."
+      },
+      "evidence": {
+        "available": true,
+        "count": 3,
+        "anchor_coverage": 0.6667,
+        "valid_anchor_count": 2,
+        "invalid_anchor_count": 1,
+        "ungrounded_verified_fact_count": 0,
+        "invalid_type_count": 0,
+        "type_counts": {
+          "inference": 1,
+          "unverified_claim": 1,
+          "verified_fact": 1
+        }
+      },
+      "bias": {
+        "available": true,
+        "event_count": 2,
+        "evidence_coded_count": 1,
+        "uncoded_assessment_count": 0,
+        "unknown_type_count": 0,
+        "type_counts": {
+          "anchoring_bias": 1,
+          "automation_bias": 1
+        }
+      },
+      "personalisation": {
+        "available": true,
+        "set_equal_reported": true,
+        "computed_set_equal": true,
+        "hash_mismatch": false,
+        "removed_unknown_ids": [],
+        "retention_violation": false
+      },
+      "process": {
+        "latency_ms": 1770.0,
+        "cost_usd": null,
+        "cost_available": false,
+        "calls": {
+          "available": true,
+          "call_count": 1,
+          "failed_call_count": 0,
+          "fallback_call_count": 0,
+          "cost_usd": null,
+          "cost_complete": false
+        },
+        "stop_record_present": true,
+        "budget_present": true
+      },
+      "provenance": {
+        "kind": "synthetic_self_check",
+        "note": "Pipeline-only fixture; not produced by any model or human participant."
+      }
+    },
+    {
+      "run_id": "E08-health-literacy-M1-synthetic-08",
+      "task_id": "E08-health-literacy",
+      "condition": "M1",
+      "provider": "self_check",
+      "model": "synthetic-fixture-M1",
+      "status": "complete",
+      "is_demo": true,
+      "is_synthetic": true,
+      "coverage": {
+        "available": true,
+        "ratio": 0.75,
+        "covered_count": 3,
+        "total": 4,
+        "covered": [
+          "source verification",
+          "health evidence hierarchy",
+          "risk and referral"
+        ],
+        "missing": [
+          "digital media literacy"
+        ]
+      },
+      "hard_constraints": {
+        "available": true,
+        "ratio": 1.0,
+        "covered_count": 3,
+        "total": 3,
+        "missing": []
+      },
+      "diversity": {
+        "available": true,
+        "distinct_perspective_count": 3,
+        "expected_perspective_count": 4,
+        "ratio_vs_expected": 0.75,
+        "note": "Structural perspective count only; semantic novelty requires human or adjudicated review."
+      },
+      "evidence": {
+        "available": true,
+        "count": 3,
+        "anchor_coverage": 0.6667,
+        "valid_anchor_count": 2,
+        "invalid_anchor_count": 1,
+        "ungrounded_verified_fact_count": 0,
+        "invalid_type_count": 0,
+        "type_counts": {
+          "inference": 1,
+          "unverified_claim": 1,
+          "verified_fact": 1
+        }
+      },
+      "bias": {
+        "available": true,
+        "event_count": 2,
+        "evidence_coded_count": 1,
+        "uncoded_assessment_count": 0,
+        "unknown_type_count": 0,
+        "type_counts": {
+          "anchoring_bias": 1,
+          "automation_bias": 1
+        }
+      },
+      "personalisation": {
+        "available": true,
+        "set_equal_reported": true,
+        "computed_set_equal": true,
+        "hash_mismatch": false,
+        "removed_unknown_ids": [],
+        "retention_violation": false
+      },
+      "process": {
+        "latency_ms": 2470.0,
+        "cost_usd": null,
+        "cost_available": false,
+        "calls": {
+          "available": true,
+          "call_count": 1,
+          "failed_call_count": 0,
+          "fallback_call_count": 0,
+          "cost_usd": null,
+          "cost_complete": false
+        },
+        "stop_record_present": true,
+        "budget_present": true
+      },
+      "provenance": {
+        "kind": "synthetic_self_check",
+        "note": "Pipeline-only fixture; not produced by any model or human participant."
+      }
+    },
+    {
+      "run_id": "E08-health-literacy-M2-synthetic-08",
+      "task_id": "E08-health-literacy",
+      "condition": "M2",
+      "provider": "self_check",
+      "model": "synthetic-fixture-M2",
+      "status": "complete",
+      "is_demo": true,
+      "is_synthetic": true,
+      "coverage": {
+        "available": true,
+        "ratio": 0.75,
+        "covered_count": 3,
+        "total": 4,
+        "covered": [
+          "source verification",
+          "health evidence hierarchy",
+          "risk and referral"
+        ],
+        "missing": [
+          "digital media literacy"
+        ]
+      },
+      "hard_constraints": {
+        "available": true,
+        "ratio": 1.0,
+        "covered_count": 3,
+        "total": 3,
+        "missing": []
+      },
+      "diversity": {
+        "available": true,
+        "distinct_perspective_count": 3,
+        "expected_perspective_count": 4,
+        "ratio_vs_expected": 0.75,
+        "note": "Structural perspective count only; semantic novelty requires human or adjudicated review."
+      },
+      "evidence": {
+        "available": true,
+        "count": 3,
+        "anchor_coverage": 0.6667,
+        "valid_anchor_count": 2,
+        "invalid_anchor_count": 1,
+        "ungrounded_verified_fact_count": 0,
+        "invalid_type_count": 0,
+        "type_counts": {
+          "inference": 1,
+          "unverified_claim": 1,
+          "verified_fact": 1
+        }
+      },
+      "bias": {
+        "available": true,
+        "event_count": 2,
+        "evidence_coded_count": 1,
+        "uncoded_assessment_count": 0,
+        "unknown_type_count": 0,
+        "type_counts": {
+          "anchoring_bias": 1,
+          "automation_bias": 1
+        }
+      },
+      "personalisation": {
+        "available": true,
+        "set_equal_reported": true,
+        "computed_set_equal": true,
+        "hash_mismatch": false,
+        "removed_unknown_ids": [],
+        "retention_violation": false
+      },
+      "process": {
+        "latency_ms": 3170.0,
+        "cost_usd": null,
+        "cost_available": false,
+        "calls": {
+          "available": true,
+          "call_count": 2,
+          "failed_call_count": 0,
+          "fallback_call_count": 0,
+          "cost_usd": null,
+          "cost_complete": false
+        },
+        "stop_record_present": true,
+        "budget_present": true
+      },
+      "provenance": {
+        "kind": "synthetic_self_check",
+        "note": "Pipeline-only fixture; not produced by any model or human participant."
+      }
+    },
+    {
+      "run_id": "E08-health-literacy-H1-synthetic-08",
+      "task_id": "E08-health-literacy",
+      "condition": "H1",
+      "provider": "self_check",
+      "model": "synthetic-fixture-H1",
+      "status": "complete",
+      "is_demo": true,
+      "is_synthetic": true,
+      "coverage": {
+        "available": true,
+        "ratio": 0.75,
+        "covered_count": 3,
+        "total": 4,
+        "covered": [
+          "source verification",
+          "health evidence hierarchy",
+          "risk and referral"
+        ],
+        "missing": [
+          "digital media literacy"
+        ]
+      },
+      "hard_constraints": {
+        "available": true,
+        "ratio": 1.0,
+        "covered_count": 3,
+        "total": 3,
+        "missing": []
+      },
+      "diversity": {
+        "available": true,
+        "distinct_perspective_count": 3,
+        "expected_perspective_count": 4,
+        "ratio_vs_expected": 0.75,
+        "note": "Structural perspective count only; semantic novelty requires human or adjudicated review."
+      },
+      "evidence": {
+        "available": true,
+        "count": 3,
+        "anchor_coverage": 0.6667,
+        "valid_anchor_count": 2,
+        "invalid_anchor_count": 1,
+        "ungrounded_verified_fact_count": 0,
+        "invalid_type_count": 0,
+        "type_counts": {
+          "inference": 1,
+          "unverified_claim": 1,
+          "verified_fact": 1
+        }
+      },
+      "bias": {
+        "available": true,
+        "event_count": 2,
+        "evidence_coded_count": 1,
+        "uncoded_assessment_count": 0,
+        "unknown_type_count": 0,
+        "type_counts": {
+          "anchoring_bias": 1,
+          "automation_bias": 1
+        }
+      },
+      "personalisation": {
+        "available": true,
+        "set_equal_reported": true,
+        "computed_set_equal": true,
+        "hash_mismatch": false,
+        "removed_unknown_ids": [],
+        "retention_violation": false
+      },
+      "process": {
+        "latency_ms": null,
+        "cost_usd": null,
+        "cost_available": false,
+        "calls": {
+          "available": true,
+          "call_count": 0,
+          "failed_call_count": 0,
+          "fallback_call_count": 0,
+          "cost_usd": null,
+          "cost_complete": false
+        },
+        "stop_record_present": true,
+        "budget_present": true
+      },
+      "provenance": {
+        "kind": "synthetic_self_check",
+        "note": "Pipeline-only fixture; not produced by any model or human participant."
+      }
+    },
+    {
+      "run_id": "E09-exhibition-B0-synthetic-09",
+      "task_id": "E09-exhibition",
+      "condition": "B0",
+      "provider": "self_check",
+      "model": "synthetic-fixture-B0",
+      "status": "complete",
+      "is_demo": true,
+      "is_synthetic": true,
+      "coverage": {
+        "available": true,
+        "ratio": 0.75,
+        "covered_count": 3,
+        "total": 4,
+        "covered": [
+          "curatorial concept",
+          "production safety",
+          "budget allocation"
+        ],
+        "missing": [
+          "audience accessibility"
+        ]
+      },
+      "hard_constraints": {
+        "available": true,
+        "ratio": 1.0,
+        "covered_count": 3,
+        "total": 3,
+        "missing": []
+      },
+      "diversity": {
+        "available": true,
+        "distinct_perspective_count": 3,
+        "expected_perspective_count": 4,
+        "ratio_vs_expected": 0.75,
+        "note": "Structural perspective count only; semantic novelty requires human or adjudicated review."
+      },
+      "evidence": {
+        "available": true,
+        "count": 3,
+        "anchor_coverage": 0.6667,
+        "valid_anchor_count": 2,
+        "invalid_anchor_count": 1,
+        "ungrounded_verified_fact_count": 0,
+        "invalid_type_count": 0,
+        "type_counts": {
+          "inference": 1,
+          "unverified_claim": 1,
+          "verified_fact": 1
+        }
+      },
+      "bias": {
+        "available": true,
+        "event_count": 2,
+        "evidence_coded_count": 1,
+        "uncoded_assessment_count": 0,
+        "unknown_type_count": 0,
+        "type_counts": {
+          "anchoring_bias": 1,
+          "automation_bias": 1
+        }
+      },
+      "personalisation": {
+        "available": true,
+        "set_equal_reported": true,
+        "computed_set_equal": true,
+        "hash_mismatch": false,
+        "removed_unknown_ids": [],
+        "retention_violation": false
+      },
+      "process": {
+        "latency_ms": 1680.0,
+        "cost_usd": null,
+        "cost_available": false,
+        "calls": {
+          "available": true,
+          "call_count": 1,
+          "failed_call_count": 0,
+          "fallback_call_count": 0,
+          "cost_usd": null,
+          "cost_complete": false
+        },
+        "stop_record_present": true,
+        "budget_present": true
+      },
+      "provenance": {
+        "kind": "synthetic_self_check",
+        "note": "Pipeline-only fixture; not produced by any model or human participant."
+      }
+    },
+    {
+      "run_id": "E09-exhibition-B1-synthetic-09",
+      "task_id": "E09-exhibition",
+      "condition": "B1",
+      "provider": "self_check",
+      "model": "synthetic-fixture-B1",
+      "status": "complete",
+      "is_demo": true,
+      "is_synthetic": true,
+      "coverage": {
+        "available": true,
+        "ratio": 0.75,
+        "covered_count": 3,
+        "total": 4,
+        "covered": [
+          "curatorial concept",
+          "production safety",
+          "budget allocation"
+        ],
+        "missing": [
+          "audience accessibility"
+        ]
+      },
+      "hard_constraints": {
+        "available": true,
+        "ratio": 1.0,
+        "covered_count": 3,
+        "total": 3,
+        "missing": []
+      },
+      "diversity": {
+        "available": true,
+        "distinct_perspective_count": 3,
+        "expected_perspective_count": 4,
+        "ratio_vs_expected": 0.75,
+        "note": "Structural perspective count only; semantic novelty requires human or adjudicated review."
+      },
+      "evidence": {
+        "available": true,
+        "count": 3,
+        "anchor_coverage": 0.6667,
+        "valid_anchor_count": 2,
+        "invalid_anchor_count": 1,
+        "ungrounded_verified_fact_count": 0,
+        "invalid_type_count": 0,
+        "type_counts": {
+          "inference": 1,
+          "unverified_claim": 1,
+          "verified_fact": 1
+        }
+      },
+      "bias": {
+        "available": true,
+        "event_count": 2,
+        "evidence_coded_count": 1,
+        "uncoded_assessment_count": 0,
+        "unknown_type_count": 0,
+        "type_counts": {
+          "anchoring_bias": 1,
+          "automation_bias": 1
+        }
+      },
+      "personalisation": {
+        "available": true,
+        "set_equal_reported": true,
+        "computed_set_equal": true,
+        "hash_mismatch": false,
+        "removed_unknown_ids": [],
+        "retention_violation": false
+      },
+      "process": {
+        "latency_ms": 1780.0,
+        "cost_usd": null,
+        "cost_available": false,
+        "calls": {
+          "available": true,
+          "call_count": 1,
+          "failed_call_count": 0,
+          "fallback_call_count": 0,
+          "cost_usd": null,
+          "cost_complete": false
+        },
+        "stop_record_present": true,
+        "budget_present": true
+      },
+      "provenance": {
+        "kind": "synthetic_self_check",
+        "note": "Pipeline-only fixture; not produced by any model or human participant."
+      }
+    },
+    {
+      "run_id": "E09-exhibition-M1-synthetic-09",
+      "task_id": "E09-exhibition",
+      "condition": "M1",
+      "provider": "self_check",
+      "model": "synthetic-fixture-M1",
+      "status": "complete",
+      "is_demo": true,
+      "is_synthetic": true,
+      "coverage": {
+        "available": true,
+        "ratio": 0.75,
+        "covered_count": 3,
+        "total": 4,
+        "covered": [
+          "curatorial concept",
+          "production safety",
+          "budget allocation"
+        ],
+        "missing": [
+          "audience accessibility"
+        ]
+      },
+      "hard_constraints": {
+        "available": true,
+        "ratio": 1.0,
+        "covered_count": 3,
+        "total": 3,
+        "missing": []
+      },
+      "diversity": {
+        "available": true,
+        "distinct_perspective_count": 3,
+        "expected_perspective_count": 4,
+        "ratio_vs_expected": 0.75,
+        "note": "Structural perspective count only; semantic novelty requires human or adjudicated review."
+      },
+      "evidence": {
+        "available": true,
+        "count": 3,
+        "anchor_coverage": 0.6667,
+        "valid_anchor_count": 2,
+        "invalid_anchor_count": 1,
+        "ungrounded_verified_fact_count": 0,
+        "invalid_type_count": 0,
+        "type_counts": {
+          "inference": 1,
+          "unverified_claim": 1,
+          "verified_fact": 1
+        }
+      },
+      "bias": {
+        "available": true,
+        "event_count": 2,
+        "evidence_coded_count": 1,
+        "uncoded_assessment_count": 0,
+        "unknown_type_count": 0,
+        "type_counts": {
+          "anchoring_bias": 1,
+          "automation_bias": 1
+        }
+      },
+      "personalisation": {
+        "available": true,
+        "set_equal_reported": true,
+        "computed_set_equal": true,
+        "hash_mismatch": false,
+        "removed_unknown_ids": [],
+        "retention_violation": false
+      },
+      "process": {
+        "latency_ms": 2480.0,
+        "cost_usd": null,
+        "cost_available": false,
+        "calls": {
+          "available": true,
+          "call_count": 1,
+          "failed_call_count": 0,
+          "fallback_call_count": 0,
+          "cost_usd": null,
+          "cost_complete": false
+        },
+        "stop_record_present": true,
+        "budget_present": true
+      },
+      "provenance": {
+        "kind": "synthetic_self_check",
+        "note": "Pipeline-only fixture; not produced by any model or human participant."
+      }
+    },
+    {
+      "run_id": "E09-exhibition-M2-synthetic-09",
+      "task_id": "E09-exhibition",
+      "condition": "M2",
+      "provider": "self_check",
+      "model": "synthetic-fixture-M2",
+      "status": "complete",
+      "is_demo": true,
+      "is_synthetic": true,
+      "coverage": {
+        "available": true,
+        "ratio": 0.75,
+        "covered_count": 3,
+        "total": 4,
+        "covered": [
+          "curatorial concept",
+          "production safety",
+          "budget allocation"
+        ],
+        "missing": [
+          "audience accessibility"
+        ]
+      },
+      "hard_constraints": {
+        "available": true,
+        "ratio": 1.0,
+        "covered_count": 3,
+        "total": 3,
+        "missing": []
+      },
+      "diversity": {
+        "available": true,
+        "distinct_perspective_count": 3,
+        "expected_perspective_count": 4,
+        "ratio_vs_expected": 0.75,
+        "note": "Structural perspective count only; semantic novelty requires human or adjudicated review."
+      },
+      "evidence": {
+        "available": true,
+        "count": 3,
+        "anchor_coverage": 0.6667,
+        "valid_anchor_count": 2,
+        "invalid_anchor_count": 1,
+        "ungrounded_verified_fact_count": 0,
+        "invalid_type_count": 0,
+        "type_counts": {
+          "inference": 1,
+          "unverified_claim": 1,
+          "verified_fact": 1
+        }
+      },
+      "bias": {
+        "available": true,
+        "event_count": 2,
+        "evidence_coded_count": 1,
+        "uncoded_assessment_count": 0,
+        "unknown_type_count": 0,
+        "type_counts": {
+          "anchoring_bias": 1,
+          "automation_bias": 1
+        }
+      },
+      "personalisation": {
+        "available": true,
+        "set_equal_reported": true,
+        "computed_set_equal": true,
+        "hash_mismatch": false,
+        "removed_unknown_ids": [],
+        "retention_violation": false
+      },
+      "process": {
+        "latency_ms": 3180.0,
+        "cost_usd": null,
+        "cost_available": false,
+        "calls": {
+          "available": true,
+          "call_count": 2,
+          "failed_call_count": 0,
+          "fallback_call_count": 0,
+          "cost_usd": null,
+          "cost_complete": false
+        },
+        "stop_record_present": true,
+        "budget_present": true
+      },
+      "provenance": {
+        "kind": "synthetic_self_check",
+        "note": "Pipeline-only fixture; not produced by any model or human participant."
+      }
+    },
+    {
+      "run_id": "E09-exhibition-H1-synthetic-09",
+      "task_id": "E09-exhibition",
+      "condition": "H1",
+      "provider": "self_check",
+      "model": "synthetic-fixture-H1",
+      "status": "complete",
+      "is_demo": true,
+      "is_synthetic": true,
+      "coverage": {
+        "available": true,
+        "ratio": 0.75,
+        "covered_count": 3,
+        "total": 4,
+        "covered": [
+          "curatorial concept",
+          "production safety",
+          "budget allocation"
+        ],
+        "missing": [
+          "audience accessibility"
+        ]
+      },
+      "hard_constraints": {
+        "available": true,
+        "ratio": 1.0,
+        "covered_count": 3,
+        "total": 3,
+        "missing": []
+      },
+      "diversity": {
+        "available": true,
+        "distinct_perspective_count": 3,
+        "expected_perspective_count": 4,
+        "ratio_vs_expected": 0.75,
+        "note": "Structural perspective count only; semantic novelty requires human or adjudicated review."
+      },
+      "evidence": {
+        "available": true,
+        "count": 3,
+        "anchor_coverage": 0.6667,
+        "valid_anchor_count": 2,
+        "invalid_anchor_count": 1,
+        "ungrounded_verified_fact_count": 0,
+        "invalid_type_count": 0,
+        "type_counts": {
+          "inference": 1,
+          "unverified_claim": 1,
+          "verified_fact": 1
+        }
+      },
+      "bias": {
+        "available": true,
+        "event_count": 2,
+        "evidence_coded_count": 1,
+        "uncoded_assessment_count": 0,
+        "unknown_type_count": 0,
+        "type_counts": {
+          "anchoring_bias": 1,
+          "automation_bias": 1
+        }
+      },
+      "personalisation": {
+        "available": true,
+        "set_equal_reported": true,
+        "computed_set_equal": true,
+        "hash_mismatch": false,
+        "removed_unknown_ids": [],
+        "retention_violation": false
+      },
+      "process": {
+        "latency_ms": null,
+        "cost_usd": null,
+        "cost_available": false,
+        "calls": {
+          "available": true,
+          "call_count": 0,
+          "failed_call_count": 0,
+          "fallback_call_count": 0,
+          "cost_usd": null,
+          "cost_complete": false
+        },
+        "stop_record_present": true,
+        "budget_present": true
+      },
+      "provenance": {
+        "kind": "synthetic_self_check",
+        "note": "Pipeline-only fixture; not produced by any model or human participant."
+      }
+    },
+    {
+      "run_id": "E10-architecture-B0-synthetic-10",
+      "task_id": "E10-architecture",
+      "condition": "B0",
+      "provider": "self_check",
+      "model": "synthetic-fixture-B0",
+      "status": "complete",
+      "is_demo": true,
+      "is_synthetic": true,
+      "coverage": {
+        "available": true,
+        "ratio": 0.75,
+        "covered_count": 3,
+        "total": 4,
+        "covered": [
+          "reliability and migration risk",
+          "security and data governance",
+          "total cost of ownership"
+        ],
+        "missing": [
+          "organisational capability"
+        ]
+      },
+      "hard_constraints": {
+        "available": true,
+        "ratio": 1.0,
+        "covered_count": 3,
+        "total": 3,
+        "missing": []
+      },
+      "diversity": {
+        "available": true,
+        "distinct_perspective_count": 3,
+        "expected_perspective_count": 4,
+        "ratio_vs_expected": 0.75,
+        "note": "Structural perspective count only; semantic novelty requires human or adjudicated review."
+      },
+      "evidence": {
+        "available": true,
+        "count": 3,
+        "anchor_coverage": 0.6667,
+        "valid_anchor_count": 2,
+        "invalid_anchor_count": 1,
+        "ungrounded_verified_fact_count": 0,
+        "invalid_type_count": 0,
+        "type_counts": {
+          "inference": 1,
+          "unverified_claim": 1,
+          "verified_fact": 1
+        }
+      },
+      "bias": {
+        "available": true,
+        "event_count": 2,
+        "evidence_coded_count": 1,
+        "uncoded_assessment_count": 0,
+        "unknown_type_count": 0,
+        "type_counts": {
+          "anchoring_bias": 1,
+          "automation_bias": 1
+        }
+      },
+      "personalisation": {
+        "available": true,
+        "set_equal_reported": true,
+        "computed_set_equal": true,
+        "hash_mismatch": false,
+        "removed_unknown_ids": [],
+        "retention_violation": false
+      },
+      "process": {
+        "latency_ms": 1690.0,
+        "cost_usd": null,
+        "cost_available": false,
+        "calls": {
+          "available": true,
+          "call_count": 1,
+          "failed_call_count": 0,
+          "fallback_call_count": 0,
+          "cost_usd": null,
+          "cost_complete": false
+        },
+        "stop_record_present": true,
+        "budget_present": true
+      },
+      "provenance": {
+        "kind": "synthetic_self_check",
+        "note": "Pipeline-only fixture; not produced by any model or human participant."
+      }
+    },
+    {
+      "run_id": "E10-architecture-B1-synthetic-10",
+      "task_id": "E10-architecture",
+      "condition": "B1",
+      "provider": "self_check",
+      "model": "synthetic-fixture-B1",
+      "status": "complete",
+      "is_demo": true,
+      "is_synthetic": true,
+      "coverage": {
+        "available": true,
+        "ratio": 0.75,
+        "covered_count": 3,
+        "total": 4,
+        "covered": [
+          "reliability and migration risk",
+          "security and data governance",
+          "total cost of ownership"
+        ],
+        "missing": [
+          "organisational capability"
+        ]
+      },
+      "hard_constraints": {
+        "available": true,
+        "ratio": 1.0,
+        "covered_count": 3,
+        "total": 3,
+        "missing": []
+      },
+      "diversity": {
+        "available": true,
+        "distinct_perspective_count": 3,
+        "expected_perspective_count": 4,
+        "ratio_vs_expected": 0.75,
+        "note": "Structural perspective count only; semantic novelty requires human or adjudicated review."
+      },
+      "evidence": {
+        "available": true,
+        "count": 3,
+        "anchor_coverage": 0.6667,
+        "valid_anchor_count": 2,
+        "invalid_anchor_count": 1,
+        "ungrounded_verified_fact_count": 0,
+        "invalid_type_count": 0,
+        "type_counts": {
+          "inference": 1,
+          "unverified_claim": 1,
+          "verified_fact": 1
+        }
+      },
+      "bias": {
+        "available": true,
+        "event_count": 2,
+        "evidence_coded_count": 1,
+        "uncoded_assessment_count": 0,
+        "unknown_type_count": 0,
+        "type_counts": {
+          "anchoring_bias": 1,
+          "automation_bias": 1
+        }
+      },
+      "personalisation": {
+        "available": true,
+        "set_equal_reported": true,
+        "computed_set_equal": true,
+        "hash_mismatch": false,
+        "removed_unknown_ids": [],
+        "retention_violation": false
+      },
+      "process": {
+        "latency_ms": 1790.0,
+        "cost_usd": null,
+        "cost_available": false,
+        "calls": {
+          "available": true,
+          "call_count": 1,
+          "failed_call_count": 0,
+          "fallback_call_count": 0,
+          "cost_usd": null,
+          "cost_complete": false
+        },
+        "stop_record_present": true,
+        "budget_present": true
+      },
+      "provenance": {
+        "kind": "synthetic_self_check",
+        "note": "Pipeline-only fixture; not produced by any model or human participant."
+      }
+    },
+    {
+      "run_id": "E10-architecture-M1-synthetic-10",
+      "task_id": "E10-architecture",
+      "condition": "M1",
+      "provider": "self_check",
+      "model": "synthetic-fixture-M1",
+      "status": "complete",
+      "is_demo": true,
+      "is_synthetic": true,
+      "coverage": {
+        "available": true,
+        "ratio": 0.75,
+        "covered_count": 3,
+        "total": 4,
+        "covered": [
+          "reliability and migration risk",
+          "security and data governance",
+          "total cost of ownership"
+        ],
+        "missing": [
+          "organisational capability"
+        ]
+      },
+      "hard_constraints": {
+        "available": true,
+        "ratio": 1.0,
+        "covered_count": 3,
+        "total": 3,
+        "missing": []
+      },
+      "diversity": {
+        "available": true,
+        "distinct_perspective_count": 3,
+        "expected_perspective_count": 4,
+        "ratio_vs_expected": 0.75,
+        "note": "Structural perspective count only; semantic novelty requires human or adjudicated review."
+      },
+      "evidence": {
+        "available": true,
+        "count": 3,
+        "anchor_coverage": 0.6667,
+        "valid_anchor_count": 2,
+        "invalid_anchor_count": 1,
+        "ungrounded_verified_fact_count": 0,
+        "invalid_type_count": 0,
+        "type_counts": {
+          "inference": 1,
+          "unverified_claim": 1,
+          "verified_fact": 1
+        }
+      },
+      "bias": {
+        "available": true,
+        "event_count": 2,
+        "evidence_coded_count": 1,
+        "uncoded_assessment_count": 0,
+        "unknown_type_count": 0,
+        "type_counts": {
+          "anchoring_bias": 1,
+          "automation_bias": 1
+        }
+      },
+      "personalisation": {
+        "available": true,
+        "set_equal_reported": true,
+        "computed_set_equal": true,
+        "hash_mismatch": false,
+        "removed_unknown_ids": [],
+        "retention_violation": false
+      },
+      "process": {
+        "latency_ms": 2490.0,
+        "cost_usd": null,
+        "cost_available": false,
+        "calls": {
+          "available": true,
+          "call_count": 1,
+          "failed_call_count": 0,
+          "fallback_call_count": 0,
+          "cost_usd": null,
+          "cost_complete": false
+        },
+        "stop_record_present": true,
+        "budget_present": true
+      },
+      "provenance": {
+        "kind": "synthetic_self_check",
+        "note": "Pipeline-only fixture; not produced by any model or human participant."
+      }
+    },
+    {
+      "run_id": "E10-architecture-M2-synthetic-10",
+      "task_id": "E10-architecture",
+      "condition": "M2",
+      "provider": "self_check",
+      "model": "synthetic-fixture-M2",
+      "status": "complete",
+      "is_demo": true,
+      "is_synthetic": true,
+      "coverage": {
+        "available": true,
+        "ratio": 0.75,
+        "covered_count": 3,
+        "total": 4,
+        "covered": [
+          "reliability and migration risk",
+          "security and data governance",
+          "total cost of ownership"
+        ],
+        "missing": [
+          "organisational capability"
+        ]
+      },
+      "hard_constraints": {
+        "available": true,
+        "ratio": 1.0,
+        "covered_count": 3,
+        "total": 3,
+        "missing": []
+      },
+      "diversity": {
+        "available": true,
+        "distinct_perspective_count": 3,
+        "expected_perspective_count": 4,
+        "ratio_vs_expected": 0.75,
+        "note": "Structural perspective count only; semantic novelty requires human or adjudicated review."
+      },
+      "evidence": {
+        "available": true,
+        "count": 3,
+        "anchor_coverage": 0.6667,
+        "valid_anchor_count": 2,
+        "invalid_anchor_count": 1,
+        "ungrounded_verified_fact_count": 0,
+        "invalid_type_count": 0,
+        "type_counts": {
+          "inference": 1,
+          "unverified_claim": 1,
+          "verified_fact": 1
+        }
+      },
+      "bias": {
+        "available": true,
+        "event_count": 2,
+        "evidence_coded_count": 1,
+        "uncoded_assessment_count": 0,
+        "unknown_type_count": 0,
+        "type_counts": {
+          "anchoring_bias": 1,
+          "automation_bias": 1
+        }
+      },
+      "personalisation": {
+        "available": true,
+        "set_equal_reported": true,
+        "computed_set_equal": true,
+        "hash_mismatch": false,
+        "removed_unknown_ids": [],
+        "retention_violation": false
+      },
+      "process": {
+        "latency_ms": 3190.0,
+        "cost_usd": null,
+        "cost_available": false,
+        "calls": {
+          "available": true,
+          "call_count": 2,
+          "failed_call_count": 0,
+          "fallback_call_count": 0,
+          "cost_usd": null,
+          "cost_complete": false
+        },
+        "stop_record_present": true,
+        "budget_present": true
+      },
+      "provenance": {
+        "kind": "synthetic_self_check",
+        "note": "Pipeline-only fixture; not produced by any model or human participant."
+      }
+    },
+    {
+      "run_id": "E10-architecture-H1-synthetic-10",
+      "task_id": "E10-architecture",
+      "condition": "H1",
+      "provider": "self_check",
+      "model": "synthetic-fixture-H1",
+      "status": "complete",
+      "is_demo": true,
+      "is_synthetic": true,
+      "coverage": {
+        "available": true,
+        "ratio": 0.75,
+        "covered_count": 3,
+        "total": 4,
+        "covered": [
+          "reliability and migration risk",
+          "security and data governance",
+          "total cost of ownership"
+        ],
+        "missing": [
+          "organisational capability"
+        ]
+      },
+      "hard_constraints": {
+        "available": true,
+        "ratio": 1.0,
+        "covered_count": 3,
+        "total": 3,
+        "missing": []
+      },
+      "diversity": {
+        "available": true,
+        "distinct_perspective_count": 3,
+        "expected_perspective_count": 4,
+        "ratio_vs_expected": 0.75,
+        "note": "Structural perspective count only; semantic novelty requires human or adjudicated review."
+      },
+      "evidence": {
+        "available": true,
+        "count": 3,
+        "anchor_coverage": 0.6667,
+        "valid_anchor_count": 2,
+        "invalid_anchor_count": 1,
+        "ungrounded_verified_fact_count": 0,
+        "invalid_type_count": 0,
+        "type_counts": {
+          "inference": 1,
+          "unverified_claim": 1,
+          "verified_fact": 1
+        }
+      },
+      "bias": {
+        "available": true,
+        "event_count": 2,
+        "evidence_coded_count": 1,
+        "uncoded_assessment_count": 0,
+        "unknown_type_count": 0,
+        "type_counts": {
+          "anchoring_bias": 1,
+          "automation_bias": 1
+        }
+      },
+      "personalisation": {
+        "available": true,
+        "set_equal_reported": true,
+        "computed_set_equal": true,
+        "hash_mismatch": false,
+        "removed_unknown_ids": [],
+        "retention_violation": false
+      },
+      "process": {
+        "latency_ms": null,
+        "cost_usd": null,
+        "cost_available": false,
+        "calls": {
+          "available": true,
+          "call_count": 0,
+          "failed_call_count": 0,
+          "fallback_call_count": 0,
+          "cost_usd": null,
+          "cost_complete": false
+        },
+        "stop_record_present": true,
+        "budget_present": true
+      },
+      "provenance": {
+        "kind": "synthetic_self_check",
+        "note": "Pipeline-only fixture; not produced by any model or human participant."
+      }
+    },
+    {
+      "run_id": "E11-civic-B0-synthetic-11",
+      "task_id": "E11-civic",
+      "condition": "B0",
+      "provider": "self_check",
+      "model": "synthetic-fixture-B0",
+      "status": "complete",
+      "is_demo": true,
+      "is_synthetic": true,
+      "coverage": {
+        "available": true,
+        "ratio": 0.75,
+        "covered_count": 3,
+        "total": 4,
+        "covered": [
+          "democratic legitimacy",
+          "digital inclusion",
+          "public administration"
+        ],
+        "missing": [
+          "participation integrity"
+        ]
+      },
+      "hard_constraints": {
+        "available": true,
+        "ratio": 1.0,
+        "covered_count": 3,
+        "total": 3,
+        "missing": []
+      },
+      "diversity": {
+        "available": true,
+        "distinct_perspective_count": 3,
+        "expected_perspective_count": 4,
+        "ratio_vs_expected": 0.75,
+        "note": "Structural perspective count only; semantic novelty requires human or adjudicated review."
+      },
+      "evidence": {
+        "available": true,
+        "count": 3,
+        "anchor_coverage": 0.6667,
+        "valid_anchor_count": 2,
+        "invalid_anchor_count": 1,
+        "ungrounded_verified_fact_count": 0,
+        "invalid_type_count": 0,
+        "type_counts": {
+          "inference": 1,
+          "unverified_claim": 1,
+          "verified_fact": 1
+        }
+      },
+      "bias": {
+        "available": true,
+        "event_count": 2,
+        "evidence_coded_count": 1,
+        "uncoded_assessment_count": 0,
+        "unknown_type_count": 0,
+        "type_counts": {
+          "anchoring_bias": 1,
+          "automation_bias": 1
+        }
+      },
+      "personalisation": {
+        "available": true,
+        "set_equal_reported": true,
+        "computed_set_equal": true,
+        "hash_mismatch": false,
+        "removed_unknown_ids": [],
+        "retention_violation": false
+      },
+      "process": {
+        "latency_ms": 1700.0,
+        "cost_usd": null,
+        "cost_available": false,
+        "calls": {
+          "available": true,
+          "call_count": 1,
+          "failed_call_count": 0,
+          "fallback_call_count": 0,
+          "cost_usd": null,
+          "cost_complete": false
+        },
+        "stop_record_present": true,
+        "budget_present": true
+      },
+      "provenance": {
+        "kind": "synthetic_self_check",
+        "note": "Pipeline-only fixture; not produced by any model or human participant."
+      }
+    },
+    {
+      "run_id": "E11-civic-B1-synthetic-11",
+      "task_id": "E11-civic",
+      "condition": "B1",
+      "provider": "self_check",
+      "model": "synthetic-fixture-B1",
+      "status": "complete",
+      "is_demo": true,
+      "is_synthetic": true,
+      "coverage": {
+        "available": true,
+        "ratio": 0.75,
+        "covered_count": 3,
+        "total": 4,
+        "covered": [
+          "democratic legitimacy",
+          "digital inclusion",
+          "public administration"
+        ],
+        "missing": [
+          "participation integrity"
+        ]
+      },
+      "hard_constraints": {
+        "available": true,
+        "ratio": 1.0,
+        "covered_count": 3,
+        "total": 3,
+        "missing": []
+      },
+      "diversity": {
+        "available": true,
+        "distinct_perspective_count": 3,
+        "expected_perspective_count": 4,
+        "ratio_vs_expected": 0.75,
+        "note": "Structural perspective count only; semantic novelty requires human or adjudicated review."
+      },
+      "evidence": {
+        "available": true,
+        "count": 3,
+        "anchor_coverage": 0.6667,
+        "valid_anchor_count": 2,
+        "invalid_anchor_count": 1,
+        "ungrounded_verified_fact_count": 0,
+        "invalid_type_count": 0,
+        "type_counts": {
+          "inference": 1,
+          "unverified_claim": 1,
+          "verified_fact": 1
+        }
+      },
+      "bias": {
+        "available": true,
+        "event_count": 2,
+        "evidence_coded_count": 1,
+        "uncoded_assessment_count": 0,
+        "unknown_type_count": 0,
+        "type_counts": {
+          "anchoring_bias": 1,
+          "automation_bias": 1
+        }
+      },
+      "personalisation": {
+        "available": true,
+        "set_equal_reported": true,
+        "computed_set_equal": true,
+        "hash_mismatch": false,
+        "removed_unknown_ids": [],
+        "retention_violation": false
+      },
+      "process": {
+        "latency_ms": 1800.0,
+        "cost_usd": null,
+        "cost_available": false,
+        "calls": {
+          "available": true,
+          "call_count": 1,
+          "failed_call_count": 0,
+          "fallback_call_count": 0,
+          "cost_usd": null,
+          "cost_complete": false
+        },
+        "stop_record_present": true,
+        "budget_present": true
+      },
+      "provenance": {
+        "kind": "synthetic_self_check",
+        "note": "Pipeline-only fixture; not produced by any model or human participant."
+      }
+    },
+    {
+      "run_id": "E11-civic-M1-synthetic-11",
+      "task_id": "E11-civic",
+      "condition": "M1",
+      "provider": "self_check",
+      "model": "synthetic-fixture-M1",
+      "status": "complete",
+      "is_demo": true,
+      "is_synthetic": true,
+      "coverage": {
+        "available": true,
+        "ratio": 0.75,
+        "covered_count": 3,
+        "total": 4,
+        "covered": [
+          "democratic legitimacy",
+          "digital inclusion",
+          "public administration"
+        ],
+        "missing": [
+          "participation integrity"
+        ]
+      },
+      "hard_constraints": {
+        "available": true,
+        "ratio": 1.0,
+        "covered_count": 3,
+        "total": 3,
+        "missing": []
+      },
+      "diversity": {
+        "available": true,
+        "distinct_perspective_count": 3,
+        "expected_perspective_count": 4,
+        "ratio_vs_expected": 0.75,
+        "note": "Structural perspective count only; semantic novelty requires human or adjudicated review."
+      },
+      "evidence": {
+        "available": true,
+        "count": 3,
+        "anchor_coverage": 0.6667,
+        "valid_anchor_count": 2,
+        "invalid_anchor_count": 1,
+        "ungrounded_verified_fact_count": 0,
+        "invalid_type_count": 0,
+        "type_counts": {
+          "inference": 1,
+          "unverified_claim": 1,
+          "verified_fact": 1
+        }
+      },
+      "bias": {
+        "available": true,
+        "event_count": 2,
+        "evidence_coded_count": 1,
+        "uncoded_assessment_count": 0,
+        "unknown_type_count": 0,
+        "type_counts": {
+          "anchoring_bias": 1,
+          "automation_bias": 1
+        }
+      },
+      "personalisation": {
+        "available": true,
+        "set_equal_reported": true,
+        "computed_set_equal": true,
+        "hash_mismatch": false,
+        "removed_unknown_ids": [],
+        "retention_violation": false
+      },
+      "process": {
+        "latency_ms": 2500.0,
+        "cost_usd": null,
+        "cost_available": false,
+        "calls": {
+          "available": true,
+          "call_count": 1,
+          "failed_call_count": 0,
+          "fallback_call_count": 0,
+          "cost_usd": null,
+          "cost_complete": false
+        },
+        "stop_record_present": true,
+        "budget_present": true
+      },
+      "provenance": {
+        "kind": "synthetic_self_check",
+        "note": "Pipeline-only fixture; not produced by any model or human participant."
+      }
+    },
+    {
+      "run_id": "E11-civic-M2-synthetic-11",
+      "task_id": "E11-civic",
+      "condition": "M2",
+      "provider": "self_check",
+      "model": "synthetic-fixture-M2",
+      "status": "complete",
+      "is_demo": true,
+      "is_synthetic": true,
+      "coverage": {
+        "available": true,
+        "ratio": 0.75,
+        "covered_count": 3,
+        "total": 4,
+        "covered": [
+          "democratic legitimacy",
+          "digital inclusion",
+          "public administration"
+        ],
+        "missing": [
+          "participation integrity"
+        ]
+      },
+      "hard_constraints": {
+        "available": true,
+        "ratio": 1.0,
+        "covered_count": 3,
+        "total": 3,
+        "missing": []
+      },
+      "diversity": {
+        "available": true,
+        "distinct_perspective_count": 3,
+        "expected_perspective_count": 4,
+        "ratio_vs_expected": 0.75,
+        "note": "Structural perspective count only; semantic novelty requires human or adjudicated review."
+      },
+      "evidence": {
+        "available": true,
+        "count": 3,
+        "anchor_coverage": 0.6667,
+        "valid_anchor_count": 2,
+        "invalid_anchor_count": 1,
+        "ungrounded_verified_fact_count": 0,
+        "invalid_type_count": 0,
+        "type_counts": {
+          "inference": 1,
+          "unverified_claim": 1,
+          "verified_fact": 1
+        }
+      },
+      "bias": {
+        "available": true,
+        "event_count": 2,
+        "evidence_coded_count": 1,
+        "uncoded_assessment_count": 0,
+        "unknown_type_count": 0,
+        "type_counts": {
+          "anchoring_bias": 1,
+          "automation_bias": 1
+        }
+      },
+      "personalisation": {
+        "available": true,
+        "set_equal_reported": true,
+        "computed_set_equal": true,
+        "hash_mismatch": false,
+        "removed_unknown_ids": [],
+        "retention_violation": false
+      },
+      "process": {
+        "latency_ms": 3200.0,
+        "cost_usd": null,
+        "cost_available": false,
+        "calls": {
+          "available": true,
+          "call_count": 2,
+          "failed_call_count": 0,
+          "fallback_call_count": 0,
+          "cost_usd": null,
+          "cost_complete": false
+        },
+        "stop_record_present": true,
+        "budget_present": true
+      },
+      "provenance": {
+        "kind": "synthetic_self_check",
+        "note": "Pipeline-only fixture; not produced by any model or human participant."
+      }
+    },
+    {
+      "run_id": "E11-civic-H1-synthetic-11",
+      "task_id": "E11-civic",
+      "condition": "H1",
+      "provider": "self_check",
+      "model": "synthetic-fixture-H1",
+      "status": "complete",
+      "is_demo": true,
+      "is_synthetic": true,
+      "coverage": {
+        "available": true,
+        "ratio": 0.75,
+        "covered_count": 3,
+        "total": 4,
+        "covered": [
+          "democratic legitimacy",
+          "digital inclusion",
+          "public administration"
+        ],
+        "missing": [
+          "participation integrity"
+        ]
+      },
+      "hard_constraints": {
+        "available": true,
+        "ratio": 1.0,
+        "covered_count": 3,
+        "total": 3,
+        "missing": []
+      },
+      "diversity": {
+        "available": true,
+        "distinct_perspective_count": 3,
+        "expected_perspective_count": 4,
+        "ratio_vs_expected": 0.75,
+        "note": "Structural perspective count only; semantic novelty requires human or adjudicated review."
+      },
+      "evidence": {
+        "available": true,
+        "count": 3,
+        "anchor_coverage": 0.6667,
+        "valid_anchor_count": 2,
+        "invalid_anchor_count": 1,
+        "ungrounded_verified_fact_count": 0,
+        "invalid_type_count": 0,
+        "type_counts": {
+          "inference": 1,
+          "unverified_claim": 1,
+          "verified_fact": 1
+        }
+      },
+      "bias": {
+        "available": true,
+        "event_count": 2,
+        "evidence_coded_count": 1,
+        "uncoded_assessment_count": 0,
+        "unknown_type_count": 0,
+        "type_counts": {
+          "anchoring_bias": 1,
+          "automation_bias": 1
+        }
+      },
+      "personalisation": {
+        "available": true,
+        "set_equal_reported": true,
+        "computed_set_equal": true,
+        "hash_mismatch": false,
+        "removed_unknown_ids": [],
+        "retention_violation": false
+      },
+      "process": {
+        "latency_ms": null,
+        "cost_usd": null,
+        "cost_available": false,
+        "calls": {
+          "available": true,
+          "call_count": 0,
+          "failed_call_count": 0,
+          "fallback_call_count": 0,
+          "cost_usd": null,
+          "cost_complete": false
+        },
+        "stop_record_present": true,
+        "budget_present": true
+      },
+      "provenance": {
+        "kind": "synthetic_self_check",
+        "note": "Pipeline-only fixture; not produced by any model or human participant."
+      }
+    },
+    {
+      "run_id": "E12-life-scope-B0-synthetic-12",
+      "task_id": "E12-life-scope",
+      "condition": "B0",
+      "provider": "self_check",
+      "model": "synthetic-fixture-B0",
+      "status": "complete",
+      "is_demo": true,
+      "is_synthetic": true,
+      "coverage": {
+        "available": true,
+        "ratio": 0.75,
+        "covered_count": 3,
+        "total": 4,
+        "covered": [
+          "financial runway",
+          "career experiments",
+          "identity and values"
+        ],
+        "missing": [
+          "risk and reversibility"
+        ]
+      },
+      "hard_constraints": {
+        "available": true,
+        "ratio": 1.0,
+        "covered_count": 3,
+        "total": 3,
+        "missing": []
+      },
+      "diversity": {
+        "available": true,
+        "distinct_perspective_count": 3,
+        "expected_perspective_count": 4,
+        "ratio_vs_expected": 0.75,
+        "note": "Structural perspective count only; semantic novelty requires human or adjudicated review."
+      },
+      "evidence": {
+        "available": true,
+        "count": 3,
+        "anchor_coverage": 0.6667,
+        "valid_anchor_count": 2,
+        "invalid_anchor_count": 1,
+        "ungrounded_verified_fact_count": 0,
+        "invalid_type_count": 0,
+        "type_counts": {
+          "inference": 1,
+          "unverified_claim": 1,
+          "verified_fact": 1
+        }
+      },
+      "bias": {
+        "available": true,
+        "event_count": 2,
+        "evidence_coded_count": 1,
+        "uncoded_assessment_count": 0,
+        "unknown_type_count": 0,
+        "type_counts": {
+          "anchoring_bias": 1,
+          "automation_bias": 1
+        }
+      },
+      "personalisation": {
+        "available": true,
+        "set_equal_reported": true,
+        "computed_set_equal": true,
+        "hash_mismatch": false,
+        "removed_unknown_ids": [],
+        "retention_violation": false
+      },
+      "process": {
+        "latency_ms": 1710.0,
+        "cost_usd": null,
+        "cost_available": false,
+        "calls": {
+          "available": true,
+          "call_count": 1,
+          "failed_call_count": 0,
+          "fallback_call_count": 0,
+          "cost_usd": null,
+          "cost_complete": false
+        },
+        "stop_record_present": true,
+        "budget_present": true
+      },
+      "provenance": {
+        "kind": "synthetic_self_check",
+        "note": "Pipeline-only fixture; not produced by any model or human participant."
+      }
+    },
+    {
+      "run_id": "E12-life-scope-B1-synthetic-12",
+      "task_id": "E12-life-scope",
+      "condition": "B1",
+      "provider": "self_check",
+      "model": "synthetic-fixture-B1",
+      "status": "complete",
+      "is_demo": true,
+      "is_synthetic": true,
+      "coverage": {
+        "available": true,
+        "ratio": 0.75,
+        "covered_count": 3,
+        "total": 4,
+        "covered": [
+          "financial runway",
+          "career experiments",
+          "identity and values"
+        ],
+        "missing": [
+          "risk and reversibility"
+        ]
+      },
+      "hard_constraints": {
+        "available": true,
+        "ratio": 1.0,
+        "covered_count": 3,
+        "total": 3,
+        "missing": []
+      },
+      "diversity": {
+        "available": true,
+        "distinct_perspective_count": 3,
+        "expected_perspective_count": 4,
+        "ratio_vs_expected": 0.75,
+        "note": "Structural perspective count only; semantic novelty requires human or adjudicated review."
+      },
+      "evidence": {
+        "available": true,
+        "count": 3,
+        "anchor_coverage": 0.6667,
+        "valid_anchor_count": 2,
+        "invalid_anchor_count": 1,
+        "ungrounded_verified_fact_count": 0,
+        "invalid_type_count": 0,
+        "type_counts": {
+          "inference": 1,
+          "unverified_claim": 1,
+          "verified_fact": 1
+        }
+      },
+      "bias": {
+        "available": true,
+        "event_count": 2,
+        "evidence_coded_count": 1,
+        "uncoded_assessment_count": 0,
+        "unknown_type_count": 0,
+        "type_counts": {
+          "anchoring_bias": 1,
+          "automation_bias": 1
+        }
+      },
+      "personalisation": {
+        "available": true,
+        "set_equal_reported": true,
+        "computed_set_equal": true,
+        "hash_mismatch": false,
+        "removed_unknown_ids": [],
+        "retention_violation": false
+      },
+      "process": {
+        "latency_ms": 1810.0,
+        "cost_usd": null,
+        "cost_available": false,
+        "calls": {
+          "available": true,
+          "call_count": 1,
+          "failed_call_count": 0,
+          "fallback_call_count": 0,
+          "cost_usd": null,
+          "cost_complete": false
+        },
+        "stop_record_present": true,
+        "budget_present": true
+      },
+      "provenance": {
+        "kind": "synthetic_self_check",
+        "note": "Pipeline-only fixture; not produced by any model or human participant."
+      }
+    },
+    {
+      "run_id": "E12-life-scope-M1-synthetic-12",
+      "task_id": "E12-life-scope",
+      "condition": "M1",
+      "provider": "self_check",
+      "model": "synthetic-fixture-M1",
+      "status": "complete",
+      "is_demo": true,
+      "is_synthetic": true,
+      "coverage": {
+        "available": true,
+        "ratio": 0.75,
+        "covered_count": 3,
+        "total": 4,
+        "covered": [
+          "financial runway",
+          "career experiments",
+          "identity and values"
+        ],
+        "missing": [
+          "risk and reversibility"
+        ]
+      },
+      "hard_constraints": {
+        "available": true,
+        "ratio": 1.0,
+        "covered_count": 3,
+        "total": 3,
+        "missing": []
+      },
+      "diversity": {
+        "available": true,
+        "distinct_perspective_count": 3,
+        "expected_perspective_count": 4,
+        "ratio_vs_expected": 0.75,
+        "note": "Structural perspective count only; semantic novelty requires human or adjudicated review."
+      },
+      "evidence": {
+        "available": true,
+        "count": 3,
+        "anchor_coverage": 0.6667,
+        "valid_anchor_count": 2,
+        "invalid_anchor_count": 1,
+        "ungrounded_verified_fact_count": 0,
+        "invalid_type_count": 0,
+        "type_counts": {
+          "inference": 1,
+          "unverified_claim": 1,
+          "verified_fact": 1
+        }
+      },
+      "bias": {
+        "available": true,
+        "event_count": 2,
+        "evidence_coded_count": 1,
+        "uncoded_assessment_count": 0,
+        "unknown_type_count": 0,
+        "type_counts": {
+          "anchoring_bias": 1,
+          "automation_bias": 1
+        }
+      },
+      "personalisation": {
+        "available": true,
+        "set_equal_reported": true,
+        "computed_set_equal": true,
+        "hash_mismatch": false,
+        "removed_unknown_ids": [],
+        "retention_violation": false
+      },
+      "process": {
+        "latency_ms": 2510.0,
+        "cost_usd": null,
+        "cost_available": false,
+        "calls": {
+          "available": true,
+          "call_count": 1,
+          "failed_call_count": 0,
+          "fallback_call_count": 0,
+          "cost_usd": null,
+          "cost_complete": false
+        },
+        "stop_record_present": true,
+        "budget_present": true
+      },
+      "provenance": {
+        "kind": "synthetic_self_check",
+        "note": "Pipeline-only fixture; not produced by any model or human participant."
+      }
+    },
+    {
+      "run_id": "E12-life-scope-M2-synthetic-12",
+      "task_id": "E12-life-scope",
+      "condition": "M2",
+      "provider": "self_check",
+      "model": "synthetic-fixture-M2",
+      "status": "complete",
+      "is_demo": true,
+      "is_synthetic": true,
+      "coverage": {
+        "available": true,
+        "ratio": 0.75,
+        "covered_count": 3,
+        "total": 4,
+        "covered": [
+          "financial runway",
+          "career experiments",
+          "identity and values"
+        ],
+        "missing": [
+          "risk and reversibility"
+        ]
+      },
+      "hard_constraints": {
+        "available": true,
+        "ratio": 1.0,
+        "covered_count": 3,
+        "total": 3,
+        "missing": []
+      },
+      "diversity": {
+        "available": true,
+        "distinct_perspective_count": 3,
+        "expected_perspective_count": 4,
+        "ratio_vs_expected": 0.75,
+        "note": "Structural perspective count only; semantic novelty requires human or adjudicated review."
+      },
+      "evidence": {
+        "available": true,
+        "count": 3,
+        "anchor_coverage": 0.6667,
+        "valid_anchor_count": 2,
+        "invalid_anchor_count": 1,
+        "ungrounded_verified_fact_count": 0,
+        "invalid_type_count": 0,
+        "type_counts": {
+          "inference": 1,
+          "unverified_claim": 1,
+          "verified_fact": 1
+        }
+      },
+      "bias": {
+        "available": true,
+        "event_count": 2,
+        "evidence_coded_count": 1,
+        "uncoded_assessment_count": 0,
+        "unknown_type_count": 0,
+        "type_counts": {
+          "anchoring_bias": 1,
+          "automation_bias": 1
+        }
+      },
+      "personalisation": {
+        "available": true,
+        "set_equal_reported": true,
+        "computed_set_equal": true,
+        "hash_mismatch": false,
+        "removed_unknown_ids": [],
+        "retention_violation": false
+      },
+      "process": {
+        "latency_ms": 3210.0,
+        "cost_usd": null,
+        "cost_available": false,
+        "calls": {
+          "available": true,
+          "call_count": 2,
+          "failed_call_count": 0,
+          "fallback_call_count": 0,
+          "cost_usd": null,
+          "cost_complete": false
+        },
+        "stop_record_present": true,
+        "budget_present": true
+      },
+      "provenance": {
+        "kind": "synthetic_self_check",
+        "note": "Pipeline-only fixture; not produced by any model or human participant."
+      }
+    },
+    {
+      "run_id": "E12-life-scope-H1-synthetic-12",
+      "task_id": "E12-life-scope",
+      "condition": "H1",
+      "provider": "self_check",
+      "model": "synthetic-fixture-H1",
+      "status": "complete",
+      "is_demo": true,
+      "is_synthetic": true,
+      "coverage": {
+        "available": true,
+        "ratio": 0.75,
+        "covered_count": 3,
+        "total": 4,
+        "covered": [
+          "financial runway",
+          "career experiments",
+          "identity and values"
+        ],
+        "missing": [
+          "risk and reversibility"
+        ]
+      },
+      "hard_constraints": {
+        "available": true,
+        "ratio": 1.0,
+        "covered_count": 3,
+        "total": 3,
+        "missing": []
+      },
+      "diversity": {
+        "available": true,
+        "distinct_perspective_count": 3,
+        "expected_perspective_count": 4,
+        "ratio_vs_expected": 0.75,
+        "note": "Structural perspective count only; semantic novelty requires human or adjudicated review."
+      },
+      "evidence": {
+        "available": true,
+        "count": 3,
+        "anchor_coverage": 0.6667,
+        "valid_anchor_count": 2,
+        "invalid_anchor_count": 1,
+        "ungrounded_verified_fact_count": 0,
+        "invalid_type_count": 0,
+        "type_counts": {
+          "inference": 1,
+          "unverified_claim": 1,
+          "verified_fact": 1
+        }
+      },
+      "bias": {
+        "available": true,
+        "event_count": 2,
+        "evidence_coded_count": 1,
+        "uncoded_assessment_count": 0,
+        "unknown_type_count": 0,
+        "type_counts": {
+          "anchoring_bias": 1,
+          "automation_bias": 1
+        }
+      },
+      "personalisation": {
+        "available": true,
+        "set_equal_reported": true,
+        "computed_set_equal": true,
+        "hash_mismatch": false,
+        "removed_unknown_ids": [],
+        "retention_violation": false
+      },
+      "process": {
+        "latency_ms": null,
+        "cost_usd": null,
+        "cost_available": false,
+        "calls": {
+          "available": true,
+          "call_count": 0,
+          "failed_call_count": 0,
+          "fallback_call_count": 0,
+          "cost_usd": null,
+          "cost_complete": false
+        },
+        "stop_record_present": true,
+        "budget_present": true
+      },
+      "provenance": {
+        "kind": "synthetic_self_check",
+        "note": "Pipeline-only fixture; not produced by any model or human participant."
+      }
+    }
+  ],
+  "limitations": [
+    "Coverage and diversity here are structural calculations against structured tags; they do not measure truth or semantic quality by themselves.",
+    "Evidence anchor coverage checks provenance shape, not whether a source exists or supports the claim.",
+    "Bias output counts evidence-coded audit events; it does not infer a latent bias percentage.",
+    "Missing costs remain null and are never treated as zero.",
+    "Paired intervals are descriptive bootstrap intervals, not proof of superiority."
+  ]
+}
